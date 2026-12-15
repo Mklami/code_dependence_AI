@@ -1,0 +1,52 @@
+{
+  "dataset_revision": "b8dc67df93e7c11f6f20c84129db7232eb1ec253",
+  "seed": 42,
+  "cutoff": "2026-04-01T00:00:00+00:00",
+  "history_end": "2026-09-30T23:59:59+00:00",
+  "days": [
+    0,
+    30,
+    60,
+    90,
+    180
+  ],
+  "repository_cap": 20,
+  "agent_pr_cap": 5,
+  "comparison": {
+    "window_days": 180,
+    "max_candidates": 30,
+    "stop_after_eligible": 2
+  },
+  "large_pr_threshold": 20,
+  "created_utc": "2026-12-15T08:51:00+00:00",
+  "columns": {
+    "repository": [
+      "id",
+      "full_name",
+      "is_forked",
+      "language"
+    ],
+    "pull_request": [
+      "id",
+      "repo_id",
+      "number",
+      "merged_at",
+      "agent"
+    ]
+  },
+  "versions": {
+    "python": "3.10.18",
+    "pyarrow": "21.0.0",
+    "git": "git version 2.39.5 (Apple Git-154)",
+    "javac": "javac 26.0.1"
+  },
+  "counts": {
+    "pop_PRs": 361296,
+    "Java_PRs": 10853,
+    "Java_nonfork_PRs": 10724,
+    "pre_cutoff_PRs": 7385,
+    "candidate_repositories": 554,
+    "attempted_repositories": 20,
+    "queued_agent_PRs": 60
+  }
+}

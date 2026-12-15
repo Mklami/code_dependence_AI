@@ -1,0 +1,6 @@
+configuration,exact,of,caller_positive_exact,caller_positive,zero_witnessed_exact,agent_exact,comparison_exact,gain_positive,unknown
+pilot 2 final (with 5 AUDITED patterns + 2 manual witnesses),83,83,19,19,64,9,74,0,[]
+pilot-2 rules without AUDITED/witnesses; pilot-2 evidence,81,83,17,19,64,9,72,0,"[""LogRecord)"", ""Object,TreeItem<T>,int)""]"
+pilot-3 general rules; pilot-2 evidence,82,83,18,19,64,9,73,0,"[""Object,TreeItem<T>,int)""]"
+"pilot-3 general rules; pilot-3 evidence, direct dependencies only",83,83,19,19,64,9,74,0,[]
+"pilot-3 general rules; pilot-3 evidence (Evidence3, transitive classpath)",83,83,19,19,64,9,74,0,[]

@@ -1,0 +1,61 @@
+pr_id,repo,number,reason,production_files_changed,methods,large_pr
+3287890696,PBH-BTN/PeerBanHelper,1309,post absent from frozen first-parent chain,,0,False
+3281208878,PBH-BTN/PeerBanHelper,1287,not merged into default branch,,0,False
+3283256775,PBH-BTN/PeerBanHelper,1294,post absent from frozen first-parent chain,,0,False
+3287347852,PBH-BTN/PeerBanHelper,1308,post absent from frozen first-parent chain,,0,False
+3307895875,PBH-BTN/PeerBanHelper,1328,not merged into default branch,,0,False
+3989244293,DataDog/java-dogstatsd-client,294,no production Java diff,0,0,False
+4120244900,apache/pulsar,25388,no qualifying new implementation,1,0,False
+3230964949,apache/pulsar,24514,no production Java diff,0,0,False
+3193288315,apache/pulsar,24475,no qualifying new implementation,6,0,False
+3240566828,apache/pulsar,24532,no production Java diff,0,0,False
+3492578860,apache/pulsar,24825,no qualifying new implementation,1,0,False
+4134233894,mzmine/mzmine,3253,included,19,5,False
+3966893936,BentoBoxWorld/BentoBox,2802,no qualifying new implementation,1,0,False
+4117515491,BentoBoxWorld/BentoBox,2884,included,1,2,False
+4040356672,BentoBoxWorld/BentoBox,2834,included,4,6,False
+4076217362,BentoBoxWorld/BentoBox,2845,no production Java diff,0,0,False
+3973170217,BentoBoxWorld/BentoBox,2803,included,13,80,True
+3673094234,modelcontextprotocol/java-sdk,705,no production Java diff,0,0,False
+2989362417,modelcontextprotocol/java-sdk,146,no qualifying new implementation,1,0,False
+3826281708,questdb/questdb,6662,no qualifying new implementation,9,0,False
+4156387980,questdb/questdb,6910,included,8,28,True
+3897247922,questdb/questdb,6745,included,2,4,False
+3815247751,questdb/questdb,6650,included,5,14,False
+3931959739,questdb/questdb,6775,included,1,1,False
+4146767881,opensearch-project/ml-commons,4742,no production Java diff,0,0,False
+4040570248,jiangxincode/ApkToolBoxGUI,654,not merged into default branch,,0,False
+3843308510,DependencyTrack/dependency-track,5736,not merged into default branch,,0,False
+3777622105,ulisesbocchio/jasypt-spring-boot,422,no production Java diff,0,0,False
+3853904954,ulisesbocchio/jasypt-spring-boot,424,no production Java diff,0,0,False
+3767258230,apache/casbin-jcasbin,488,post absent from frozen first-parent chain,,0,False
+3844300311,apache/casbin-jcasbin,503,post absent from frozen first-parent chain,,0,False
+3765559242,apache/casbin-jcasbin,482,post absent from frozen first-parent chain,,0,False
+3506189625,apache/casbin-jcasbin,463,included,2,8,False
+3774711141,apache/casbin-jcasbin,493,post absent from frozen first-parent chain,,0,False
+4103758025,CyclopsMC/IntegratedDynamics,1631,not merged into default branch,,0,False
+3944277282,CyclopsMC/IntegratedDynamics,1602,not merged into default branch,,0,False
+4005062363,CyclopsMC/IntegratedDynamics,1621,not merged into default branch,,0,False
+4035540949,CyclopsMC/IntegratedDynamics,1625,not merged into default branch,,0,False
+4004764058,CyclopsMC/IntegratedDynamics,1619,not merged into default branch,,0,False
+3955183612,apolloconfig/apollo,5556,no production Java diff,0,0,False
+3598487396,apolloconfig/apollo,5491,not merged into default branch,,0,False
+3963210605,apolloconfig/apollo,5563,no production Java diff,0,0,False
+3935899427,apolloconfig/apollo,5547,no production Java diff,0,0,False
+3966212971,apolloconfig/apollo,5564,no production Java diff,0,0,False
+4150751000,jbangdev/jbang,2435,no production Java diff,0,0,False
+3971823087,jbangdev/jbang,2404,no production Java diff,0,0,False
+4124194515,jbangdev/jbang,2431,incomplete parse of pre or post tree,9,0,False
+4045819224,eladnava/redalert-android,80,no qualifying new implementation,1,0,False
+4116658378,eladnava/redalert-android,93,no production Java diff,0,0,False
+3300211190,domaframework/doma,1418,no production Java diff,0,0,False
+3219044728,domaframework/doma,1392,no production Java diff,0,0,False
+3347258456,domaframework/doma,1426,no production Java diff,0,0,False
+3126115466,domaframework/doma,1359,no qualifying new implementation,3,0,False
+3501866467,domaframework/doma,1453,no production Java diff,0,0,False
+4081363584,spotbugs/spotbugs,3968,included,2,2,False
+3993442684,spotbugs/spotbugs,3935,included,2,4,False
+3976203538,spotbugs/spotbugs,3928,no production Java diff,0,0,False
+3979853697,BG-Software-LLC/SuperiorSkyblock2,2878,no qualifying new implementation,1,0,False
+3979990954,BG-Software-LLC/SuperiorSkyblock2,2879,no qualifying new implementation,1,0,False
+4111770573,TGwear/TGwear,48,no production Java diff,0,0,False

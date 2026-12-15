@@ -1,0 +1,6 @@
+action,reason,sites
+exclude,incompatible fixed arity,4511
+exclude,resolved receiver/enclosing type hierarchy excludes focal declaring type,759
+exclude,focal type anonymous/local; not denotable outside its top-level class,495
+exclude,same declaring class,341
+accept,clean binding to focal declaration; receiver subtype; sole same-arity declaration,196

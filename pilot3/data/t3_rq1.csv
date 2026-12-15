@@ -1,0 +1,25 @@
+stratum,methods,day0_observed,rq1a_day0_known,rq1a_any_external_caller,rq1a_exact_counts,rq1a_mean_L0,rq1b_day180_exact,rq1b_gain_at_180,rq1b_gain_any_followup,rq1b_min_gained_ge1,promoted_to_override
+agent_attributed: all,154,154,141,36/141,140,0.36,132,0/132,0/132,0,1/150
+agent_attributed: without large PRs (>20 methods),46,46,42,5/42,42,0.35,40,0/40,0/40,0,1/44
+agent_attributed: cross-class opportunity,118,118,105,36/105,104,0.47,100,0/100,0/100,0,1/118
+"agent_attributed: cross-class opportunity, without large PRs",38,38,34,5/34,34,0.42,34,0/34,0/34,0,1/38
+agent_attributed: direct-call opportunity (no override at merge),60,60,54,35/54,53,0.92,53,0/53,0/53,0,1/60
+agent_attributed: override at merge,58,58,51,1/51,51,0.02,47,0/47,0/47,0,0/58
+agent_attributed: private,36,36,36,0/36,36,0.0,32,0/32,0/32,0,0/32
+agent_attributed: public/protected/package-private,118,118,105,36/105,104,0.47,100,0/100,0/100,0,1/118
+agent_attributed: declaring type public,137,137,124,31/124,123,0.37,115,0/115,0/115,0,1/133
+agent_attributed: declaring type package/private,17,17,17,5/17,17,0.29,17,0/17,0/17,0,0/17
+agent_attributed: original 5 repositories,93,93,88,35/88,87,0.59,81,0/81,0/81,0,1/91
+agent_attributed: 15 new repositories,61,61,53,1/53,53,0.02,51,0/51,0/51,0,0/59
+no_detected_agent: all,200,200,199,48/199,198,0.29,188,8/190,8/190,8,1/199
+no_detected_agent: without large PRs (>20 methods),32,32,32,15/32,32,0.75,32,2/32,2/32,2,1/32
+no_detected_agent: cross-class opportunity,126,126,125,47/125,124,0.46,114,8/116,8/116,8,1/125
+"no_detected_agent: cross-class opportunity, without large PRs",17,17,17,14/17,17,1.35,17,2/17,2/17,2,1/17
+no_detected_agent: direct-call opportunity (no override at merge),85,85,85,44/85,85,0.64,76,7/78,7/78,7,1/84
+no_detected_agent: override at merge,43,43,42,3/42,41,0.09,40,1/40,1/40,1,0/43
+no_detected_agent: private,72,72,72,1/72,72,0.01,72,0/72,0/72,0,0/72
+no_detected_agent: public/protected/package-private,128,128,127,47/127,126,0.45,116,8/118,8/118,8,1/127
+no_detected_agent: declaring type public,195,195,194,46/194,193,0.29,184,8/186,8/186,8,1/194
+no_detected_agent: declaring type package/private,5,5,5,2/5,5,0.6,4,0/4,0/4,0,0/5
+no_detected_agent: original 5 repositories,73,73,73,17/73,73,0.25,73,0/73,0/73,0,0/73
+no_detected_agent: 15 new repositories,127,127,126,31/126,125,0.32,115,8/117,8/117,8,1/126

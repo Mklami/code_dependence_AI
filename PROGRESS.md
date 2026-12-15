@@ -76,3 +76,35 @@ Work lives in `pilot2/`. The first pilot's outputs are unchanged, and every run 
 4. Who performs independent human adjudication of the validation sheets and the #3250 introductions.
 
 See `pilot2/PILOT_2_REPORT.md`.
+
+## 2026-12-15 — Pilot 3 (automated scalability, positive-control recall, 20-repository sample)
+
+Work lives in `pilot3/`. Every stage checks the pilot-1 and pilot-2 outputs by SHA-256 (`pilot3/FROZEN_PILOT2_SHA256.txt` was recorded before pilot 3 began). Both are unchanged.
+
+- **Section 1: fully automated extractor.** No `AUDITED` patterns and no manual witnesses. On the frozen cohort it scores 83/83 exact and 19/19 caller-positive, with 0 gains.
+  - On pilot-2 evidence, pilot 2's rules minus the per-method ones give 81/83, and the new general rules give 82/83.
+  - The new evidence collector (`Evidence3`) matches the selected declaration by source line and records override evidence.
+  - Two defects found by tests and checks were fixed before any result was used: missed varargs declarations, and the language level (mzmine read as release 8).
+  - The resolver now handles Gradle variables, Maven POM chains and BOMs, declared repositories, SNAPSHOT metadata and transitive dependencies. Transitive resolution cuts cohort bind errors by 39%, but coverage was already 83/83 with direct dependencies alone.
+- **Section 2: positive controls.** An independent diff search over 27 windows found 828 candidates; 15 existing methods were selected from 9 repositories.
+  - Results: recall 14/15, exact bounds 12/15, and all 15 bounds contain the expected count. The one miss stays unresolved at [0, 3] because of error-typed arguments.
+  - Two flaws were found and fixed. New caller classes without lineage had been dropped from the lower bound; a sound counting rule replaced this and is tested by brute force. The expectation rule had treated moved files as new callers; it now follows git renames and fully qualified class names. The first-run outputs are kept as `*_run1.csv`.
+- **Section 3: `promoted_to_override`.** One promoted method in the frozen cohort (BlueMapHook.createMarkerSet, new supertype `MapHook`). One among agent methods (the same method) and one among comparisons (an existing supertype newly declaring the method).
+- **Section 4: 20-repository sample.** The screen reproduces pilot 1. 60 agent PRs gave 43 verified PRs, 11 PRs yielding methods, 154 agent methods, and 5 repositories yielding methods.
+  - RQ1a among cross-class agent methods: 36/105 had an external caller at merge.
+  - RQ1b among cross-class agent methods: 0/100 gained an external calling class at day 180 or at any follow-up.
+  - Comparison context: 8/116 gained, all in questdb.
+  - Day-180 exact coverage: 132/154 agent and 188/200 comparison methods.
+  - Comparisons (±180 days, ≤30 candidates, stop at 2): 7/11 anchors have at least one, 5/11 have two; 10 comparison PRs give 200 methods. BentoBox anchors failed because nearby PRs are mostly agent PRs.
+  - Six PRs with more than 20 methods supply 276 of the 354 methods.
+- **Section 5.** `human_audit_sample.csv` has 25 rows, all `pending_human_review`.
+- **Cost.** About 1.5 hours of incremental compute. 2.5 GiB of cache (blobless clones kept questdb at 198 MiB).
+
+### Open decisions for the investigator
+
+1. Adjudicate the 25-row audit before any scale-up.
+2. Provide storage (about 70 GB projected for 554 repositories) or approve per-repository cleanup.
+3. Prespecify how PRs with more than 20 methods enter the estimates.
+4. Decide whether RQ2 stays same-repository and descriptive, or uses a preregistered cross-repository design.
+
+See `pilot3/PILOT_3_REPORT.md`.

@@ -1,0 +1,15 @@
+signature,origin,override_day0,override_day180,promoted,new_supertypes
+io.github.mzmine.main.StartupSplash$1#publish(java.util.logging.LogRecord),no_detected_agent,yes,yes,False,[]
+io.github.mzmine.util.javafx.groupabletreeview.FeatureListByMetadataStrategy#displayName(),no_detected_agent,yes,yes,False,[]
+io.github.mzmine.util.javafx.groupabletreeview.FeatureListByMetadataStrategy#getGroupName(io.github.mzmine.datamodel.features.FeatureList),no_detected_agent,yes,yes,False,[]
+io.github.mzmine.util.javafx.groupabletreeview.FeatureListByMetadataStrategy#itemComparator(),no_detected_agent,yes,yes,False,[]
+io.github.mzmine.util.javafx.groupabletreeview.FeatureListByProcessingStepStrategy#getGroupName(io.github.mzmine.datamodel.features.FeatureList),no_detected_agent,yes,yes,False,[]
+io.github.mzmine.util.javafx.groupabletreeview.FeatureListByProcessingStepStrategy#groupComparator(),no_detected_agent,yes,yes,False,[]
+io.github.mzmine.util.javafx.groupabletreeview.FeatureListByProcessingStepStrategy#itemComparator(),no_detected_agent,yes,yes,False,[]
+io.github.mzmine.util.javafx.groupabletreeview.FeatureListByRawDataFileStrategy#getGroupName(io.github.mzmine.datamodel.features.FeatureList),no_detected_agent,yes,yes,False,[]
+io.github.mzmine.util.javafx.groupabletreeview.FeatureListByRawDataFileStrategy#itemComparator(),no_detected_agent,yes,yes,False,[]
+io.github.mzmine.util.javafx.groupabletreeview.GroupableTreeCell#layoutChildren(),no_detected_agent,yes,yes,False,[]
+io.github.mzmine.util.javafx.groupabletreeview.GroupableTreeView$1#toString(io.github.mzmine.util.javafx.groupabletreeview.GroupingStrategy),no_detected_agent,yes,yes,False,[]
+io.github.mzmine.util.javafx.groupabletreeview.RawDataMetadataGroupingStrategy#displayName(),no_detected_agent,yes,yes,False,[]
+io.github.mzmine.util.javafx.groupabletreeview.RawDataMetadataGroupingStrategy#getGroupName(io.github.mzmine.datamodel.RawDataFile),no_detected_agent,yes,yes,False,[]
+"world.bentobox.bentobox.hooks.BlueMapHook#createMarkerSet(java.lang.String,java.lang.String)",agent_attributed,no,yes,True,"[""world.bentobox.bentobox.api.hooks.MapHook""]"

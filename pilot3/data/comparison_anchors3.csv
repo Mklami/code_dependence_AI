@@ -1,0 +1,12 @@
+anchor,anchor_pr_id,repo,window_candidates,radius,processed,eligible,reason
+3253,4134233894,mzmine/mzmine,95,90,2,2,two eligible
+2884,4117515491,BentoBoxWorld/BentoBox,66,30,30,0,budget exhausted
+2834,4040356672,BentoBoxWorld/BentoBox,49,7,30,0,budget exhausted
+2803,3973170217,BentoBoxWorld/BentoBox,68,30,30,0,budget exhausted
+6910,4156387980,questdb/questdb,59,30,20,2,two eligible
+6745,3897247922,questdb/questdb,138,30,30,2,two eligible
+6650,3815247751,questdb/questdb,47,7,11,2,two eligible
+6775,3931959739,questdb/questdb,136,30,30,2,two eligible
+463,3506189625,apache/casbin-jcasbin,19,180,19,1,window exhausted
+3968,4081363584,spotbugs/spotbugs,34,30,30,1,budget exhausted
+3935,3993442684,spotbugs/spotbugs,49,30,30,0,budget exhausted
