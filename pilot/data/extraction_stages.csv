@@ -1,0 +1,33 @@
+pr_id,reason,production_files_changed,methods
+3287890696,post absent from frozen first-parent chain,,0
+3286038308,post absent from frozen first-parent chain,,0
+3287347852,index_or_automation_or_AI_evidence,,0
+3281208878,branch_or_merge,,0
+3281001597,index_or_automation_or_AI_evidence,,0
+3281005636,index_or_automation_or_AI_evidence,,0
+3283256775,post absent from frozen first-parent chain,,0
+3283264275,index_or_automation_or_AI_evidence,,0
+3989244293,no production Java diff,0,0
+4027406958,no production Java diff,0,0
+4052427427,no production Java diff,0,0
+4120244900,no qualifying new implementation,1,0
+4120300452,index_or_automation_or_AI_evidence,,0
+4114095534,index_or_automation_or_AI_evidence,,0
+3230964949,no production Java diff,0,0
+3230674746,included,2,1
+3198275474,index_or_automation_or_AI_evidence,,0
+3193288315,no qualifying new implementation,6,0
+3179972326,no production Java diff,0,0
+3101458344,no production Java diff,0,0
+4134233894,included,19,2
+4112069762,included,5,16
+4120443798,included,19,57
+3966893936,no qualifying new implementation,1,0
+3973170217,index_or_automation_or_AI_evidence,,0
+3966847668,index_or_automation_or_AI_evidence,,0
+4117515491,included,1,2
+4117497136,index_or_automation_or_AI_evidence,,0
+4117558657,index_or_automation_or_AI_evidence,,0
+4040356672,included,4,5
+4020447008,index_or_automation_or_AI_evidence,,0
+4020470388,index_or_automation_or_AI_evidence,,0

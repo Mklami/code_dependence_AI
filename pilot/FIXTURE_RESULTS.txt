@@ -1,0 +1,14 @@
+test_ast_and_lineage (__main__.Fixtures) ... ok
+test_caller_turnover_and_rename_from_git (__main__.Fixtures) ... ok
+test_five_status_rows_and_growth (__main__.Fixtures) ... ok
+test_merge (__main__.Fixtures) ... ok
+test_multi_rebase (__main__.Fixtures) ... ok
+test_snapshot_boundaries (__main__.Fixtures) ... ok
+test_squash (__main__.Fixtures) ... ok
+test_unresolved_call_blocks_zero_certificate (__main__.Fixtures) ... ok
+test_virtual_call_uses_declared_receiver (__main__.Fixtures) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 5.163s
+
+OK

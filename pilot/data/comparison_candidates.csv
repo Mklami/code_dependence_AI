@@ -1,0 +1,23 @@
+agent_pr_id,candidate_pr_id,number,rank,reason,window_candidates,same_branch,anchor_verified,eligible_pair
+3287890696,3286038308,1303,1,post absent from frozen first-parent chain,30,True,False,False
+3287890696,3287347852,1308,2,index_or_automation_or_AI_evidence,30,True,False,False
+3281208878,3281001597,1282,1,index_or_automation_or_AI_evidence,31,False,False,False
+3281208878,3281005636,1283,2,index_or_automation_or_AI_evidence,31,False,False,False
+3283256775,3283264275,1295,1,index_or_automation_or_AI_evidence,30,True,False,False
+3283256775,3281005636,1283,2,index_or_automation_or_AI_evidence,30,True,False,False
+3989244293,4027406958,296,1,screened_in,5,True,True,True
+3989244293,4052427427,299,2,screened_in,5,True,True,True
+4120244900,4120300452,25389,1,index_or_automation_or_AI_evidence,132,True,True,False
+4120244900,4114095534,25381,2,index_or_automation_or_AI_evidence,132,True,True,False
+3230964949,3230674746,24512,1,screened_in,122,True,True,True
+3230964949,3198275474,24481,2,index_or_automation_or_AI_evidence,122,True,True,False
+3193288315,3179972326,24469,1,screened_in,118,True,True,True
+3193288315,3101458344,24364,2,screened_in,118,True,True,True
+4134233894,4112069762,3249,1,screened_in,17,True,True,True
+4134233894,4120443798,3250,2,screened_in,17,True,True,True
+3966893936,3973170217,2803,1,index_or_automation_or_AI_evidence,68,True,True,False
+3966893936,3966847668,2800,2,index_or_automation_or_AI_evidence,68,True,True,False
+4117515491,4117497136,2883,1,index_or_automation_or_AI_evidence,66,True,True,False
+4117515491,4117558657,2885,2,index_or_automation_or_AI_evidence,66,True,True,False
+4040356672,4020447008,2832,1,index_or_automation_or_AI_evidence,68,True,True,False
+4040356672,4020470388,2833,2,index_or_automation_or_AI_evidence,68,True,True,False

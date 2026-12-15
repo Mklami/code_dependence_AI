@@ -1,0 +1,145 @@
+{
+  "dataset_revision": "b8dc67df93e7c11f6f20c84129db7232eb1ec253",
+  "seed": 42,
+  "cutoff": "2026-04-01T00:00:00+00:00",
+  "history_end": "2026-09-30T23:59:59+00:00",
+  "retrieval_utc": "2026-12-14T14:08:37.236901+00:00",
+  "days": [
+    0,
+    30,
+    60,
+    90,
+    180
+  ],
+  "columns": {
+    "repository": [
+      "id",
+      "full_name",
+      "is_forked",
+      "language"
+    ],
+    "pull_request": [
+      "id",
+      "repo_id",
+      "number",
+      "merged_at",
+      "agent"
+    ],
+    "all_pull_request": [
+      "id"
+    ]
+  },
+  "schemas": {
+    "repository": "id: int64\nurl: string\nlicense: string\nfull_name: string\nis_forked: bool\nlanguage: string\nforks: int64\nstars: int64\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 957",
+    "pull_request": "id: int64\nnumber: int64\ntitle: string\nbody: string\nagent: string\nuser_id: int64\nuser: string\nstate: string\ncreated_at: string\nclosed_at: string\nmerged_at: string\nrepo_id: int64\nrepo_url: string\nhtml_url: string\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 1641",
+    "all_pull_request": "id: int64\nnumber: int64\ntitle: string\nbody: string\nagent: string\nuser_id: int64\nuser: string\nstate: string\ncreated_at: string\nclosed_at: string\nmerged_at: string\nrepo_id: double\nrepo_url: string\nhtml_url: string\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 1645"
+  },
+  "files": {
+    "repository": {
+      "type": "file",
+      "oid": "144a5755518a310ea0a9d35a0fa620bfdd3b8777",
+      "size": 1496533,
+      "lfs": {
+        "oid": "1c84f195fd9813c4bb2c1f2436a9dde71329348f23b5ddd7b92f66125e626f3d",
+        "size": 1496533,
+        "pointerSize": 132
+      },
+      "xetHash": "054dba022b7ee2e6bfc55e287060fdf607284607dbbde84e5f50c617692357f3",
+      "path": "repository.parquet"
+    },
+    "pull_request": {
+      "type": "file",
+      "oid": "269d007073ccd5acf6e8d52034cff7bd6bfdae22",
+      "size": 362078556,
+      "lfs": {
+        "oid": "a9341e2ef692ae4220830b046da228000becc623a1591c5634728d78c331c32b",
+        "size": 362078556,
+        "pointerSize": 134
+      },
+      "xetHash": "24908ed9a49504de2ca29b6018767803b56d5317477405a7375d18e30d258a34",
+      "path": "pull_request.parquet"
+    },
+    "all_pull_request": {
+      "type": "file",
+      "oid": "070a88952a930b996a96585e801bd2b206d335e2",
+      "size": 6730346702,
+      "lfs": {
+        "oid": "135f06b55ae010023557f051f35be815ac41574e26e51d8a35161bf5a6fb08e7",
+        "size": 6730346702,
+        "pointerSize": 135
+      },
+      "xetHash": "6fc33a5d64c3e05035e32ac466a377d3b0d57cf3588b2c98cb9869ebc1c43a20",
+      "path": "all_pull_request.parquet"
+    }
+  },
+  "join": "pull_request.repo_id -> repository.id (many to one)",
+  "versions": {
+    "python": "3.10.18",
+    "pyarrow": "21.0.0",
+    "git": "git version 2.39.5 (Apple Git-154)",
+    "gh": "gh version 2.106.0 (2026-11-25)",
+    "javac": "javac 26.0.1",
+    "curl": "curl 8.7.1 (x86_64-apple-darwin24.0) libcurl/8.7.1 (SecureTransport) LibreSSL/3.3.6 zlib/1.2.12 nghttp2/1.62.0"
+  },
+  "counts": {
+    "all_PR_index_rows": 7685281,
+    "pop_PRs": 361296,
+    "joined_PRs": 361296,
+    "Java_PRs": 10853,
+    "Java_nonfork_PRs": 10724,
+    "merged_timestamp_before_cutoff_PRs": 7385,
+    "pop_repositories": 25402,
+    "Java_repositories": 909,
+    "Java_nonfork_repositories": 892,
+    "pre_cutoff_candidate_repositories": 554,
+    "attempt_budget_PRs": 11
+  },
+  "frozen_tips": {
+    "PBH-BTN/PeerBanHelper": {
+      "branch": "dev",
+      "sha": "2c389cf565699d290340f8d85bc423fcb06bdea3"
+    },
+    "DataDog/java-dogstatsd-client": {
+      "branch": "master",
+      "sha": "86846ceb5a96471d9cf8b415da64340b8042b17c"
+    },
+    "apache/pulsar": {
+      "branch": "master",
+      "sha": "5fc0846a4dc95a1389048adea9055db5961b23ab"
+    },
+    "mzmine/mzmine": {
+      "branch": "master",
+      "sha": "0e54dfe8966d31909974911f4f9de6a4e31a1249"
+    },
+    "BentoBoxWorld/BentoBox": {
+      "branch": "develop",
+      "sha": "cec3d3de77db510c56deae618e0c6bacf825df59"
+    }
+  },
+  "budgets": {
+    "repositories": 5,
+    "agent_prs_per_repo": 3,
+    "comparison_candidates_per_agent": 2
+  },
+  "window_days": 30,
+  "tag": "v5",
+  "join_id_note": "Sampled PR IDs match GitHub issue IDs; github_pull_id is a separate namespace.",
+  "compiler_settings": [
+    "-proc:none",
+    "-implicit:none",
+    "isolated empty project classpath",
+    "UTF-8"
+  ],
+  "metrics": {
+    "nloc": "non-comment token-bearing body lines including braces",
+    "complexity": "Scan.scan decision-count variant",
+    "nesting": "Scan.scan maximum control nesting",
+    "parameters": "MethodTree.getParameters().size()",
+    "cognitive_complexity": null,
+    "duplication": null,
+    "outgoing_coupling": null,
+    "optional_missing_reason": "no validated extractor for these metrics"
+  },
+  "snapshot_rule": "Last first-parent revision by chain order at or before target UTC, bounded below by post; require history covering target.",
+  "ordering": "ascending SHA256(UTF-8 42:<decimal ID>); nearest comparison merges by absolute seconds, ties by number"
+}

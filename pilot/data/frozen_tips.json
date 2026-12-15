@@ -1,0 +1,22 @@
+{
+  "PBH-BTN/PeerBanHelper": {
+    "branch": "dev",
+    "sha": "2c389cf565699d290340f8d85bc423fcb06bdea3"
+  },
+  "DataDog/java-dogstatsd-client": {
+    "branch": "master",
+    "sha": "86846ceb5a96471d9cf8b415da64340b8042b17c"
+  },
+  "apache/pulsar": {
+    "branch": "master",
+    "sha": "5fc0846a4dc95a1389048adea9055db5961b23ab"
+  },
+  "mzmine/mzmine": {
+    "branch": "master",
+    "sha": "0e54dfe8966d31909974911f4f9de6a4e31a1249"
+  },
+  "BentoBoxWorld/BentoBox": {
+    "branch": "develop",
+    "sha": "cec3d3de77db510c56deae618e0c6bacf825df59"
+  }
+}

@@ -1,0 +1,53 @@
+stage,unit,group,count
+all_PR_index_rows,PR records,all,7685281
+pop_PRs,PR records,all,361296
+joined_PRs,PR records,all,361296
+Java_PRs,PR records,all,10853
+Java_nonfork_PRs,PR records,all,10724
+merged_timestamp_before_cutoff_PRs,PR records,all,7385
+pop_repositories,repositories,all,25402
+Java_repositories,repositories,all,909
+Java_nonfork_repositories,repositories,all,892
+pre_cutoff_candidate_repositories,repositories,all,554
+attempt_budget_PRs,PR records,all,11
+attempted repositories,repositories,all,5
+candidate window before cap,pair links,all,687
+attempted comparisons,pair links,all,22
+attempted PRs,PRs,agent_attributed,11
+verified range,PRs,agent_attributed,8
+production diff,PRs,agent_attributed,6
+PRs yielding methods,PRs,agent_attributed,3
+repositories yielding methods,repositories,agent_attributed,2
+introductions,methods,agent_attributed,9
+comparable day 180,methods,agent_attributed,8
+post absent from frozen first-parent chain,PR dispositions,agent_attributed,2
+branch_or_merge,PR dispositions,agent_attributed,1
+no production Java diff,PR dispositions,agent_attributed,2
+no qualifying new implementation,PR dispositions,agent_attributed,3
+included,PR dispositions,agent_attributed,3
+attempted PRs,PRs,no_detected_agent,8
+verified range,PRs,no_detected_agent,7
+production diff,PRs,no_detected_agent,3
+PRs yielding methods,PRs,no_detected_agent,3
+repositories yielding methods,repositories,no_detected_agent,2
+introductions,methods,no_detected_agent,74
+comparable day 180,methods,no_detected_agent,43
+post absent from frozen first-parent chain,PR dispositions,no_detected_agent,1
+no production Java diff,PR dispositions,no_detected_agent,4
+included,PR dispositions,no_detected_agent,3
+attempted PRs,PRs,uncertain,13
+verified range,PRs,uncertain,0
+production diff,PRs,uncertain,0
+PRs yielding methods,PRs,uncertain,0
+repositories yielding methods,repositories,uncertain,0
+introductions,methods,uncertain,0
+comparable day 180,methods,uncertain,0
+index_or_automation_or_AI_evidence,PR dispositions,uncertain,13
+inaccessible attempted projects,repositories,all,0
+duplicate repository IDs,repositories,all,0
+duplicate repository names ignoring case,repositories,all,0
+non_Java,dataset repository dispositions,all,24493
+no_pre_cutoff_merge,dataset repository dispositions,all,338
+repository_cap,dataset repository dispositions,all,549
+fork_or_unknown,dataset repository dispositions,all,17
+attempt,dataset repository dispositions,all,5

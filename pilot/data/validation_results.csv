@@ -1,0 +1,18 @@
+check,checked,failures,status
+unique repository-local and global PR keys,1,0,passed
+all candidate pair IDs join and remain within repository,22,0,passed
+comparison time window and cap,22,0,passed
+one final PR disposition,1,0,passed
+integration ancestry and nonshallow history,15,0,passed
+immutable introduction IDs and valid PR keys,84,0,passed
+cohort equals PR stage counts,32,0,passed
+exact five unique status rows per method,1,0,passed
+exact growth denominator,1,0,passed
+call edge foreign keys and self-recursion exclusion,517,0,passed
+calendar and first-parent snapshot recomputation,415,0,passed
+aggregate counts agree with resolved edge sets,415,0,passed
+partial and absent observations retain nulls,415,0,passed
+growth arithmetic and missingness,83,0,passed
+screened cohort agrees with final origin evidence,83,0,passed
+endpoint counts agree with reported comparable status,51,0,passed
+external completeness upper bounds,259,0,passed

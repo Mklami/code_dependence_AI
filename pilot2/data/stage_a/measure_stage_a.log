@@ -1,0 +1,4 @@
+Counter({(False, True): 61, (True, True): 16, (True, False): 3, (False, False): 3})
+real 13.04
+user 8.10
+sys 4.17
