@@ -1,7 +1,51 @@
-"""Section 5: compact human audit sample (25-30 rows). Every row is pending human review."""
+"""Section 5: human audit sample: 25 original rows plus a 30-row zero-gain agent stratum. Every row is pending human review."""
 from common3 import *
+import urllib.parse
 
 def h(x):return hashlib.sha256(f'42:{x}'.encode()).hexdigest()
+
+ZERO_N=30
+REASON_RANK={'resolved receiver/enclosing type hierarchy excludes focal declaring type':0,'possible':1,'incompatible fixed arity':2,'same declaring class':4}
+
+def zero_gain(rows,meth,sites,O,add):
+    """30 zero-gain agent methods with cross-class opportunity, balanced across PRs.
+    PRs are visited in seed-42 hash order, one method per PR per round (round robin), so no PR
+    contributes more than ceil-share; within a PR non-override and override methods alternate,
+    each in hash order. Every row carries verification pointers."""
+    pool=[m for m in meth if m['origin']=='agent_attributed' and m['cross_class_opportunity']=='True' and m['exact_gained']=='0']
+    by={}
+    for m in pool:by.setdefault(m['pr_id'],[]).append(m)
+    queue={}
+    for pr,ms in by.items():
+        a=sorted([m for m in ms if m['override_day0']!='yes'],key=lambda m:h(m['method_id']))
+        b=sorted([m for m in ms if m['override_day0']=='yes'],key=lambda m:h(m['method_id']))
+        queue[pr]=[x for pair in zip(a+[None]*len(b),b+[None]*len(a)) for x in pair if x is not None][:len(ms)]
+    order=sorted(queue,key=h);picked=[]
+    while len(picked)<ZERO_N and any(queue.values()):
+        for pr in order:
+            if queue[pr] and len(picked)<ZERO_N:picked.append(queue[pr].pop(0))
+    S={}
+    for s in sites:
+        if s['day']=='180':S.setdefault(s['key'],[]).append(s)
+    for m in picked:
+        o1=O.get((m['method_id'],'180'),{});name=m['signature'].split('#')[1].split('(')[0]
+        ss=S.get(m['method_id'],[])
+        counts=Counter((s['action'] if s['action']!='exclude' else 'exclude: '+s['reason']) for s in ss)
+        rank=lambda s:(REASON_RANK.get(s['reason'] if s['action']=='exclude' else s['action'],3),h(s['caller']+s['source']))
+        seen=set();ptr=[]
+        for s in sorted(ss,key=rank):
+            if s['caller'] in seen:continue
+            seen.add(s['caller']);ptr.append(f"{s['action']} | {s['reason']} | {s['caller']} | {s['source']}")
+            if len(ptr)==6:break
+        q=urllib.parse.quote(f'repo:{m["repo"]} language:Java "{name}"')
+        sha=o1.get('sha','')
+        add('zero gain, agent, cross-class opportunity (round-robin by PR, max 4/PR)',m,
+            'Is the zero-gain result correct: no class outside the declaring class that did not already call this declaration at merge calls it directly at day 180? '
+            'Check the same-name site pointers (hierarchy exclusions first), then search the day-180 tree for other call sites. '
+            'Method references (Type::m), reflection and calls from other repositories are out of scope by definition.')
+        rows[-1].update(github_search=f'https://github.com/search?q={q}&type=code',day180_tree=f'https://github.com/{m["repo"]}/tree/{sha}',
+            git_grep_day180=f"git grep -nw -e {name} {sha} -- '*.java'",same_name_sites_day180=json.dumps(dict(sorted(counts.items()))),
+            site_pointers_day180=json.dumps(ptr),pr_share=f"{len(by[m['pr_id']])} eligible in PR")
 
 def main():
     frozen_check()
@@ -46,10 +90,10 @@ def main():
             override='',rule_reasons=f"residual day0={c['residual_day0']} day180={c['residual_day180']}",
             question=f"Independent expectation: >= {c['expected_min_files']} new calling file(s)"+(f", exactly {c['expected_exact_files']}" if c['expected_exact_files'] else '')+'. Is the expectation correct, and is the extractor result correct?',
             human_verdict='',human_notes='',review_status='pending_human_review'))
-    if len(rows)<25:
-        fill=sorted([m for m in meth if m['cross_class_opportunity']=='True' and m['exact_gained']=='0' and all(m['method_id']!=r.get('_mid') for r in rows)],key=lambda m:h('fill'+m['method_id']))
-        for m in fill[:25-len(rows)]:add('supplementary: zero gain with cross-class opportunity',m,'Is the zero-gain result correct (no new external calling class by day 180)?')
-    save('human_audit_sample',rows)
+    zero_gain(rows,meth,sites,O,add)
+    tail=['human_verdict','human_notes','review_status']
+    fields=[k for k in dict.fromkeys(k for r in rows for k in r) if k not in tail]+tail
+    save('human_audit_sample',rows,fields)
     print(len(rows),Counter(r['stratum'] for r in rows))
 
 if __name__=='__main__':main()

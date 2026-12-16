@@ -201,7 +201,7 @@ The large-PR rows are flagged in [t4_pr_concentration.csv](data/t4_pr_concentrat
 
 ## 5. Human audit sample
 
-[human_audit_sample.csv](data/human_audit_sample.csv) holds 25 rows. Each row has pinned GitHub links, extractor outputs and rule reasons, a question for the reviewer, and a blank `human_verdict`. Rows are ordered by a seed-42 hash within each stratum:
+[human_audit_sample.csv](data/human_audit_sample.csv) holds 55 rows. Each row has pinned GitHub links, extractor outputs and rule reasons, a question for the reviewer, and a blank `human_verdict`. Rows are ordered by a seed-42 hash within each stratum:
 
 | Stratum | Rows |
 |---|---:|
@@ -211,6 +211,23 @@ The large-PR rows are flagged in [t4_pr_concentration.csv](data/t4_pr_concentrat
 | Large PR (>20 methods) | 3 |
 | Borderline refactoring cases set aside | 2 |
 | Positive controls, including the miss | 5 |
+| Zero gain, agent, cross-class opportunity (added after the first draft) | 30 |
+
+**How the size was chosen.** The first 25 rows (A01–A25) were not sized by a calculation. The protocol asked for 25–30 rows; I took the low end and set the per-stratum quotas by judgment. The positive-growth and promoted strata are censuses, so their size is complete. The other strata are small samples meant to catch systematic errors, not to estimate an error rate. If a stratum of n rows has no errors, the 95% upper bound on its error rate is about 3/n. For all 25 rows that is about 12%; for the 8 growth rows it is about 31%.
+
+The first draft had no row that tested the headline RQ1b result (0 of 100 agent methods with cross-class opportunity gained). Rows A26–A55 fill that gap. They come from those 100 methods and are balanced across PRs: PRs are visited in seed-42 hash order, one method per PR per round, and within a PR non-override and override methods alternate. No PR contributes more than 4 rows. BentoBox #2803 (42 of the 100) and questdb #6910 (24) supply 4 rows each, 8 of 30 in total; ten PRs are represented. The rows split 17 non-override and 13 override at merge.
+
+For quick checking, each zero-gain row also carries:
+- `site_pointers_day180`: up to six pinned links to same-name call sites the extractor saw at day 180 (one per caller class), hierarchy exclusions first because they are the likeliest place for a missed caller;
+- `same_name_sites_day180`: counts of those sites by rule;
+- `github_search`: a GitHub code search for the name, which needs a GitHub login and searches the current default branch, not the day-180 commit;
+- `day180_tree` and `git_grep_day180`: the pinned day-180 tree and a `git grep` command for that exact commit.
+
+Eight rows have no same-name call sites at day 180; for those, the search link and `git grep` are the only pointers.
+
+**What a clean result would support.** Under simple random sampling, 0 errors in 30 rows would bound the false-negative rate at about 10%. These rows are capped per PR, so they are not a simple random sample of the 100: one #2803 row stands for about 10.5 methods and one #6910 row for 6. The bound is therefore roughly 10% for a PR-balanced population, and looser for the method-weighted 100.
+
+**Note on spotbugs.** Six of the 100 zero-gain methods, and 6 of the 30 rows, are in `spotbugsTestCases/src/java/ghIssues`. These are detector test inputs that the frozen path rule counts as production code. They can hardly gain callers. I kept them, but the reviewer should note whether such sample-input sources ought to be excluded before scaling.
 
 Every row is `pending_human_review`. No human validation has been performed.
 
@@ -248,7 +265,7 @@ Every row is `pending_human_review`. No human validation has been performed.
 
 Scale to the full 554-repository population for RQ1 only after three conditions are met:
 
-1. **Complete the human audit** of the 25 rows. Proceed only if the positive-growth cases, unknowns and control verdicts agree with the extractor.
+1. **Complete the human audit** of the 55 rows. Proceed only if the positive-growth cases, unknowns, control verdicts and zero-gain rows agree with the extractor.
 2. **Plan storage.** At this pilot's rate, the full population needs about 70 GB of cache, against about 11 GiB free. It needs a dedicated volume, or deletion of clones and evidence after each repository's results are written.
 3. **Prespecify a rule for large PRs** (for example, report with and without PRs over 20 methods, or weight per PR), and keep the 5-PR cap per repository.
 

@@ -110,6 +110,20 @@ class DepsFixture(unittest.TestCase):
     def test_release(self):
         self.assertEqual(deps3.release_of({'pom.xml':'<maven.compiler.release>17</maven.compiler.release>'}),'17')
 
+class AuditZeroGain(unittest.TestCase):
+    def test_round_robin_cap_and_pointers(self):
+        import audit3
+        meth=[dict(method_id=f'{pr}-{i}',origin='agent_attributed',cross_class_opportunity='True',exact_gained='0',pr_id=pr,repo='o/r',pr=pr,
+                   signature=f'p.C#m{i}()',override_day0='yes' if i%3==0 else 'no') for pr,n in (('big',42),('mid',13),('s1',2),('s2',1)) for i in range(n)]
+        meth.append(dict(meth[0],method_id='x',origin='no_detected_agent'))
+        rows=[]
+        def add(stratum,m,q):rows.append(dict(stratum=stratum,_mid=m['method_id'],pr=m['pr']))
+        audit3.zero_gain(rows,meth,[],{},add)
+        per=Counter(r['pr'] for r in rows)
+        self.assertEqual(len(rows),30);self.assertNotIn('x',[r['_mid'] for r in rows])
+        self.assertEqual((per['s1'],per['s2']),(2,1));self.assertLessEqual(abs(per['big']-per['mid']),1)
+        self.assertTrue(all(r['github_search'].startswith('https://github.com/search?q=repo%3Ao/r') for r in rows))
+
 class ControlSearch(unittest.TestCase):
     def test_resolution(self):
         txt='package q;\nimport p.Util;\nclass C { void f(){ Util.go(); } }'

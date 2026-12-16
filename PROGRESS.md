@@ -97,12 +97,12 @@ Work lives in `pilot3/`. Every stage checks the pilot-1 and pilot-2 outputs by S
   - Day-180 exact coverage: 132/154 agent and 188/200 comparison methods.
   - Comparisons (±180 days, ≤30 candidates, stop at 2): 7/11 anchors have at least one, 5/11 have two; 10 comparison PRs give 200 methods. BentoBox anchors failed because nearby PRs are mostly agent PRs.
   - Six PRs with more than 20 methods supply 276 of the 354 methods.
-- **Section 5.** `human_audit_sample.csv` has 25 rows, all `pending_human_review`.
+- **Section 5.** `human_audit_sample.csv` has 55 rows, all `pending_human_review`: the original 25 (sized by judgment within the protocol's 25–30) plus 30 zero-gain agent rows, balanced across PRs (max 4 per PR), with verification pointers.
 - **Cost.** About 1.5 hours of incremental compute. 2.5 GiB of cache (blobless clones kept questdb at 198 MiB).
 
 ### Open decisions for the investigator
 
-1. Adjudicate the 25-row audit before any scale-up.
+1. Adjudicate the 55-row audit before any scale-up.
 2. Provide storage (about 70 GB projected for 554 repositories) or approve per-repository cleanup.
 3. Prespecify how PRs with more than 20 methods enter the estimates.
 4. Decide whether RQ2 stays same-repository and descriptive, or uses a preregistered cross-repository design.

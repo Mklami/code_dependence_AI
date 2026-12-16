@@ -25,7 +25,7 @@ $PY controls3.py                                         # independent diff-base
 # Sections 2-4: evidence and measurement
 $PY measure_sample3.py agent comparison                  # trees, RQ1a/RQ1b, override flags, control recall
 # Section 5-6
-$PY audit3.py                                            # human_audit_sample.csv (all rows pending_human_review)
+$PY audit3.py                                            # human_audit_sample.csv: 55 rows incl. 30 zero-gain, all pending_human_review
 $PY tables3.py                                           # report tables
 $PY archive3.py                                          # review archive (derived tables and notes only)
 ```

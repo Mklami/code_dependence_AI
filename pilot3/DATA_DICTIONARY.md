@@ -69,4 +69,4 @@ The `p2auto` variant is pilot 2's rule set without the five `AUDITED` patterns a
 
 ## Section 5 table
 
-`human_audit_sample.csv` has one row per audit item: stratum, pinned links, extractor outputs, rule reasons and the reviewer's question. `human_verdict` and `human_notes` are blank, and `review_status` is `pending_human_review` on every row.
+`human_audit_sample.csv` has one row per audit item: stratum, pinned links, extractor outputs, rule reasons and the reviewer's question. `human_verdict` and `human_notes` are blank, and `review_status` is `pending_human_review` on every row. Zero-gain rows (A26–A55) also fill `github_search` (GitHub code search for the name; current default branch, needs login), `day180_tree`, `git_grep_day180` (command for the pinned day-180 commit), `same_name_sites_day180` (JSON counts of day-180 same-name sites by action/rule), `site_pointers_day180` (JSON list, up to six `action | reason | caller class | pinned link`, hierarchy exclusions first) and `pr_share` (eligible zero-gain methods in that PR). These columns are blank for other strata.
