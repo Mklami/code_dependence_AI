@@ -1,0 +1,233 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr,followup_commits
+3918043648,339,agent_attributed,included,5,0,3,3,0,0,0,5,{},False,260
+3834684116,289,agent_attributed,no qualifying new implementation,1,0,0,0,0,0,0,1,{},False,280
+3825588455,276,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,286
+4028235112,374,agent_attributed,included,3,3,6,6,0,0,0,0,"{""test"": 20}",False,254
+3857701162,315,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3277723760,20,agent_attributed,included,15,14,27,26,1,20,0,30,"{""test"": 100}",True,202
+3857849554,318,agent_attributed,included,11,4,31,19,12,0,0,12,"{""test"": 10}",True,263
+3629085845,126,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+4181432856,407,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,242
+3799592849,241,agent_attributed,no qualifying new implementation,1,0,0,0,0,0,0,1,{},False,318
+3245464844,9,agent_attributed,no qualifying new implementation,4,15,0,0,0,0,0,38,"{""test"": 77}",False,191
+3552563546,68,agent_attributed,included,2,5,5,5,0,0,0,4,"{""test"": 21}",False,275
+3768370107,198,agent_attributed,included,5,2,10,9,1,0,0,4,"{""test"": 10}",False,320
+3834810581,290,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3753521100,194,agent_attributed,included,5,1,3,3,0,0,0,3,"{""test"": 2}",False,312
+3264573288,15,agent_attributed,included,14,24,4,4,0,0,0,24,"{""test"": 74}",False,196
+3876538083,330,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,263
+3526986760,57,agent_attributed,included,12,2,76,62,14,0,0,4,"{""test"": 20}",True,272
+3802224355,251,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,308
+3831198323,286,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3817705962,260,agent_attributed,included,4,3,13,2,11,0,0,3,"{""test"": 28}",False,297
+3857524708,314,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3824972555,274,agent_attributed,included,1,2,3,3,0,0,0,0,"{""test"": 10}",False,287
+3853835594,312,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3536309183,62,agent_attributed,included,9,1,5,5,0,0,0,10,"{""test"": 2}",False,276
+3704020863,175,agent_attributed,no production Java diff,0,34,0,0,0,0,0,0,{},False,319
+3579657472,89,agent_attributed,included,3,1,6,6,0,0,0,3,"{""test"": 30}",False,277
+3859380692,321,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3377539224,40,agent_attributed,no qualifying new implementation,140,162,0,0,0,0,0,1353,"{""test"": 656, ""generated"": 2}",False,206
+3698050776,167,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3603060861,99,agent_attributed,included,2,2,2,2,0,0,0,2,"{""test"": 7}",False,288
+3941637289,346,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,256
+3944605453,349,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3639254565,135,agent_attributed,included,6,0,12,6,6,0,0,7,{},False,317
+4125834959,397,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,245
+3801142118,245,agent_attributed,included,6,2,3,2,1,0,0,6,"{""test"": 6}",False,262
+3704060293,176,agent_attributed,no production Java diff,0,15,0,0,0,0,0,0,"{""test"": 8}",False,318
+3750016053,192,agent_attributed,included,15,0,109,91,18,0,0,10,{},True,314
+3707970648,179,agent_attributed,no production Java diff,0,14,0,0,0,0,0,0,{},False,314
+3786013042,214,agent_attributed,included,12,0,19,6,13,0,0,5,{},False,320
+4073369033,385,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,240
+3634935072,132,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+4006619739,369,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,262
+3861323167,322,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3835639268,291,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,281
+3579761173,90,agent_attributed,included,5,8,15,15,0,0,0,6,"{""test"": 31}",False,276
+3696406435,166,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3726462205,184,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,319
+3694983898,165,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3825624143,277,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3730045265,186,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+4073379062,386,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,243
+3255896293,14,agent_attributed,included,15,19,5,5,0,0,0,28,"{""test"": 105}",False,189
+3245432991,8,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,191
+3954157193,353,agent_attributed,no production Java diff,0,5,0,0,0,0,0,0,{},False,253
+4007562606,371,agent_attributed,no qualifying new implementation,1,0,0,0,0,0,0,1,{},False,256
+3287557723,22,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,201
+3718321181,182,agent_attributed,no qualifying new implementation,1,0,0,0,0,0,0,1,{},False,317
+3736190997,188,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,319
+4050896429,381,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,250
+3801088877,244,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,304
+3306121476,30,agent_attributed,included,5,4,1,1,0,0,0,2,"{""test"": 8}",False,191
+3918508223,340,agent_attributed,no production Java diff,0,3,0,0,0,0,0,0,"{""test"": 2}",False,259
+3316063625,35,agent_attributed,no qualifying new implementation,3,1,0,0,0,0,0,7,"{""test"": 3}",False,191
+3578366712,85,agent_attributed,no qualifying new implementation,1,1,0,0,0,0,0,2,"{""test"": 8}",False,280
+3656528959,143,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3832492715,288,agent_attributed,included,3,1,3,3,0,0,0,5,"{""test"": 9}",False,261
+3848522984,297,agent_attributed,included,3,1,2,2,0,0,0,2,"{""test"": 6}",False,276
+3862648035,326,agent_attributed,no qualifying new implementation,1,0,0,0,0,0,0,2,{},False,269
+4079054012,389,agent_attributed,no qualifying new implementation,3,2,0,0,0,0,0,6,"{""test"": 1, ""generated"": 1}",False,237
+4005149947,368,agent_attributed,included,12,3,4,4,0,0,0,13,"{""test"": 11}",False,257
+3301936147,28,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,193
+3604134372,102,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+4040946843,377,agent_attributed,included,2,1,1,1,0,0,0,1,"{""test"": 7}",False,253
+3244091422,6,agent_attributed,no qualifying new implementation,3,1,0,0,0,0,0,10,{},False,201
+3820908217,266,agent_attributed,included,5,0,1,0,1,0,0,2,{},False,295
+3953605833,352,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3830836638,284,agent_attributed,included,7,2,10,7,3,0,0,5,"{""test"": 12}",False,282
+4041028801,378,agent_attributed,included,3,2,3,3,0,0,0,2,"{""test"": 7}",False,252
+3246257731,10,agent_attributed,no qualifying new implementation,2,17,0,0,0,0,0,0,"{""test"": 4}",False,191
+3246617008,11,agent_attributed,no qualifying new implementation,10,10,0,0,0,0,0,25,"{""test"": 93}",False,198
+4008481810,373,agent_attributed,no qualifying new implementation,4,1,0,0,0,0,0,3,"{""test"": 2}",False,254
+3850988384,305,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,273
+3954836972,354,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,254
+3603849452,101,agent_attributed,no production Java diff,0,1,0,0,0,0,0,0,"{""test"": 5}",False,286
+3823812966,269,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,293
+3867206981,328,agent_attributed,no production Java diff,0,95,0,0,0,0,0,0,{},False,265
+3936786315,345,agent_attributed,included,3,11,8,8,0,0,0,27,"{""test"": 46}",False,255
+3757196746,195,agent_attributed,included,18,4,35,19,16,0,0,42,"{""test"": 33}",True,322
+3831370041,287,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3982958266,365,agent_attributed,no qualifying new implementation,1,1,0,0,0,0,0,0,"{""test"": 1}",False,266
+4181251911,406,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,244
+3781781110,212,agent_attributed,included,10,5,7,4,3,0,0,13,"{""test"": 47}",False,321
+3926286951,341,agent_attributed,no qualifying new implementation,2,0,0,0,0,0,0,3,{},False,258
+3969085161,359,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3984761762,366,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,265
+4098085087,392,agent_attributed,no qualifying new implementation,1,2,0,0,0,0,0,7,{},False,236
+3820741947,265,agent_attributed,included,8,0,5,0,5,0,0,11,{},False,296
+3244967392,7,agent_attributed,included,4,2,26,16,10,0,0,3,"{""test"": 19}",True,191
+3243996954,4,agent_attributed,included,3,2,6,6,0,0,0,2,"{""test"": 7}",False,201
+4076829887,388,agent_attributed,included,1,1,9,6,3,0,0,0,"{""test"": 13}",False,238
+3802253186,252,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,307
+3857816382,317,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3850631711,299,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3576096502,83,agent_attributed,included,21,5,16,16,0,0,0,38,{},False,280
+4073528225,387,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,239
+3602339097,98,agent_attributed,included,7,3,9,9,0,0,0,29,"{""test"": 27}",False,287
+3835666793,293,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3779035785,210,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,264
+3800872197,243,agent_attributed,included,9,4,25,20,5,0,0,2,"{""test"": 25}",True,316
+3802331853,253,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,299
+4004100443,367,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,262
+4039115156,376,agent_attributed,included,2,0,6,6,0,0,0,2,{},False,255
+3898435117,334,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+4171624493,402,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,247
+3794334691,238,agent_attributed,included,9,5,43,28,15,0,0,7,"{""test"": 45}",True,317
+3908504001,335,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,264
+3850678254,300,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3968396698,358,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+4154355264,399,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,242
+4079290294,390,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,236
+4180386700,404,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,245
+3850916349,303,agent_attributed,included,6,0,32,16,16,0,0,5,{},True,274
+3807483971,255,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,306
+3857867050,319,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3301640454,27,agent_attributed,included,6,6,44,30,14,0,0,7,"{""test"": 46}",True,192
+3911431432,336,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3560301321,78,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3693802784,164,agent_attributed,no production Java diff,0,11,0,0,0,0,0,0,{},False,323
+3802105408,250,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,309
+3286785737,21,agent_attributed,no qualifying new implementation,11,1,0,0,0,0,0,27,"{""generated"": 2}",False,201
+3601867968,95,agent_attributed,included,13,10,91,75,16,0,0,7,"{""test"": 112}",True,289
+3768361658,197,agent_attributed,no qualifying new implementation,2,6,0,0,0,0,0,4,"{""test"": 35}",False,321
+3579572135,87,agent_attributed,included,2,2,11,11,0,0,0,4,"{""test"": 26}",False,278
+3692216102,163,agent_attributed,no production Java diff,0,13,0,0,0,0,0,0,"{""test"": 6}",False,324
+3407189657,44,agent_attributed,included,7,4,13,7,6,0,0,8,"{""test"": 27}",False,230
+3698741512,169,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3794265872,237,agent_attributed,included,6,1,13,9,4,0,0,2,"{""test"": 15}",False,316
+4006626567,370,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,261
+3415064755,47,agent_attributed,included,5,2,2,1,1,0,0,6,"{""test"": 15}",False,215
+3637922375,133,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3660209930,144,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3640082891,137,agent_attributed,included,7,4,5,4,1,0,0,20,"{""test"": 25}",False,320
+3850938077,304,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3854774518,313,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,271
+3951085946,351,agent_attributed,no production Java diff,0,7,0,0,0,0,0,0,{},False,257
+3801860985,246,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,313
+3698741891,170,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3848536458,298,agent_attributed,included,1,1,1,1,0,0,0,1,"{""test"": 8}",False,275
+3782179367,213,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,321
+3844467852,294,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,278
+3982781011,364,agent_attributed,included,3,2,8,3,5,0,0,4,"{""test"": 6}",False,262
+3830562270,282,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+4164343862,400,agent_attributed,included,1,1,1,1,0,0,0,1,"{""test"": 2}",False,245
+3802020465,247,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,312
+3848451017,296,agent_attributed,included,2,2,5,5,0,0,0,1,"{""test"": 41}",False,277
+3814824969,257,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,302
+4008015164,372,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,255
+3638774815,134,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3802026921,249,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,311
+3687533493,160,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,325
+4180466785,405,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,243
+3630570640,127,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3889551642,332,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3698741224,168,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3791913650,236,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,318
+3551119869,67,agent_attributed,included,4,1,8,8,0,0,0,4,"{""test"": 9}",False,274
+3290247611,24,agent_attributed,no qualifying new implementation,3,3,0,0,0,0,0,5,"{""test"": 11}",False,195
+3308041925,33,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,191
+3496538068,50,agent_attributed,included,3,15,1,1,0,0,0,3,"{""test"": 113}",False,233
+3634173279,131,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3859221040,320,agent_attributed,included,3,2,1,1,0,0,0,8,{},False,268
+3770590648,200,agent_attributed,included,3,1,2,2,0,0,0,5,"{""test"": 1}",False,319
+3614218649,110,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3802024170,248,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,310
+3815247936,259,agent_attributed,no production Java diff,0,4,0,0,0,0,0,0,"{""test"": 23}",False,300
+3799775987,242,agent_attributed,included,4,1,14,14,0,0,0,4,"{""test"": 26}",False,317
+3954843093,355,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,255
+3579084298,86,agent_attributed,included,2,2,2,2,0,0,0,4,"{""test"": 28}",False,279
+3699595272,171,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3815143296,258,agent_attributed,no qualifying new implementation,1,0,0,0,0,0,0,0,{},False,298
+3850748448,301,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+4171717922,403,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,246
+3851946144,307,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3592282903,94,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3769709426,199,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,319
+3830888945,285,agent_attributed,included,2,7,2,2,0,0,0,2,"{""test"": 46}",False,279
+4100409009,395,agent_attributed,no production Java diff,0,1,0,0,0,0,0,0,{},False,235
+3290530898,25,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,194
+3949463914,350,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3739273607,190,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,322
+3243967831,3,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,202
+3676691061,151,agent_attributed,included,8,6,61,43,18,0,0,4,"{""test"": 93}",True,317
+3867476588,329,no_detected_agent,no qualifying new implementation,2,120,0,0,0,0,0,2,"{""test"": 87}",False,263
+3892188578,333,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,266
+3969810652,360,no_detected_agent,included,3,0,1,0,1,0,0,7,{},False,261
+3866997669,327,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,267
+3862352149,325,no_detected_agent,no production Java diff,0,33,0,0,0,0,0,0,"{""test"": 2}",False,270
+3913586301,337,no_detected_agent,included,5,3,3,2,1,0,0,7,"{""test"": 3}",False,264
+3826991674,279,no_detected_agent,included,4,0,4,3,1,0,0,14,{},False,283
+4052407402,384,no_detected_agent,included,3,1,5,3,2,0,0,9,{},False,249
+3980370358,362,no_detected_agent,included,4,0,1,0,1,0,0,9,{},False,254
+3266253386,17,no_detected_agent,included,2,1,2,2,0,0,0,1,"{""test"": 9}",False,191
+3241979461,2,no_detected_agent,included,2,1,2,2,0,0,0,1,"{""test"": 3}",False,203
+3554211600,69,no_detected_agent,no production Java diff,0,2,0,0,0,0,0,0,"{""test"": 4}",False,274
+3550238469,65,no_detected_agent,included,3,4,6,5,1,0,0,1,"{""test"": 9}",False,274
+3566432833,81,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,280
+3541956247,64,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,275
+3538864816,63,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,276
+3534123313,60,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,272
+3528918738,59,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,262
+3484306127,48,no_detected_agent,no qualifying new implementation,2,1,0,0,0,0,0,0,{},False,231
+3624116491,117,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,304
+3630887503,130,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,318
+3630862401,129,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,317
+3630789780,128,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,316
+3629081975,125,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3664851268,145,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,319
+3707507067,177,no_detected_agent,no production Java diff,0,5,0,0,0,0,0,0,"{""test"": 16}",False,320
+3814413675,256,no_detected_agent,no qualifying new implementation,3,0,0,0,0,0,0,4,{},False,305
+3818037825,261,no_detected_agent,included,5,0,4,0,4,0,0,13,{},False,292
+3824422638,272,no_detected_agent,included,2,0,3,2,1,0,0,2,{},False,291
+3824386929,270,no_detected_agent,included,2,0,2,1,1,0,0,1,{},False,290
+3723648637,183,no_detected_agent,no qualifying new implementation,6,3,0,0,0,0,0,7,{},False,318
+3707574796,178,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,316
+3668876262,148,no_detected_agent,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3672826135,149,no_detected_agent,no production Java diff,0,1,0,0,0,0,0,0,"{""test"": 11}",False,328
+3668032003,147,no_detected_agent,no production Java diff,0,1,0,0,0,0,0,0,{},False,318
+3821706450,267,no_detected_agent,included,2,0,1,0,1,0,0,2,{},False,288
+3824401578,271,no_detected_agent,included,2,0,1,0,1,0,0,2,{},False,289
+3825720134,278,no_detected_agent,included,7,0,7,1,6,0,0,13,{},False,285
+4130883165,398,no_detected_agent,included,5,2,2,0,2,0,0,6,{},False,244

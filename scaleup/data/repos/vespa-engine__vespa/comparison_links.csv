@@ -1,0 +1,11 @@
+anchor_pr_id,anchor,candidate,candidate_pr_id,rank,seconds,candidate_status,candidate_reason,selected_main,selected_inclusive,reused,status,pool,processed,eligible,inclusive
+4027494831,36102,36095,4024196342,1,664,ineligible,automation/AI metadata,False,False,False,,,,,
+4027494831,36102,36104,4027742070,2,2058,ineligible,no Java diff,False,False,False,,,,,
+4027494831,36102,36093,4022472452,3,2758,eligible,included,True,True,False,,,,,
+4027494831,36102,36100,4027401822,4,3385,eligible,included,True,True,False,,,,,
+4027494831,36102,,,,,,,,,,two eligible,512,4,2,2
+3997033586,36045,36278,4111522732,1,48474,ineligible,no production Java diff,False,False,False,,,,,
+3997033586,36045,36279,4115775749,2,68007,ineligible,no production Java diff,False,False,False,,,,,
+3997033586,36045,36273,4107112969,3,81817,eligible,included,True,True,False,,,,,
+3997033586,36045,36276,4108347112,4,100654,eligible,included,True,True,False,,,,,
+3997033586,36045,,,,,,,,,,two eligible,318,4,2,2

@@ -1,0 +1,29 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr
+4034729346,25248,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False
+4090491530,25350,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+4058514042,25295,agent_attributed,no qualifying new implementation,4,3,0,0,0,0,0,0,{},False
+4175170548,25510,agent_attributed,no qualifying new implementation,6,1,0,0,0,0,0,5,"{""test"": 2}",False
+4100027490,25370,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False
+3854949234,24830,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+4141925116,25457,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False
+3876356235,24893,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+3926557719,24981,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+4090972985,25351,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+3890754584,24920,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False
+4107515844,25385,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False
+4110154137,25396,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False
+4025034841,25223,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False
+3818161332,24744,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False
+3812734773,24725,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False
+4026761212,25227,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False
+4056458466,25284,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False
+4102616626,25377,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False
+4091421410,25352,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False
+4143917431,25461,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False
+4085833845,25344,agent_attributed,no qualifying new implementation,1,1,0,0,0,0,0,2,"{""test"": 8}",False
+3652614919,24326,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+4057035497,25287,agent_attributed,no qualifying new implementation,1,0,0,0,0,0,0,0,{},False
+3886922772,24914,agent_attributed,no qualifying new implementation,1,0,0,0,0,0,0,0,{},False
+3452284328,23755,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False
+3803177092,24696,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+4058187529,25293,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False

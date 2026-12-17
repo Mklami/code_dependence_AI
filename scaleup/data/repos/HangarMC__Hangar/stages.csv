@@ -1,0 +1,4 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr,followup_commits
+4040830233,1541,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,133
+3903251333,1538,agent_attributed,no production Java diff,0,6,0,0,0,0,0,0,"{""test"": 31}",False,22
+3902872473,1537,agent_attributed,included,35,0,11,11,0,0,0,21,{},False,23

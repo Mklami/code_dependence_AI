@@ -1,0 +1,60 @@
+origin,repo,reason,n
+agent_attributed,BG-Software-LLC/SuperiorSkyblock2,set aside: existing declaration edited or moved,2
+agent_attributed,BentoBoxWorld/BentoBox,new method in non-production file: test,57
+agent_attributed,BentoBoxWorld/BentoBox,scope production,91
+agent_attributed,BentoBoxWorld/BentoBox,set aside: existing declaration edited or moved,16
+agent_attributed,BentoBoxWorld/BentoBox,set aside: possible partial extraction from edited method,3
+agent_attributed,BentoBoxWorld/BentoBox,trivial: getter,8
+agent_attributed,DataDog/java-dogstatsd-client,new method in non-production file: benchmark,26
+agent_attributed,apache/casbin-jcasbin,new method in non-production file: test,2
+agent_attributed,apache/casbin-jcasbin,scope production,8
+agent_attributed,apache/pulsar,new method in non-production file: test,9
+agent_attributed,apache/pulsar,set aside: existing declaration edited or moved,9
+agent_attributed,domaframework/doma,new method in non-production file: test,64
+agent_attributed,domaframework/doma,set aside: existing declaration edited or moved,4
+agent_attributed,eladnava/redalert-android,set aside: existing declaration edited or moved,1
+agent_attributed,jbangdev/jbang,new method in non-production file: test,20
+agent_attributed,jbangdev/jbang,scope production,5
+agent_attributed,jbangdev/jbang,set aside: existing declaration edited or moved,10
+agent_attributed,modelcontextprotocol/java-sdk,new method in non-production file: test,3
+agent_attributed,mzmine/mzmine,new method in non-production file: test,7
+agent_attributed,mzmine/mzmine,scope production,5
+agent_attributed,mzmine/mzmine,set aside: existing declaration edited or moved,27
+agent_attributed,questdb/questdb,new method in non-production file: test,130
+agent_attributed,questdb/questdb,scope production,120
+agent_attributed,questdb/questdb,set aside: existing declaration edited or moved,18
+agent_attributed,questdb/questdb,set aside: possible signature change,1
+agent_attributed,questdb/questdb,trivial: getter,17
+agent_attributed,questdb/questdb,trivial: literal,24
+agent_attributed,questdb/questdb,trivial: setter,4
+agent_attributed,questdb/questdb,triviality unresolved (retained),8
+agent_attributed,spotbugs/spotbugs,new method in non-production file: test,9
+agent_attributed,spotbugs/spotbugs,scope test,6
+agent_attributed,spotbugs/spotbugs,set aside: existing declaration edited or moved,2
+no_detected_agent,apache/casbin-jcasbin,scope production,2
+no_detected_agent,apache/casbin-jcasbin,set aside: existing declaration edited or moved,19
+no_detected_agent,mzmine/mzmine,scope production,104
+no_detected_agent,mzmine/mzmine,set aside: existing declaration edited or moved,29
+no_detected_agent,mzmine/mzmine,set aside: possible edited move or rename,2
+no_detected_agent,mzmine/mzmine,set aside: possible rewritten declaration in related type,5
+no_detected_agent,mzmine/mzmine,trivial: empty body,2
+no_detected_agent,mzmine/mzmine,trivial: getter,7
+no_detected_agent,mzmine/mzmine,trivial: literal,14
+no_detected_agent,mzmine/mzmine,trivial: setter,2
+no_detected_agent,questdb/questdb,new method in non-production file: test,188
+no_detected_agent,questdb/questdb,scope production,107
+no_detected_agent,questdb/questdb,set aside: existing declaration edited or moved,71
+no_detected_agent,questdb/questdb,set aside: identical body of a removed or edited declaration,10
+no_detected_agent,questdb/questdb,set aside: possible edited move or rename,1
+no_detected_agent,questdb/questdb,set aside: possible partial extraction from edited method,6
+no_detected_agent,questdb/questdb,set aside: possible rewritten declaration in related type,5
+no_detected_agent,questdb/questdb,set aside: possible signature change,6
+no_detected_agent,questdb/questdb,trivial: empty body,3
+no_detected_agent,questdb/questdb,trivial: getter,13
+no_detected_agent,questdb/questdb,trivial: literal,2
+no_detected_agent,questdb/questdb,trivial: setter,1
+no_detected_agent,questdb/questdb,triviality unresolved (retained),3
+no_detected_agent,spotbugs/spotbugs,new method in non-production file: test,51
+no_detected_agent,spotbugs/spotbugs,scope production,6
+no_detected_agent,spotbugs/spotbugs,scope test,44
+no_detected_agent,spotbugs/spotbugs,trivial: empty body,1

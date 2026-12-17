@@ -1,0 +1,6 @@
+sha,commit_time,status,owners,seconds,candidates,source_files,syntax,jars,release,bind_errors,failed_modules,scope
+90815bf577794a1a6ff339ee38aaa1dd60386b0b,2026-03-18T05:45:24+00:00,ok,272,92.0,316,461,0,66,17,3804,0,"{""production"": 461, ""test"": 40}"
+14ccf96d0e0eda2edb6a4bc2f580f5ab338cace4,2026-04-16T02:16:16+00:00,ok,272,39.7,408,567,0,82,17,8035,0,"{""production"": 567, ""test"": 91}"
+1a19ce8813180c2682bc90c9120c5d2414baf172,2026-05-09T06:41:13+00:00,ok,272,21.2,414,574,0,82,17,8148,0,"{""production"": 574, ""test"": 108}"
+687233971c3725ce18b22519e4a2908764cd3047,2026-06-16T03:28:12+00:00,ok,272,52.7,710,1121,0,82,17,7877,0,"{""production"": 1000, ""test"": 432, ""uncertain"": 121}"
+7cac0e3d370511d64f0b578e782b0a5988c1af79,2026-09-14T04:24:16+00:00,ok,272,77.5,816,1278,0,76,17,9367,0,"{""production"": 1146, ""test"": 553, ""uncertain"": 132}"

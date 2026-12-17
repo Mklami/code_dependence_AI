@@ -1,0 +1,5 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr
+2883234345,163,agent_attributed,no qualifying new implementation,3,0,0,0,0,0,0,1,{},False
+2895758383,165,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False
+3384618714,211,agent_attributed,no qualifying new implementation,2,2,0,0,0,0,0,2,"{""test"": 21}",False
+3730298864,238,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False

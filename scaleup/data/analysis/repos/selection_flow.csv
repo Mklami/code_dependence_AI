@@ -1,0 +1,37 @@
+stage,origin,n,reason
+frame agent PRs in processed repositories,agent_attributed,1154,
+verification,agent_attributed,932,verified
+verification,agent_attributed,159,not merged into the frozen target branch
+verification,agent_attributed,60,landed commit absent from frozen first-parent chain
+verification,agent_attributed,3,integration unverified: unverifiable range
+introduction,agent_attributed,327,no Java diff
+introduction,agent_attributed,243,included
+introduction,agent_attributed,212,no qualifying new implementation
+introduction,agent_attributed,148,no production Java diff
+introduction,agent_attributed,2,incomplete parse of changed production files
+PRs yielding >=1 production method,agent_attributed,243,
+PRs yielding >=1 nontrivial production method,agent_attributed,235,
+PRs yielding only trivial production methods,agent_attributed,8,
+introduction,no_detected_agent,109,no Java diff
+introduction,no_detected_agent,72,no qualifying new implementation
+introduction,no_detected_agent,66,included
+introduction,no_detected_agent,19,no production Java diff
+PRs yielding >=1 production method,no_detected_agent,66,
+PRs yielding >=1 nontrivial production method,no_detected_agent,59,
+PRs yielding only trivial production methods,no_detected_agent,7,
+comparison candidates screened,no_detected_agent,701,ineligible: AIDev index (agent PR)
+comparison candidates screened,no_detected_agent,440,ineligible: automation/AI metadata
+comparison candidates screened,no_detected_agent,109,ineligible: no Java diff
+comparison candidates screened,no_detected_agent,72,ineligible: no qualifying new implementation
+comparison candidates screened,no_detected_agent,59,eligible: included
+comparison candidates screened,no_detected_agent,19,ineligible: no production Java diff
+comparison candidates screened,no_detected_agent,7,trivial-only: included
+comparison candidates screened,no_detected_agent,5,ineligible: integration unverified: unverifiable range
+comparison candidates screened,no_detected_agent,3,ineligible: landed commit absent from frozen first-parent chain
+comparison candidates screened,no_detected_agent,1,ineligible: integration unverified: unverified merge parents
+anchor comparison outcome,agent_attributed,148,pool exhausted
+anchor comparison outcome,agent_attributed,91,two eligible
+anchor comparison outcome,agent_attributed,4,search failed: gh: Validation Failed (HTTP 422)
+anchors with >=1 eligible comparison,agent_attributed,145,
+anchors with 2 eligible comparisons,agent_attributed,91,
+comparison links reused across anchors,no_detected_agent,177,

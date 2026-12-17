@@ -1,0 +1,9 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr
+4078193819,40,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False
+4078226858,41,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False
+4075005502,16,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False
+4077712902,32,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False
+4077733871,34,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False
+4077938997,37,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False
+4078234748,42,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False
+4106191010,139,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False

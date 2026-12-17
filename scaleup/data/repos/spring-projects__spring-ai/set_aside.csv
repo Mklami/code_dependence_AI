@@ -1,0 +1,2 @@
+path,signature,reason,prior,trivial,pr_id,number,origin
+spring-ai-model/src/main/java/org/springframework/ai/embedding/TokenCountBatchingStrategy.java,org.springframework.ai.embedding.TokenCountBatchingStrategy#batch(List),existing declaration edited or moved,org.springframework.ai.embedding.TokenCountBatchingStrategy#batch(List),nontrivial,4014164438,5528,agent_attributed

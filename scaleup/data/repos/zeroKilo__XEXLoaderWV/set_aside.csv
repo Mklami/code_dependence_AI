@@ -1,0 +1,6 @@
+path,signature,reason,prior,trivial,pr_id,number,origin
+XEXLoaderWV/src/main/java/xexloaderwv/PDBFile.java,xexloaderwv.PDBFile#ReadRootStreams(byte[]),existing declaration edited or moved,xexloaderwv.PDBFile#ReadRootStreams(byte[]),nontrivial,4121799470,33,agent_attributed
+XEXLoaderWV/src/main/java/xexloaderwv/TPIStream.java,"xexloaderwv.TPIStream#ImportTypeRecords(Program,TaskMonitor)",existing declaration edited or moved,"xexloaderwv.TPIStream#ImportTypeRecords(Program,TaskMonitor)",nontrivial,4121799470,33,agent_attributed
+XEXLoaderWV/src/main/java/xexloaderwv/TPIStream.java,xexloaderwv.TPIStream#AddArrayType(TypeRecord.LR_Array),existing declaration edited or moved,xexloaderwv.TPIStream#AddArrayType(TypeRecord.LR_Array),nontrivial,4121799470,33,agent_attributed
+XEXLoaderWV/src/main/java/xexloaderwv/TPIStream.java,xexloaderwv.TPIStream#AddEnumType(TypeRecord.LR_Enum),existing declaration edited or moved,xexloaderwv.TPIStream#AddEnumType(TypeRecord.LR_Enum),nontrivial,4121799470,33,agent_attributed
+XEXLoaderWV/src/main/java/xexloaderwv/XEXHeader.java,"xexloaderwv.XEXHeader#ProcessPData(byte[],Program,TaskMonitor)",existing declaration edited or moved,"xexloaderwv.XEXHeader#ProcessPData(byte[],Program,TaskMonitor)",nontrivial,4121799470,33,agent_attributed

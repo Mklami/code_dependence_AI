@@ -1,0 +1,18 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr,followup_commits
+3933910388,928,agent_attributed,included,5,4,33,20,13,0,0,4,{},True,67
+4036139631,930,no_detected_agent,no qualifying new implementation,2,0,0,0,0,0,0,3,{},False,66
+4122518646,935,no_detected_agent,no production Java diff,0,1,0,0,0,0,0,0,{},False,67
+4122686567,936,no_detected_agent,no qualifying new implementation,1,0,0,0,0,0,0,1,{},False,66
+4123167212,937,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,65
+4123733164,938,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,64
+4123818569,939,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,63
+4130503277,940,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4130995474,942,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4131066574,943,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,60
+4147370523,944,no_detected_agent,no qualifying new implementation,5,0,0,0,0,0,0,7,{},False,59
+4147494212,945,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,58
+4066605041,933,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,63
+4066489095,932,no_detected_agent,no qualifying new implementation,1,1,0,0,0,0,0,1,"{""test"": 5}",False,64
+4059623290,931,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,64
+3919335201,927,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3971104345,929,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,

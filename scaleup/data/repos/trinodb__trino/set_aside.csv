@@ -1,0 +1,2 @@
+path,signature,reason,prior,trivial,pr_id,number,origin
+core/trino-main/src/main/java/io/trino/execution/executor/dedicated/TaskEntry.java,io.trino.execution.executor.dedicated.TaskEntry#destroy(),existing declaration edited or moved,io.trino.execution.executor.dedicated.TaskEntry#destroy(),nontrivial,3449873943,26708,agent_attributed

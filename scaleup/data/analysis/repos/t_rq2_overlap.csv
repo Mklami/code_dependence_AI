@@ -1,0 +1,3 @@
+origin,methods,repositories,prs,public,cross_class,override_at_merge,static,baseline_external_caller,cc_q1_median_q3,nloc_q1_median_q3,day0_L_q1_median_q3
+agent_attributed,3576,31,235,2418,2339,1379,611,638,1/2/4,3/7/13,0/0/0
+no_detected_agent,514,16,59,292,336,125,127,106,1/2/4,3/7/15,0/0/0

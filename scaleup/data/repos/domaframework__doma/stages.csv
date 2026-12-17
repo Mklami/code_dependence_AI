@@ -1,0 +1,116 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr,followup_commits
+3300211190,1418,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,92
+3219044728,1392,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,98
+3347258456,1426,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,97
+3126115466,1359,agent_attributed,no qualifying new implementation,3,2,0,0,0,0,0,4,"{""test"": 64}",False,120
+3501866467,1453,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,115
+3263718160,1411,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,89
+3146099677,1369,agent_attributed,no qualifying new implementation,1,0,0,0,0,0,0,0,{},False,113
+3264940326,1413,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,85
+3225015353,1396,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,97
+3210305837,1386,agent_attributed,included,14,6,19,10,9,0,0,6,"{""test"": 9}",False,105
+3246209972,1401,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,96
+3458954975,1438,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,120
+3264887920,1412,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,86
+3246186380,1400,agent_attributed,included,23,16,15,11,4,0,0,43,"{""test"": 30}",False,93
+3203960707,1384,agent_attributed,included,10,13,7,5,2,0,0,4,"{""test"": 27}",False,107
+3215605215,1388,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,103
+3484647872,1450,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,114
+3122772521,1357,agent_attributed,included,36,1,6,5,1,0,0,34,{},False,123
+3484754015,1451,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,113
+3223510144,1393,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,100
+3263105050,1409,agent_attributed,included,16,10,17,17,0,1,0,22,"{""test"": 56}",False,92
+4077327317,1548,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,129
+3128082600,1362,agent_attributed,integration unverified: unverifiable range,,,0,0,0,0,0,0,,False,
+3037549293,1322,agent_attributed,no qualifying new implementation,95,4,0,0,0,0,0,0,{},False,139
+3126305166,1360,agent_attributed,no qualifying new implementation,3,3,0,0,0,0,0,3,"{""test"": 67}",False,119
+3202616987,1380,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,110
+3263659551,1410,agent_attributed,included,3,1,1,1,0,0,0,2,"{""test"": 2}",False,90
+4104866366,1559,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,124
+4075821206,1547,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3146085229,1368,agent_attributed,included,3,0,1,0,1,0,0,4,{},False,114
+3232104983,1399,agent_attributed,no qualifying new implementation,1,3,0,0,0,0,0,1,{},False,95
+3140574081,1367,agent_attributed,included,2,3,4,2,2,0,0,27,"{""test"": 50}",False,115
+4074274527,1544,agent_attributed,no production Java diff,0,3,0,0,0,0,0,0,"{""test"": 3}",False,136
+3121066204,1356,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,124
+4075348150,1546,agent_attributed,no qualifying new implementation,4,2,0,0,0,0,0,4,"{""test"": 4}",False,132
+3147297128,1370,agent_attributed,no production Java diff,0,1,0,0,0,0,0,0,{},False,114
+4105381203,1561,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,121
+4074108226,1543,agent_attributed,included,9,7,8,8,0,1,0,3,"{""generated"": 2, ""test"": 9}",False,138
+3517662736,1457,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,114
+3224941858,1395,agent_attributed,integration unverified: unverifiable range,,,0,0,0,0,0,0,,False,
+3215718023,1389,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,102
+3205821077,1385,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,106
+3224818439,1394,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,99
+3210817670,1387,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3217807090,1390,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3203614950,1383,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3203614537,1382,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3198194878,1379,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3188964438,1378,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3230567880,1398,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3187381083,1377,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3185629207,1376,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3172810540,1375,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3246690560,1402,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3247576187,1403,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3168792223,1373,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3247972813,1404,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3168791996,1372,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3249873518,1405,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3249873745,1406,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3262433614,1408,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3158481301,1371,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3275343114,1414,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3281316713,1415,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3138732886,1366,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3137077002,1365,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3132160949,1364,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3129199099,1363,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3293032974,1416,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3304126880,1419,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3306319966,1420,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3309974901,1421,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3321980479,1422,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3324292989,1423,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3126787848,1361,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3122790536,1358,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3121053280,1355,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3102924496,1354,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3101566873,1353,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3071701575,1345,no_detected_agent,included,4,4,9,9,0,0,0,0,"{""test"": 16}",False,125
+3097951520,1352,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3095518190,1351,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3088997474,1350,no_detected_agent,included,21,0,6,6,0,0,0,50,{},False,127
+3340316219,1425,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4072577879,1542,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4075267082,1545,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4077633651,1549,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4081420740,1551,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4081420149,1550,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4081940629,1552,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4046337581,1539,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4096887405,1556,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4099370659,1557,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4100560346,1558,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4034153785,1538,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4104867318,1560,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4090216059,1553,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4092606430,1555,no_detected_agent,included,2,1,1,1,0,0,0,7,"{""test"": 3}",False,120
+3997960365,1532,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3969374356,1530,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4107759768,1562,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4021901687,1537,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4014180590,1535,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4123796052,1563,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4005051829,1534,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4151215815,1565,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4001408188,1533,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4152963545,1566,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4145679202,1564,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3980684833,1531,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3947690150,1529,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3944434668,1528,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3941388054,1527,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3937464831,1526,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3928629413,1525,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,

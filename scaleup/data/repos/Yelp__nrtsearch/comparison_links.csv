@@ -1,0 +1,18 @@
+anchor_pr_id,anchor,candidate,candidate_pr_id,rank,seconds,candidate_status,candidate_reason,selected_main,selected_inclusive,reused,status,pool,processed,eligible,inclusive
+3933910388,928,930,4036139631,1,27,ineligible,no qualifying new implementation,False,False,False,,,,,
+3933910388,928,935,4122518646,2,260322,ineligible,no production Java diff,False,False,False,,,,,
+3933910388,928,936,4122686567,3,264295,ineligible,no qualifying new implementation,False,False,False,,,,,
+3933910388,928,937,4123167212,4,265934,ineligible,no Java diff,False,False,False,,,,,
+3933910388,928,938,4123733164,5,272275,ineligible,no Java diff,False,False,False,,,,,
+3933910388,928,939,4123818569,6,275655,ineligible,no Java diff,False,False,False,,,,,
+3933910388,928,940,4130503277,7,356922,ineligible,automation/AI metadata,False,False,False,,,,,
+3933910388,928,942,4130995474,8,362943,ineligible,automation/AI metadata,False,False,False,,,,,
+3933910388,928,943,4131066574,9,426697,ineligible,no Java diff,False,False,False,,,,,
+3933910388,928,944,4147370523,10,532314,ineligible,no qualifying new implementation,False,False,False,,,,,
+3933910388,928,945,4147494212,11,536909,ineligible,no Java diff,False,False,False,,,,,
+3933910388,928,933,4066605041,12,609408,ineligible,no Java diff,False,False,False,,,,,
+3933910388,928,932,4066489095,13,686945,ineligible,no qualifying new implementation,False,False,False,,,,,
+3933910388,928,931,4059623290,14,777033,ineligible,no Java diff,False,False,False,,,,,
+3933910388,928,927,3919335201,15,779501,ineligible,automation/AI metadata,False,False,False,,,,,
+3933910388,928,929,3971104345,16,1973053,ineligible,automation/AI metadata,False,False,False,,,,,
+3933910388,928,,,,,,,,,,pool exhausted,16,16,0,0

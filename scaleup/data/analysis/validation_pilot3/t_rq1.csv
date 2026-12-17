@@ -1,0 +1,35 @@
+table,group,methods,day0_present,day0_exact,day0_any_external,day0_any_unknown,day180_present,gain_exact_known,confirmed_gain,confirmed_zero,gain_unknown,gain_fraction_known,gain_fraction_unknown_as_zero,gain_fraction_unknown_as_positive,mean_exact_gain,any_followup_gain,any_followup_unknown,lost_confirmed,net_exact_known,promoted_to_override
+main,agent_attributed | all,168,168,147,36,20,162,144,0,144,24,0.0,0.0,0.1429,0.0,0,28,1,141,1
+main,agent_attributed | cross-class opportunity,132,132,111,36,20,128,110,0,110,22,0.0,0.0,0.1667,0.0,0,26,1,107,1
+main,agent_attributed | direct-call opportunity (non-override),55,55,45,35,9,55,44,0,44,11,0.0,0.0,0.2,0.0,0,11,1,45,1
+main,agent_attributed | override at merge,77,77,66,1,11,73,66,0,66,11,0.0,0.0,0.1429,0.0,0,15,0,62,0
+main,agent_attributed | visibility=package,4,4,4,1,0,4,4,0,4,0,0.0,0.0,0.0,0.0,0,0,0,4,0
+main,agent_attributed | visibility=private,36,36,36,0,0,34,34,0,34,2,0.0,0.0,0.0556,0.0,0,2,0,34,0
+main,agent_attributed | visibility=protected,6,6,4,0,2,2,0,0,0,6,,0.0,1.0,,0,6,0,0,0
+main,agent_attributed | visibility=public,122,122,103,35,18,122,106,0,106,16,0.0,0.0,0.1311,0.0,0,20,1,103,1
+main,agent_attributed | type access=package,21,21,21,5,0,21,21,0,21,0,0.0,0.0,0.0,0.0,0,0,0,21,0
+main,agent_attributed | type access=public,147,147,126,31,20,141,123,0,123,24,0.0,0.0,0.1633,0.0,0,28,1,120,1
+main,agent_attributed | baseline CC 1,94,94,80,23,14,94,83,0,83,11,0.0,0.0,0.117,0.0,0,15,1,80,1
+main,agent_attributed | baseline CC 2-3,34,34,28,8,6,32,26,0,26,8,0.0,0.0,0.2353,0.0,0,8,0,26,0
+main,agent_attributed | baseline CC 4-9,35,35,34,5,0,33,32,0,32,3,0.0,0.0,0.0857,0.0,0,3,0,32,0
+main,agent_attributed | baseline CC >=10,5,5,5,0,0,3,3,0,3,2,0.0,0.0,0.4,0.0,0,2,0,3,0
+main,agent_attributed | baseline external caller=True,36,36,35,36,0,36,34,0,34,2,0.0,0.0,0.0556,0.0,0,2,1,35,0
+main,agent_attributed | baseline external caller=False,112,112,112,0,0,106,106,0,106,6,0.0,0.0,0.0536,0.0,0,6,0,106,1
+main,agent_attributed | baseline external caller=None,20,20,0,0,20,20,4,0,4,16,0.0,0.0,0.8,0.0,0,20,0,0,0
+main,no_detected_agent | all,173,173,172,52,0,170,160,8,154,11,0.0494,0.0462,0.1098,0.0437,8,11,1,169,1
+main,no_detected_agent | cross-class opportunity,100,100,99,51,0,97,87,8,81,11,0.0899,0.08,0.19,0.0805,8,11,1,96,1
+main,no_detected_agent | direct-call opportunity (non-override),68,68,68,47,0,67,59,7,54,7,0.1148,0.1029,0.2059,0.1017,7,7,1,67,1
+main,no_detected_agent | override at merge,34,34,33,4,0,32,30,1,29,4,0.0333,0.0294,0.1471,0.0333,1,4,0,31,0
+main,no_detected_agent | visibility=package,10,10,10,6,0,10,10,0,10,0,0.0,0.0,0.0,0.0,0,0,0,10,0
+main,no_detected_agent | visibility=private,71,71,71,1,0,71,71,0,71,0,0.0,0.0,0.0,0.0,0,0,0,71,0
+main,no_detected_agent | visibility=protected,2,2,2,1,0,2,2,0,2,0,0.0,0.0,0.0,0.0,0,0,0,2,0
+main,no_detected_agent | visibility=public,90,90,89,44,0,87,77,8,71,11,0.1013,0.0889,0.2111,0.0909,8,11,1,86,1
+main,no_detected_agent | type access=package,15,15,15,3,0,14,12,0,12,3,0.0,0.0,0.2,0.0,0,3,0,14,0
+main,no_detected_agent | type access=public,158,158,157,49,0,156,148,8,142,8,0.0533,0.0506,0.1013,0.0473,8,8,1,155,1
+main,no_detected_agent | baseline CC 1,73,73,72,25,0,71,66,2,64,7,0.0303,0.0274,0.1233,0.0455,2,7,0,70,0
+main,no_detected_agent | baseline CC 2-3,46,46,46,14,0,46,43,2,42,2,0.0455,0.0435,0.087,0.0233,2,2,1,46,1
+main,no_detected_agent | baseline CC 4-9,43,43,43,9,0,42,41,1,40,2,0.0244,0.0233,0.0698,0.0244,1,2,0,42,0
+main,no_detected_agent | baseline CC >=10,11,11,11,4,0,11,10,3,8,0,0.2727,0.2727,0.2727,0.2,3,0,0,11,0
+main,no_detected_agent | baseline external caller=True,52,52,51,52,0,51,41,8,35,9,0.186,0.1538,0.3269,0.1707,8,9,1,50,1
+main,no_detected_agent | baseline external caller=False,121,121,121,0,0,119,119,0,119,2,0.0,0.0,0.0165,0.0,0,2,0,119,0
+main,no_detected_agent | baseline external caller=None,0,0,0,0,0,0,0,0,0,0,,,,,0,0,0,0,0

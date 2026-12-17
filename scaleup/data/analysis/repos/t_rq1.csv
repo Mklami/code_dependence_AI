@@ -1,0 +1,38 @@
+table,group,methods,day0_present,day0_exact,day0_any_external,day0_any_unknown,day180_present,gain_exact_known,confirmed_gain,confirmed_zero,gain_unknown,gain_fraction_known,gain_fraction_unknown_as_zero,gain_fraction_unknown_as_positive,mean_exact_gain,any_followup_gain,any_followup_unknown,lost_confirmed,net_exact_known,promoted_to_override
+main,agent_attributed | all,3576,3576,3181,638,359,3125,2670,87,2607,882,0.0323,0.0243,0.271,0.0461,89,905,22,2674,5
+main,agent_attributed | cross-class opportunity,2339,2339,1995,605,310,2080,1668,83,1609,647,0.0491,0.0355,0.3121,0.0659,85,670,22,1675,5
+main,agent_attributed | direct-call opportunity (non-override),1202,1202,1006,582,165,1006,763,81,705,416,0.1031,0.0674,0.4135,0.1429,83,428,22,779,5
+main,agent_attributed | override at merge,1379,1379,1224,27,151,1279,1108,2,1107,270,0.0018,0.0015,0.1972,0.0009,2,281,0,1097,0
+main,agent_attributed | visibility=package,121,121,115,43,5,110,103,1,102,18,0.0097,0.0083,0.157,0.0097,1,26,0,103,0
+main,agent_attributed | visibility=private,962,962,932,13,30,813,786,4,782,176,0.0051,0.0042,0.1871,0.0165,4,176,0,785,0
+main,agent_attributed | visibility=protected,75,75,62,13,12,57,40,0,40,35,0.0,0.0,0.4667,0.0,0,35,0,38,0
+main,agent_attributed | visibility=public,2418,2418,2072,569,312,2145,1741,82,1683,653,0.0465,0.0339,0.304,0.0626,84,668,22,1748,5
+main,agent_attributed | type access=package,328,328,308,27,19,316,302,0,302,26,0.0,0.0,0.0793,0.0,0,35,0,299,0
+main,agent_attributed | type access=private,229,229,216,20,11,191,178,0,178,51,0.0,0.0,0.2227,0.0,0,51,0,178,0
+main,agent_attributed | type access=protected,1,1,1,0,0,1,1,0,1,0,0.0,0.0,0.0,0.0,0,0,0,1,0
+main,agent_attributed | type access=public,3018,3018,2656,591,329,2617,2189,87,2126,805,0.0393,0.0288,0.2956,0.0562,89,819,22,2196,5
+main,agent_attributed | baseline CC 1,1634,1634,1424,324,192,1395,1156,32,1133,469,0.0275,0.0196,0.3066,0.0346,33,485,12,1155,4
+main,agent_attributed | baseline CC 2-3,1020,1020,921,178,89,917,796,31,774,215,0.0385,0.0304,0.2412,0.044,31,219,5,800,1
+main,agent_attributed | baseline CC 4-9,741,741,670,104,63,654,580,20,564,157,0.0342,0.027,0.2389,0.0776,20,161,3,576,0
+main,agent_attributed | baseline CC >=10,181,181,166,32,15,159,138,4,136,41,0.0286,0.0221,0.2486,0.0217,5,40,2,143,0
+main,agent_attributed | baseline external caller=True,638,638,602,638,0,541,451,62,410,166,0.1314,0.0972,0.3574,0.1818,64,170,22,472,3
+main,agent_attributed | baseline external caller=False,2579,2579,2579,0,0,2258,2202,22,2180,377,0.01,0.0085,0.1547,0.0186,22,385,0,2202,2
+main,agent_attributed | baseline external caller=None,359,359,0,0,359,326,17,3,17,339,0.15,0.0084,0.9526,0.0,3,350,0,0,0
+main,no_detected_agent | all,514,514,489,106,20,475,435,12,425,77,0.0275,0.0233,0.1732,0.0253,13,77,5,443,5
+main,no_detected_agent | cross-class opportunity,336,336,311,101,20,312,273,12,263,61,0.0436,0.0357,0.2173,0.0403,13,61,5,281,5
+main,no_detected_agent | direct-call opportunity (non-override),212,212,206,96,2,195,176,11,167,34,0.0618,0.0519,0.2123,0.0568,12,33,5,183,5
+main,no_detected_agent | override at merge,125,125,118,5,6,118,110,1,109,15,0.0091,0.008,0.128,0.0091,1,16,0,111,0
+main,no_detected_agent | visibility=package,52,52,40,12,12,38,24,0,24,28,0.0,0.0,0.5385,0.0,0,28,0,24,0
+main,no_detected_agent | visibility=private,161,161,161,2,0,146,145,0,145,16,0.0,0.0,0.0994,0.0,0,16,0,145,0
+main,no_detected_agent | visibility=protected,9,9,9,2,0,9,9,0,9,0,0.0,0.0,0.0,0.0,0,1,0,9,0
+main,no_detected_agent | visibility=public,292,292,279,90,8,282,257,12,247,33,0.0463,0.0411,0.1541,0.0428,13,32,5,265,5
+main,no_detected_agent | type access=package,81,81,67,7,14,65,47,0,47,34,0.0,0.0,0.4198,0.0,0,34,0,49,0
+main,no_detected_agent | type access=private,11,11,11,3,0,11,11,0,11,0,0.0,0.0,0.0,0.0,0,0,0,11,0
+main,no_detected_agent | type access=public,422,422,411,96,6,399,377,12,367,43,0.0317,0.0284,0.1303,0.0292,13,43,5,383,5
+main,no_detected_agent | baseline CC 1,243,243,224,54,16,222,195,5,190,48,0.0256,0.0206,0.2181,0.0308,6,47,4,199,4
+main,no_detected_agent | baseline CC 2-3,128,128,125,34,1,126,118,3,116,9,0.0252,0.0234,0.0938,0.0169,3,10,1,120,1
+main,no_detected_agent | baseline CC 4-9,101,101,100,12,1,88,86,1,85,15,0.0116,0.0099,0.1584,0.0116,1,15,0,87,0
+main,no_detected_agent | baseline CC >=10,42,42,40,6,2,39,36,3,34,5,0.0811,0.0714,0.1905,0.0556,3,5,0,37,0
+main,no_detected_agent | baseline external caller=True,106,106,101,106,0,104,87,10,79,17,0.1124,0.0943,0.2547,0.1034,11,16,5,95,5
+main,no_detected_agent | baseline external caller=False,388,388,388,0,0,351,348,2,346,40,0.0057,0.0052,0.1082,0.0057,2,41,0,348,0
+main,no_detected_agent | baseline external caller=None,20,20,0,0,20,20,0,0,0,20,,0.0,1.0,,0,20,0,0,0

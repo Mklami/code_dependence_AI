@@ -1,0 +1,3 @@
+path,signature,reason,prior,trivial,pr_id,number,origin
+spotbugs/src/main/java/edu/umd/cs/findbugs/BugAccumulator.java,"edu.umd.cs.findbugs.BugAccumulator#accumulateBug(BugInstance,SourceLineAnnotation)",existing declaration edited or moved,"edu.umd.cs.findbugs.BugAccumulator#accumulateBug(BugInstance,SourceLineAnnotation)",nontrivial,4081363584,3968,agent_attributed
+spotbugs/src/main/java/edu/umd/cs/findbugs/detect/FindPuzzlers.java,edu.umd.cs.findbugs.detect.FindPuzzlers#sawOpcode(int),existing declaration edited or moved,edu.umd.cs.findbugs.detect.FindPuzzlers#sawOpcode(int),nontrivial,3993442684,3935,agent_attributed

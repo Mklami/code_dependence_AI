@@ -1,0 +1,28 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr,followup_commits
+3939713895,410,agent_attributed,included,7,5,1,0,1,0,0,18,"{""test"": 10}",False,40
+3702827482,340,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+4072516626,438,agent_attributed,included,4,4,21,17,4,0,0,1,"{""test"": 49}",True,29
+3963825081,422,no_detected_agent,included,1,4,1,1,0,0,0,1,"{""test"": 8}",False,39
+3898938836,400,no_detected_agent,included,4,2,4,4,0,0,0,8,"{""test"": 11}",False,40
+4072379861,437,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4072075843,436,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4073506094,439,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4068296247,435,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4061590652,432,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4073813227,441,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4067369112,434,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4073751027,440,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,26
+4067104997,433,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4075984237,442,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4078352020,443,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4061135249,431,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4078451248,444,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3949635481,419,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4041368133,428,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4079850667,445,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4139166553,448,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4139680067,449,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4116559310,446,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4145206672,451,no_detected_agent,no qualifying new implementation,2,0,0,0,0,0,0,2,{},False,14
+4147565331,452,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,13
+3975086515,424,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,

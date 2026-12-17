@@ -1,0 +1,7 @@
+anchor_pr_id,anchor,candidate,candidate_pr_id,rank,seconds,candidate_status,candidate_reason,selected_main,selected_inclusive,reused,status,pool,processed,eligible,inclusive
+4036709170,1819,1842,4083528622,1,776,ineligible,no qualifying new implementation,False,False,False,,,,,
+4036709170,1819,1845,4084495372,2,1108,ineligible,no Java diff,False,False,False,,,,,
+4036709170,1819,1843,4083724818,3,3226,eligible,included,True,True,False,,,,,
+4036709170,1819,1841,4083090930,4,12058,ineligible,no qualifying new implementation,False,False,False,,,,,
+4036709170,1819,1829,4063875945,5,18333,eligible,included,True,True,False,,,,,
+4036709170,1819,,,,,,,,,,two eligible,78,5,2,2

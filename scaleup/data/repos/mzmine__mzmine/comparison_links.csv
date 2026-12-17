@@ -1,0 +1,4 @@
+anchor_pr_id,anchor,candidate,candidate_pr_id,rank,seconds,candidate_status,candidate_reason,selected_main,selected_inclusive,reused,status,pool,processed,eligible,inclusive
+4134233894,3253,3249,4112069762,1,2921,eligible,included,True,True,False,,,,,
+4134233894,3253,3250,4120443798,2,5770,eligible,included,True,True,False,,,,,
+4134233894,3253,,,,,,,,,,two eligible,17,2,2,2

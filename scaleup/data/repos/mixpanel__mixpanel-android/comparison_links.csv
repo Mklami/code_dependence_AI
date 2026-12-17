@@ -1,0 +1,19 @@
+anchor_pr_id,anchor,candidate,candidate_pr_id,rank,seconds,candidate_status,candidate_reason,selected_main,selected_inclusive,reused,status,pool,processed,eligible,inclusive
+3986047416,896,878,3790328101,1,576,ineligible,automation/AI metadata,False,False,False,,,,,
+3986047416,896,897,4051019482,2,586936,eligible,included,True,True,False,,,,,
+3986047416,896,895,3970790363,3,606260,ineligible,AIDev index (agent PR),False,False,False,,,,,
+3986047416,896,899,4060837215,4,768116,ineligible,AIDev index (agent PR),False,False,False,,,,,
+3986047416,896,901,4084056977,5,1033133,ineligible,no Java diff,False,False,False,,,,,
+3986047416,896,905,4128678740,6,1815470,ineligible,no Java diff,False,False,False,,,,,
+3986047416,896,904,4125046058,7,1815495,ineligible,AIDev index (agent PR),False,False,False,,,,,
+3986047416,896,915,4146090513,8,1896501,ineligible,AIDev index (agent PR),False,False,False,,,,,
+3986047416,896,880,3806564117,9,2309885,ineligible,automation/AI metadata,False,False,False,,,,,
+3986047416,896,,,,,,,,,,pool exhausted,9,9,1,1
+3970790363,895,896,3986047416,1,606260,ineligible,AIDev index (agent PR),False,False,False,,,,,
+3970790363,895,878,3790328101,2,606836,ineligible,automation/AI metadata,False,False,True,,,,,
+3970790363,895,897,4051019482,3,1193196,eligible,included,True,True,True,,,,,
+3970790363,895,899,4060837215,4,1374376,ineligible,AIDev index (agent PR),False,False,True,,,,,
+3970790363,895,901,4084056977,5,1639393,ineligible,no Java diff,False,False,True,,,,,
+3970790363,895,880,3806564117,6,1703625,ineligible,automation/AI metadata,False,False,True,,,,,
+3970790363,895,884,3829614372,7,2420752,eligible,included,True,True,False,,,,,
+3970790363,895,,,,,,,,,,two eligible,10,7,2,2

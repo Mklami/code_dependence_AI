@@ -1,0 +1,32 @@
+anchor_pr_id,anchor,candidate,candidate_pr_id,rank,seconds,candidate_status,candidate_reason,selected_main,selected_inclusive,reused,status,pool,processed,eligible,inclusive
+4066461280,2606,2610,4068205844,1,987,ineligible,no qualifying new implementation,False,False,False,,,,,
+4066461280,2606,2609,4067569051,2,1015,eligible,included,True,True,False,,,,,
+4066461280,2606,2599,4060823350,3,19460,ineligible,automation/AI metadata,False,False,False,,,,,
+4066461280,2606,2595,4055602741,4,27825,ineligible,no qualifying new implementation,False,False,False,,,,,
+4066461280,2606,2608,4067423698,5,29339,ineligible,automation/AI metadata,False,False,False,,,,,
+4066461280,2606,2607,4067001742,6,34078,ineligible,automation/AI metadata,False,False,False,,,,,
+4066461280,2606,2613,4069309175,7,38459,ineligible,no qualifying new implementation,False,False,False,,,,,
+4066461280,2606,2598,4059786531,8,41423,ineligible,no qualifying new implementation,False,False,False,,,,,
+4066461280,2606,2537,3998313335,9,52281,ineligible,automation/AI metadata,False,False,False,,,,,
+4066461280,2606,2615,4073481955,10,65064,ineligible,automation/AI metadata,False,False,False,,,,,
+4066461280,2606,2616,4074436267,11,77182,ineligible,automation/AI metadata,False,False,False,,,,,
+4066461280,2606,2604,4062785138,12,83466,ineligible,automation/AI metadata,False,False,False,,,,,
+4066461280,2606,2603,4062678043,13,85621,eligible,included,True,True,False,,,,,
+4066461280,2606,,,,,,,,,,two eligible,150,13,2,2
+4058274612,2597,2594,4055570665,1,16473,ineligible,automation/AI metadata,False,False,False,,,,,
+4058274612,2597,2586,4047772668,2,70899,ineligible,automation/AI metadata,False,False,False,,,,,
+4058274612,2597,2592,4050119666,3,71711,eligible,included,True,True,False,,,,,
+4058274612,2597,2591,4049690676,4,80813,eligible,included,True,True,False,,,,,
+4058274612,2597,,,,,,,,,,two eligible,158,4,2,2
+3938552437,2486,2495,3954895618,1,13753,ineligible,no production Java diff,False,False,False,,,,,
+3938552437,2486,2465,3912019120,2,15372,trivial-only,included,False,True,False,,,,,
+3938552437,2486,2485,3938454263,3,17152,ineligible,no qualifying new implementation,False,False,False,,,,,
+3938552437,2486,2433,3873280889,4,20959,ineligible,automation/AI metadata,False,False,False,,,,,
+3938552437,2486,2399,3849636226,5,29922,eligible,included,True,True,False,,,,,
+3938552437,2486,2496,3955347778,6,53592,ineligible,no production Java diff,False,False,False,,,,,
+3938552437,2486,2490,3940656487,7,60252,eligible,included,True,False,False,,,,,
+3938552437,2486,,,,,,,,,,two eligible,174,7,2,2
+4050256365,2593,2633,4097589718,1,14188,ineligible,no qualifying new implementation,False,False,False,,,,,
+4050256365,2593,2611,4068448830,2,39376,eligible,included,True,True,False,,,,,
+4050256365,2593,2630,4090502312,3,52874,eligible,included,True,True,False,,,,,
+4050256365,2593,,,,,,,,,,two eligible,137,3,2,2

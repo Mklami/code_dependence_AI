@@ -1,0 +1,4 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr,followup_commits
+3989244293,294,agent_attributed,no production Java diff,0,2,0,0,0,0,0,0,"{""benchmark"": 26}",False,41
+4027406958,296,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,40
+4052427427,299,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,39

@@ -1,0 +1,28 @@
+origin,repo,reason,n
+agent_attributed,Graylog2/graylog2-server,new method in non-production file: test,10
+agent_attributed,Graylog2/graylog2-server,set aside: existing declaration edited or moved,7
+agent_attributed,cBioPortal/cbioportal,new method in non-production file: test,28
+agent_attributed,cBioPortal/cbioportal,scope production,14
+agent_attributed,cBioPortal/cbioportal,set aside: existing declaration edited or moved,2
+agent_attributed,cBioPortal/cbioportal,trivial: getter,3
+agent_attributed,cBioPortal/cbioportal,trivial: setter,3
+agent_attributed,crossoverJie/cim,set aside: existing declaration edited or moved,7
+agent_attributed,devondragon/SpringUserFramework,new method in non-production file: test,21
+agent_attributed,devondragon/SpringUserFramework,set aside: existing declaration edited or moved,3
+agent_attributed,jdereg/java-util,new method in non-production file: test,459
+agent_attributed,jdereg/java-util,scope production,97
+agent_attributed,jdereg/java-util,set aside: existing declaration edited or moved,319
+agent_attributed,jdereg/java-util,set aside: identical body of a removed or edited declaration,1
+agent_attributed,jdereg/java-util,set aside: possible partial extraction from edited method,5
+agent_attributed,jdereg/java-util,set aside: possible signature change,4
+agent_attributed,jdereg/java-util,trivial: getter,8
+agent_attributed,jdereg/java-util,trivial: setter,3
+agent_attributed,jdereg/java-util,triviality unresolved (retained),2
+agent_attributed,zeroKilo/XEXLoaderWV,scope production,9
+agent_attributed,zeroKilo/XEXLoaderWV,set aside: existing declaration edited or moved,5
+no_detected_agent,cBioPortal/cbioportal,new method in non-production file: test,16
+no_detected_agent,cBioPortal/cbioportal,scope production,2
+no_detected_agent,cBioPortal/cbioportal,set aside: existing declaration edited or moved,4
+no_detected_agent,cBioPortal/cbioportal,set aside: possible edited move or rename,1
+no_detected_agent,cBioPortal/cbioportal,set aside: possible signature change,3
+no_detected_agent,cBioPortal/cbioportal,trivial: getter,1

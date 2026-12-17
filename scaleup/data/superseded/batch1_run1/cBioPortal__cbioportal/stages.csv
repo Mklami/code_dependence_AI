@@ -1,0 +1,47 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr,followup_commits
+4030086119,12009,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,122
+4146362899,12067,agent_attributed,no qualifying new implementation,1,1,0,0,0,0,0,1,"{""test"": 6}",False,116
+4123324136,12054,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,115
+4123322706,12053,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,117
+4023438765,12005,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,123
+3991993930,11991,agent_attributed,included,6,2,11,5,6,0,0,0,"{""test"": 20}",False,124
+4097109871,12039,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,122
+4109667169,12047,agent_attributed,no qualifying new implementation,2,1,0,0,0,0,0,0,{},False,121
+4011896920,12002,agent_attributed,no qualifying new implementation,1,0,0,0,0,0,0,0,{},False,123
+3567982271,11780,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3997481166,11994,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,126
+4066834446,12030,agent_attributed,included,5,0,3,3,0,0,0,0,{},False,125
+4138059958,12059,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+4109238085,12045,agent_attributed,no qualifying new implementation,2,0,0,0,0,0,0,0,{},False,119
+4147718012,12072,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,117
+4002601051,11998,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+4072524792,12033,agent_attributed,no production Java diff,0,1,0,0,0,0,0,0,"{""test"": 2}",False,119
+4035026274,12014,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,125
+4137589086,12057,agent_attributed,no qualifying new implementation,1,0,0,0,0,0,0,1,{},False,116
+4123046615,12050,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,120
+3789471712,11904,no_detected_agent,included,7,2,2,1,1,0,0,4,"{""test"": 6}",False,115
+3793377270,11910,no_detected_agent,no qualifying new implementation,1,0,0,0,0,0,0,1,{},False,108
+3652870051,11822,no_detected_agent,no production Java diff,0,1,0,0,0,0,0,0,{},False,108
+3928872640,11956,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,109
+4046376858,12017,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,127
+4091290875,12038,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,126
+4065395968,12023,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,126
+3971266666,11979,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4056763361,12020,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,122
+3963293332,11972,no_detected_agent,no qualifying new implementation,1,1,0,0,0,0,0,1,"{""test"": 5}",False,120
+3923798727,11952,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,100
+3533510028,11759,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,101
+3922616874,11950,no_detected_agent,no qualifying new implementation,1,0,0,0,0,0,0,0,{},False,100
+3918107350,11946,no_detected_agent,no qualifying new implementation,1,1,0,0,0,0,0,0,"{""test"": 3}",False,101
+3917412425,11945,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,102
+3913217697,11944,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,103
+4124600501,12055,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3654856110,11825,no_detected_agent,no qualifying new implementation,1,0,0,0,0,0,0,0,{},False,118
+4023833821,12007,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3892907040,11936,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,103
+3795334439,11912,no_detected_agent,no qualifying new implementation,2,0,0,0,0,0,0,2,{},False,104
+3862494857,11928,no_detected_agent,no production Java diff,0,1,0,0,0,0,0,0,"{""test"": 2}",False,105
+4088977381,12036,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4129897587,12056,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,119
+4005684782,11999,no_detected_agent,no qualifying new implementation,1,0,0,0,0,0,0,0,{},False,118
+4055901015,12019,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,117

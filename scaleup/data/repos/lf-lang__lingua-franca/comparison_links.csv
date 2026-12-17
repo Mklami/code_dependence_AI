@@ -1,0 +1,11 @@
+anchor_pr_id,anchor,candidate,candidate_pr_id,rank,seconds,candidate_status,candidate_reason,selected_main,selected_inclusive,reused,status,pool,processed,eligible,inclusive
+3873252151,2585,2588,3891822499,1,16900,ineligible,no qualifying new implementation,False,False,False,,,,,
+3873252151,2585,2578,3826481905,2,611983,ineligible,automation/AI metadata,False,False,False,,,,,
+3873252151,2585,2579,3831236558,3,945828,ineligible,no qualifying new implementation,False,False,False,,,,,
+3873252151,2585,2581,3840578684,4,964415,ineligible,no Java diff,False,False,False,,,,,
+3873252151,2585,2580,3835099305,5,1123740,ineligible,AIDev index (agent PR),False,False,False,,,,,
+3873252151,2585,2591,3970640053,6,1798088,ineligible,automation/AI metadata,False,False,False,,,,,
+3873252151,2585,2559,3474323233,7,2085507,ineligible,no Java diff,False,False,False,,,,,
+3873252151,2585,1319,1329005404,8,2087681,ineligible,no Java diff,False,False,False,,,,,
+3873252151,2585,2596,4013987983,9,2435970,ineligible,no Java diff,False,False,False,,,,,
+3873252151,2585,,,,,,,,,,pool exhausted,9,9,0,0

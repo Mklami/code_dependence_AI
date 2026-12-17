@@ -1,0 +1,19 @@
+table,group,methods,day0_present,day0_exact,day0_any_external,day0_any_unknown,day180_present,gain_exact_known,confirmed_gain,confirmed_zero,gain_unknown,gain_fraction_known,gain_fraction_unknown_as_zero,gain_fraction_unknown_as_positive,mean_exact_gain,any_followup_gain,any_followup_unknown,lost_confirmed,net_exact_known,promoted_to_override
+main,agent_attributed,3576,3576,3181,638,359,3125,2670,87,2607,882,0.0323,0.0243,0.271,0.0461,89,905,22,2674,5
+main,no_detected_agent,514,514,489,106,20,475,435,12,425,77,0.0275,0.0233,0.1732,0.0253,13,77,5,443,5
+including trivial methods (inclusive selection),agent_attributed,4443,4443,3954,875,448,3956,3339,114,3253,1076,0.0339,0.0257,0.2678,0.0596,117,1099,41,3369,15
+including trivial methods (inclusive selection),no_detected_agent,670,670,644,180,21,631,578,16,566,88,0.0275,0.0239,0.1552,0.0225,17,89,9,597,10
+cross-class opportunity only,agent_attributed,2339,2339,1995,605,310,2080,1668,83,1609,647,0.0491,0.0355,0.3121,0.0659,85,670,22,1675,5
+cross-class opportunity only,no_detected_agent,336,336,311,101,20,312,273,12,263,61,0.0436,0.0357,0.2173,0.0403,13,61,5,281,5
+excluding pilot repositories,agent_attributed,2391,2391,2027,471,331,1951,1533,64,1487,840,0.0413,0.0268,0.3781,0.0613,66,858,20,1532,2
+excluding pilot repositories,no_detected_agent,200,200,183,15,16,176,155,2,153,45,0.0129,0.01,0.235,0.0129,2,45,1,154,0
+excluding PRs with >20 methods,agent_attributed,1043,1043,952,203,82,963,864,36,836,171,0.0413,0.0345,0.1985,0.0451,37,182,6,863,2
+excluding PRs with >20 methods,no_detected_agent,193,193,170,43,19,164,137,4,133,56,0.0292,0.0207,0.3109,0.0365,5,56,1,134,0
+excluding mzmine/mzmine #3250,agent_attributed,3576,3576,3181,638,359,3125,2670,87,2607,882,0.0323,0.0243,0.271,0.0461,89,905,22,2674,5
+excluding mzmine/mzmine #3250,no_detected_agent,451,451,426,91,20,412,372,12,362,77,0.0321,0.0266,0.1973,0.0296,13,77,5,380,5
+excluding largest repository (questdb/questdb),agent_attributed,2660,2660,2278,537,347,2211,1771,73,1718,869,0.0408,0.0274,0.3541,0.0576,75,887,22,1773,4
+excluding largest repository (questdb/questdb),no_detected_agent,315,315,292,42,19,291,265,2,263,50,0.0075,0.0063,0.1651,0.0075,2,51,1,263,0
+excluding largest PR (3921765505),agent_attributed,3401,3401,3028,585,341,2956,2530,81,2470,850,0.0318,0.0238,0.2737,0.047,83,873,21,2530,5
+excluding largest PR (3921765505),no_detected_agent,514,514,489,106,20,475,435,12,425,77,0.0275,0.0233,0.1732,0.0253,13,77,5,443,5
+scope-uncertain focal methods added,agent_attributed,3576,3576,3181,638,359,3125,2670,87,2607,882,0.0323,0.0243,0.271,0.0461,89,905,22,2674,5
+scope-uncertain focal methods added,no_detected_agent,514,514,489,106,20,475,435,12,425,77,0.0275,0.0233,0.1732,0.0253,13,77,5,443,5

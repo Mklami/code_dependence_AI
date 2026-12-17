@@ -1,0 +1,5 @@
+origin,day180_status,first_non_present,methods
+agent_attributed,absent,absent,10
+agent_attributed,ambiguous identity,ambiguous identity,8
+agent_attributed,present,,85
+no_detected_agent,present,,1

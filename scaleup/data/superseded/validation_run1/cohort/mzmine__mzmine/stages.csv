@@ -1,0 +1,4 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr,followup_commits
+4134233894,3253,agent_attributed,included,19,3,5,5,0,0,0,27,"{""test"": 7}",False,311
+4112069762,3249,no_detected_agent,included,5,0,18,16,2,0,0,10,{},False,309
+4120443798,3250,no_detected_agent,included,19,0,57,57,0,0,0,55,{},True,308

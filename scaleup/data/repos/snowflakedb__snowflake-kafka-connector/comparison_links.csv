@@ -1,0 +1,26 @@
+anchor_pr_id,anchor,candidate,candidate_pr_id,rank,seconds,candidate_status,candidate_reason,selected_main,selected_inclusive,reused,status,pool,processed,eligible,inclusive
+4144021183,1386,1396,4169670612,1,3855,ineligible,integration unverified: unverifiable range,False,False,False,,,,,
+4144021183,1386,1393,4160841613,2,6350,ineligible,AIDev index (agent PR),False,False,False,,,,,
+4144021183,1386,1398,4178628563,3,15205,ineligible,automation/AI metadata,False,False,False,,,,,
+4144021183,1386,1368,4119814104,4,58924,ineligible,AIDev index (agent PR),False,False,False,,,,,
+4144021183,1386,1376,4127954967,5,62518,eligible,included,True,True,False,,,,,
+4144021183,1386,1375,4127954741,6,67334,eligible,included,True,True,False,,,,,
+4144021183,1386,,,,,,,,,,two eligible,76,6,2,2
+3983100105,1296,1299,3989380385,1,1935,ineligible,no Java diff,False,False,False,,,,,
+3983100105,1296,1295,3980648267,2,6226,ineligible,no Java diff,False,False,False,,,,,
+3983100105,1296,1294,3980458352,3,9115,ineligible,no Java diff,False,False,False,,,,,
+3983100105,1296,1293,3974785172,4,19504,eligible,included,True,True,False,,,,,
+3983100105,1296,1264,3856117871,5,83565,ineligible,automation/AI metadata,False,False,False,,,,,
+3983100105,1296,1260,3856086151,6,83595,ineligible,automation/AI metadata,False,False,False,,,,,
+3983100105,1296,1262,3856116897,7,83697,ineligible,automation/AI metadata,False,False,False,,,,,
+3983100105,1296,1263,3856117318,8,90324,ineligible,automation/AI metadata,False,False,False,,,,,
+3983100105,1296,1300,3995538322,9,93143,ineligible,AIDev index (agent PR),False,False,False,,,,,
+3983100105,1296,1161,3353478739,10,97398,ineligible,AIDev index (agent PR),False,False,False,,,,,
+3983100105,1296,1297,3984413273,11,99073,eligible,included,True,True,False,,,,,
+3983100105,1296,,,,,,,,,,two eligible,100,11,2,2
+3996981003,1302,1320,4010931365,1,10213,ineligible,no production Java diff,False,False,False,,,,,
+3996981003,1302,1313,4005459991,2,21032,eligible,included,True,True,False,,,,,
+3996981003,1302,1314,4005460064,3,22693,ineligible,no qualifying new implementation,False,False,False,,,,,
+3996981003,1302,1303,3999109307,4,89910,ineligible,automation/AI metadata,False,False,False,,,,,
+3996981003,1302,1315,4005460108,5,171199,eligible,included,True,True,False,,,,,
+3996981003,1302,,,,,,,,,,two eligible,108,5,2,2

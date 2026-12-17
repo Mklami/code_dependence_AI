@@ -108,3 +108,10 @@ Work lives in `pilot3/`. Every stage checks the pilot-1 and pilot-2 outputs by S
 4. Decide whether RQ2 stays same-repository and descriptive, or uses a preregistered cross-repository design.
 
 See `pilot3/PILOT_3_REPORT.md`.
+
+## Scale-up (protocol v1), started 2026-12-16
+
+- **Where things are:** all work is in `scaleup/`, with a detailed running log in `scaleup/PROGRESS_SCALEUP.md`. Pilot 1–3 outputs are hash-verified by every script; pilot 3 is now frozen in `scaleup/FROZEN_PILOT3_SHA256.txt`.
+- **Protocol:** `scaleup/PROTOCOL_v1.md` and `scaleup/config_v1.json` were frozen before the expanded run. Deviations D1–D6, each with a reason, are listed in the protocol.
+- **Frame:** reconciled with pilot 1, at 7,385 agent PRs in 554 repositories. The seeded order and batch plan are in `scaleup/data/frame_repositories.csv`.
+- **Status:** batch 1 (ranks 21–30) was run as an operational check and then rerun after rule D6. Validation reruns of the cohort, the pilot-3 sample and the 15 controls are complete or in progress. The expansion over ranks 31–554 is running in resumable batches (`scaleup/batch.py`). Batch 2 (the pilot repositories) follows the validation rerun.

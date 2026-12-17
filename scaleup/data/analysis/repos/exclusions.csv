@@ -1,0 +1,331 @@
+origin,repo,reason,n
+agent_attributed,AnySoftKeyboard/AnySoftKeyboard,new method in non-production file: test,5
+agent_attributed,AnySoftKeyboard/AnySoftKeyboard,scope production,1
+agent_attributed,AnySoftKeyboard/AnySoftKeyboard,set aside: existing declaration edited or moved,12
+agent_attributed,AnySoftKeyboard/AnySoftKeyboard,set aside: possible signature change,1
+agent_attributed,ArcaneChat/android,scope production,4
+agent_attributed,ArcaneChat/android,set aside: existing declaration edited or moved,5
+agent_attributed,BG-Software-LLC/SuperiorSkyblock2,set aside: existing declaration edited or moved,2
+agent_attributed,BentoBoxWorld/BentoBox,new method in non-production file: test,489
+agent_attributed,BentoBoxWorld/BentoBox,scope production,189
+agent_attributed,BentoBoxWorld/BentoBox,set aside: existing declaration edited or moved,216
+agent_attributed,BentoBoxWorld/BentoBox,set aside: identical body of a removed or edited declaration,6
+agent_attributed,BentoBoxWorld/BentoBox,set aside: possible edited move or rename,3
+agent_attributed,BentoBoxWorld/BentoBox,set aside: possible partial extraction from edited method,60
+agent_attributed,BentoBoxWorld/BentoBox,set aside: possible signature change,1
+agent_attributed,BentoBoxWorld/BentoBox,trivial: constant,2
+agent_attributed,BentoBoxWorld/BentoBox,trivial: getter,16
+agent_attributed,BentoBoxWorld/BentoBox,trivial: literal,4
+agent_attributed,BentoBoxWorld/BentoBox,trivial: setter,4
+agent_attributed,BentoBoxWorld/BentoBox,triviality unresolved (retained),1
+agent_attributed,CadeYu/spring-alpha,new method in non-production file: test,1
+agent_attributed,CadeYu/spring-alpha,scope production,3
+agent_attributed,CadeYu/spring-alpha,set aside: existing declaration edited or moved,1
+agent_attributed,DataDog/java-dogstatsd-client,new method in non-production file: benchmark,26
+agent_attributed,FusionAuth/java-http,new method in non-production file: test,41
+agent_attributed,Graylog2/graylog2-server,new method in non-production file: test,10
+agent_attributed,Graylog2/graylog2-server,set aside: existing declaration edited or moved,7
+agent_attributed,MorphiaOrg/morphia,new method in non-production file: generated,61
+agent_attributed,MorphiaOrg/morphia,new method in non-production file: test,172
+agent_attributed,MorphiaOrg/morphia,scope production,134
+agent_attributed,MorphiaOrg/morphia,set aside: existing declaration edited or moved,83
+agent_attributed,MorphiaOrg/morphia,set aside: identical body of a removed or edited declaration,25
+agent_attributed,MorphiaOrg/morphia,set aside: possible edited move or rename,4
+agent_attributed,MorphiaOrg/morphia,set aside: possible partial extraction from edited method,2
+agent_attributed,MorphiaOrg/morphia,set aside: possible signature change,4
+agent_attributed,MorphiaOrg/morphia,trivial: getter,3
+agent_attributed,MorphiaOrg/morphia,triviality unresolved (retained),1
+agent_attributed,Netflix/spectator,new method in non-production file: test,1
+agent_attributed,Netflix/spectator,set aside: existing declaration edited or moved,3
+agent_attributed,OWASP/wrongsecrets,new method in non-production file: test,76
+agent_attributed,OWASP/wrongsecrets,scope production,55
+agent_attributed,OWASP/wrongsecrets,set aside: existing declaration edited or moved,14
+agent_attributed,OWASP/wrongsecrets,set aside: possible partial extraction from edited method,1
+agent_attributed,OWASP/wrongsecrets,set aside: possible signature change,2
+agent_attributed,OWASP/wrongsecrets,trivial: getter,1
+agent_attributed,Open-J-Proxy/ojp,new method in non-production file: generated,5
+agent_attributed,Open-J-Proxy/ojp,new method in non-production file: test,2372
+agent_attributed,Open-J-Proxy/ojp,scope production,894
+agent_attributed,Open-J-Proxy/ojp,set aside: existing declaration edited or moved,530
+agent_attributed,Open-J-Proxy/ojp,set aside: identical body of a removed or edited declaration,1347
+agent_attributed,Open-J-Proxy/ojp,set aside: possible edited move or rename,23
+agent_attributed,Open-J-Proxy/ojp,set aside: possible partial extraction from edited method,47
+agent_attributed,Open-J-Proxy/ojp,set aside: possible rewritten declaration in related type,11
+agent_attributed,Open-J-Proxy/ojp,set aside: possible signature change,12
+agent_attributed,Open-J-Proxy/ojp,trivial: constant,5
+agent_attributed,Open-J-Proxy/ojp,trivial: empty body,10
+agent_attributed,Open-J-Proxy/ojp,trivial: getter,187
+agent_attributed,Open-J-Proxy/ojp,trivial: literal,9
+agent_attributed,Open-J-Proxy/ojp,trivial: setter,8
+agent_attributed,Open-J-Proxy/ojp,triviality unresolved (retained),20
+agent_attributed,Photon-GitHub/AntiCheatAddition,set aside: existing declaration edited or moved,1
+agent_attributed,PicnicSupermarket/error-prone-support,new method in non-production file: test_resource,18
+agent_attributed,PicnicSupermarket/error-prone-support,scope production,16
+agent_attributed,alibaba/arthas,new method in non-production file: test,5
+agent_attributed,alibaba/arthas,scope production,8
+agent_attributed,alibaba/arthas,set aside: existing declaration edited or moved,16
+agent_attributed,alibaba/arthas,trivial: getter,1
+agent_attributed,apache/casbin-jcasbin,new method in non-production file: test,2
+agent_attributed,apache/casbin-jcasbin,scope production,8
+agent_attributed,apache/fineract,new method in non-production file: test,22
+agent_attributed,apache/fineract,scope production,2
+agent_attributed,apache/fineract,set aside: existing declaration edited or moved,15
+agent_attributed,apache/fineract,set aside: possible signature change,5
+agent_attributed,apache/gravitino,new method in non-production file: test,1
+agent_attributed,apache/gravitino,set aside: existing declaration edited or moved,1
+agent_attributed,apache/pulsar,new method in non-production file: test,50
+agent_attributed,apache/pulsar,scope production,21
+agent_attributed,apache/pulsar,set aside: existing declaration edited or moved,64
+agent_attributed,apache/pulsar,set aside: identical body of a removed or edited declaration,2
+agent_attributed,apache/pulsar,set aside: possible partial extraction from edited method,3
+agent_attributed,apache/pulsar,set aside: possible signature change,2
+agent_attributed,apache/pulsar,trivial: empty body,1
+agent_attributed,apache/pulsar,trivial: setter,1
+agent_attributed,apolloconfig/apollo,new method in non-production file: test,67
+agent_attributed,apolloconfig/apollo,scope production,10
+agent_attributed,apolloconfig/apollo,set aside: existing declaration edited or moved,14
+agent_attributed,apolloconfig/apollo,set aside: identical body of a removed or edited declaration,4
+agent_attributed,apolloconfig/apollo,set aside: possible edited move or rename,4
+agent_attributed,apolloconfig/apollo,set aside: possible rewritten declaration in related type,2
+agent_attributed,apolloconfig/apollo,set aside: possible signature change,4
+agent_attributed,cBioPortal/cbioportal,new method in non-production file: test,28
+agent_attributed,cBioPortal/cbioportal,scope production,14
+agent_attributed,cBioPortal/cbioportal,set aside: existing declaration edited or moved,2
+agent_attributed,cBioPortal/cbioportal,trivial: getter,3
+agent_attributed,cBioPortal/cbioportal,trivial: setter,3
+agent_attributed,crossoverJie/cim,set aside: existing declaration edited or moved,7
+agent_attributed,cyberkaida/reverse-engineering-assistant,new method in non-production file: test,45
+agent_attributed,cyberkaida/reverse-engineering-assistant,scope production,64
+agent_attributed,cyberkaida/reverse-engineering-assistant,set aside: existing declaration edited or moved,50
+agent_attributed,cyberkaida/reverse-engineering-assistant,set aside: possible edited move or rename,1
+agent_attributed,cyberkaida/reverse-engineering-assistant,set aside: possible partial extraction from edited method,2
+agent_attributed,cyberkaida/reverse-engineering-assistant,set aside: possible rewritten declaration in related type,1
+agent_attributed,cyberkaida/reverse-engineering-assistant,trivial: empty body,1
+agent_attributed,cyberkaida/reverse-engineering-assistant,trivial: setter,1
+agent_attributed,devondragon/SpringUserFramework,new method in non-production file: test,21
+agent_attributed,devondragon/SpringUserFramework,set aside: existing declaration edited or moved,3
+agent_attributed,devoxx/DevoxxGenieIDEAPlugin,new method in non-production file: test,2485
+agent_attributed,devoxx/DevoxxGenieIDEAPlugin,scope production,1052
+agent_attributed,devoxx/DevoxxGenieIDEAPlugin,set aside: existing declaration edited or moved,606
+agent_attributed,devoxx/DevoxxGenieIDEAPlugin,set aside: identical body of a removed or edited declaration,108
+agent_attributed,devoxx/DevoxxGenieIDEAPlugin,set aside: possible edited move or rename,20
+agent_attributed,devoxx/DevoxxGenieIDEAPlugin,set aside: possible partial extraction from edited method,177
+agent_attributed,devoxx/DevoxxGenieIDEAPlugin,set aside: possible rewritten declaration in related type,44
+agent_attributed,devoxx/DevoxxGenieIDEAPlugin,set aside: possible signature change,16
+agent_attributed,devoxx/DevoxxGenieIDEAPlugin,trivial: empty body,12
+agent_attributed,devoxx/DevoxxGenieIDEAPlugin,trivial: getter,11
+agent_attributed,devoxx/DevoxxGenieIDEAPlugin,trivial: literal,53
+agent_attributed,devoxx/DevoxxGenieIDEAPlugin,trivial: setter,7
+agent_attributed,devoxx/DevoxxGenieIDEAPlugin,triviality unresolved (retained),11
+agent_attributed,dhis2/dhis2-core,new method in non-production file: test,1
+agent_attributed,domaframework/doma,new method in non-production file: generated,2
+agent_attributed,domaframework/doma,new method in non-production file: test,321
+agent_attributed,domaframework/doma,scope production,78
+agent_attributed,domaframework/doma,set aside: existing declaration edited or moved,106
+agent_attributed,domaframework/doma,set aside: identical body of a removed or edited declaration,14
+agent_attributed,domaframework/doma,set aside: possible edited move or rename,7
+agent_attributed,domaframework/doma,set aside: possible partial extraction from edited method,25
+agent_attributed,domaframework/doma,set aside: possible rewritten declaration in related type,5
+agent_attributed,domaframework/doma,trivial: getter,17
+agent_attributed,domaframework/doma,trivial: setter,2
+agent_attributed,domaframework/doma,triviality unresolved (retained),2
+agent_attributed,eladnava/redalert-android,set aside: existing declaration edited or moved,1
+agent_attributed,fr3ts0n/AndrOBD,scope production,47
+agent_attributed,fr3ts0n/AndrOBD,set aside: existing declaration edited or moved,18
+agent_attributed,fr3ts0n/AndrOBD,set aside: identical body of a removed or edited declaration,5
+agent_attributed,fr3ts0n/AndrOBD,set aside: possible partial extraction from edited method,1
+agent_attributed,fr3ts0n/AndrOBD,set aside: possible rewritten declaration in related type,2
+agent_attributed,fr3ts0n/AndrOBD,trivial: getter,3
+agent_attributed,fr3ts0n/AndrOBD,triviality unresolved (retained),1
+agent_attributed,ia-toki/judgels,scope production,1
+agent_attributed,jabrena/cursor-rules-java,new method in non-production file: example,83
+agent_attributed,jabrena/cursor-rules-java,scope production,8
+agent_attributed,javaevolved/javaevolved.github.io,scope production,3
+agent_attributed,javaevolved/javaevolved.github.io,set aside: existing declaration edited or moved,2
+agent_attributed,jbangdev/jbang,new method in non-production file: test,20
+agent_attributed,jbangdev/jbang,scope production,5
+agent_attributed,jbangdev/jbang,set aside: existing declaration edited or moved,10
+agent_attributed,jdereg/java-util,new method in non-production file: test,459
+agent_attributed,jdereg/java-util,scope production,97
+agent_attributed,jdereg/java-util,set aside: existing declaration edited or moved,319
+agent_attributed,jdereg/java-util,set aside: identical body of a removed or edited declaration,1
+agent_attributed,jdereg/java-util,set aside: possible partial extraction from edited method,5
+agent_attributed,jdereg/java-util,set aside: possible signature change,4
+agent_attributed,jdereg/java-util,trivial: getter,8
+agent_attributed,jdereg/java-util,trivial: setter,3
+agent_attributed,jdereg/java-util,triviality unresolved (retained),2
+agent_attributed,jline/jline3,new method in non-production file: example,7
+agent_attributed,jline/jline3,new method in non-production file: test,115
+agent_attributed,jline/jline3,scope production,272
+agent_attributed,jline/jline3,set aside: existing declaration edited or moved,35
+agent_attributed,jline/jline3,set aside: identical body of a removed or edited declaration,8
+agent_attributed,jline/jline3,set aside: possible rewritten declaration in related type,1
+agent_attributed,jline/jline3,set aside: possible signature change,1
+agent_attributed,jline/jline3,trivial: getter,30
+agent_attributed,jline/jline3,trivial: literal,7
+agent_attributed,jline/jline3,trivial: setter,3
+agent_attributed,jline/jline3,triviality unresolved (retained),5
+agent_attributed,mixpanel/mixpanel-android,new method in non-production file: test,36
+agent_attributed,mixpanel/mixpanel-android,scope production,9
+agent_attributed,mixpanel/mixpanel-android,set aside: existing declaration edited or moved,9
+agent_attributed,mixpanel/mixpanel-android,set aside: possible partial extraction from edited method,3
+agent_attributed,mixpanel/mixpanel-android,set aside: possible signature change,2
+agent_attributed,mixpanel/mixpanel-android,trivial: getter,3
+agent_attributed,modelcontextprotocol/java-sdk,new method in non-production file: test,3
+agent_attributed,mzmine/mzmine,new method in non-production file: test,7
+agent_attributed,mzmine/mzmine,scope production,5
+agent_attributed,mzmine/mzmine,set aside: existing declaration edited or moved,27
+agent_attributed,nitrite/nitrite-java,new method in non-production file: test,64
+agent_attributed,nitrite/nitrite-java,scope production,46
+agent_attributed,nitrite/nitrite-java,set aside: existing declaration edited or moved,34
+agent_attributed,nitrite/nitrite-java,set aside: possible edited move or rename,3
+agent_attributed,nitrite/nitrite-java,set aside: possible rewritten declaration in related type,2
+agent_attributed,nitrite/nitrite-java,trivial: getter,3
+agent_attributed,nitrite/nitrite-java,trivial: literal,1
+agent_attributed,nitrite/nitrite-java,triviality unresolved (retained),1
+agent_attributed,psi-probe/psi-probe,new method in non-production file: test,2
+agent_attributed,psi-probe/psi-probe,set aside: existing declaration edited or moved,3
+agent_attributed,qaiu/netdisk-fast-download,new method in non-production file: test,1
+agent_attributed,questdb/questdb,new method in non-production file: benchmark,19
+agent_attributed,questdb/questdb,new method in non-production file: test,1502
+agent_attributed,questdb/questdb,scope production,1352
+agent_attributed,questdb/questdb,set aside: existing declaration edited or moved,284
+agent_attributed,questdb/questdb,set aside: identical body of a removed or edited declaration,16
+agent_attributed,questdb/questdb,set aside: possible edited move or rename,6
+agent_attributed,questdb/questdb,set aside: possible partial extraction from edited method,8
+agent_attributed,questdb/questdb,set aside: possible rewritten declaration in related type,4
+agent_attributed,questdb/questdb,set aside: possible signature change,21
+agent_attributed,questdb/questdb,trivial: constant,1
+agent_attributed,questdb/questdb,trivial: empty body,4
+agent_attributed,questdb/questdb,trivial: getter,154
+agent_attributed,questdb/questdb,trivial: literal,181
+agent_attributed,questdb/questdb,trivial: setter,49
+agent_attributed,questdb/questdb,triviality unresolved (retained),53
+agent_attributed,retrooper/packetevents,set aside: existing declaration edited or moved,6
+agent_attributed,shannah/jdeploy,new method in non-production file: test,59
+agent_attributed,shannah/jdeploy,scope production,22
+agent_attributed,shannah/jdeploy,set aside: existing declaration edited or moved,18
+agent_attributed,shannah/jdeploy,set aside: possible edited move or rename,1
+agent_attributed,shannah/jdeploy,trivial: getter,5
+agent_attributed,spotbugs/spotbugs,new method in non-production file: test,9
+agent_attributed,spotbugs/spotbugs,set aside: existing declaration edited or moved,2
+agent_attributed,spring-projects/spring-ai,new method in non-production file: test,1
+agent_attributed,spring-projects/spring-ai,set aside: existing declaration edited or moved,1
+agent_attributed,uPortal-Project/uPortal,new method in non-production file: test,2
+agent_attributed,uPortal-Project/uPortal,set aside: existing declaration edited or moved,3
+agent_attributed,xcancloud/AngusInfra,new method in non-production file: test,128
+agent_attributed,xcancloud/AngusInfra,scope production,14
+agent_attributed,xcancloud/AngusInfra,set aside: existing declaration edited or moved,18
+agent_attributed,xcancloud/AngusInfra,set aside: possible signature change,2
+agent_attributed,zeroKilo/XEXLoaderWV,scope production,9
+agent_attributed,zeroKilo/XEXLoaderWV,set aside: existing declaration edited or moved,5
+no_detected_agent,AnySoftKeyboard/AnySoftKeyboard,new method in non-production file: test,49
+no_detected_agent,AnySoftKeyboard/AnySoftKeyboard,scope production,2
+no_detected_agent,AnySoftKeyboard/AnySoftKeyboard,set aside: existing declaration edited or moved,3
+no_detected_agent,AnySoftKeyboard/AnySoftKeyboard,set aside: possible partial extraction from edited method,1
+no_detected_agent,BentoBoxWorld/BentoBox,set aside: existing declaration edited or moved,2
+no_detected_agent,MorphiaOrg/morphia,set aside: existing declaration edited or moved,7
+no_detected_agent,MorphiaOrg/morphia,set aside: possible partial extraction from edited method,1
+no_detected_agent,OWASP/wrongsecrets,set aside: existing declaration edited or moved,3
+no_detected_agent,Open-J-Proxy/ojp,new method in non-production file: test,144
+no_detected_agent,Open-J-Proxy/ojp,scope production,44
+no_detected_agent,Open-J-Proxy/ojp,set aside: existing declaration edited or moved,52
+no_detected_agent,Open-J-Proxy/ojp,set aside: identical body of a removed or edited declaration,9
+no_detected_agent,Open-J-Proxy/ojp,set aside: possible edited move or rename,9
+no_detected_agent,Open-J-Proxy/ojp,set aside: possible partial extraction from edited method,31
+no_detected_agent,Open-J-Proxy/ojp,trivial: getter,23
+no_detected_agent,PicnicSupermarket/error-prone-support,new method in non-production file: test,1
+no_detected_agent,PicnicSupermarket/error-prone-support,new method in non-production file: test_resource,48
+no_detected_agent,PicnicSupermarket/error-prone-support,scope production,29
+no_detected_agent,PicnicSupermarket/error-prone-support,set aside: existing declaration edited or moved,6
+no_detected_agent,PicnicSupermarket/error-prone-support,set aside: identical body of a removed or edited declaration,16
+no_detected_agent,PicnicSupermarket/error-prone-support,set aside: possible edited move or rename,4
+no_detected_agent,alibaba/arthas,new method in non-production file: test,39
+no_detected_agent,alibaba/arthas,scope production,14
+no_detected_agent,alibaba/arthas,set aside: existing declaration edited or moved,8
+no_detected_agent,alibaba/arthas,set aside: possible signature change,2
+no_detected_agent,alibaba/arthas,trivial: getter,3
+no_detected_agent,alibaba/arthas,trivial: setter,2
+no_detected_agent,apache/fineract,new method in non-production file: test,95
+no_detected_agent,apache/fineract,scope production,2
+no_detected_agent,apache/fineract,set aside: existing declaration edited or moved,7
+no_detected_agent,apache/fineract,set aside: possible signature change,1
+no_detected_agent,apache/pulsar,new method in non-production file: test,42
+no_detected_agent,apache/pulsar,scope production,17
+no_detected_agent,apache/pulsar,set aside: existing declaration edited or moved,40
+no_detected_agent,apache/pulsar,set aside: identical body of a removed or edited declaration,3
+no_detected_agent,apache/pulsar,set aside: possible edited move or rename,1
+no_detected_agent,apache/pulsar,set aside: possible partial extraction from edited method,1
+no_detected_agent,apache/pulsar,set aside: possible rewritten declaration in related type,2
+no_detected_agent,apache/pulsar,set aside: possible signature change,3
+no_detected_agent,apache/pulsar,trivial: empty body,1
+no_detected_agent,apache/pulsar,trivial: getter,2
+no_detected_agent,apache/pulsar,trivial: literal,1
+no_detected_agent,apache/pulsar,triviality unresolved (retained),2
+no_detected_agent,apolloconfig/apollo,new method in non-production file: test,60
+no_detected_agent,apolloconfig/apollo,scope production,8
+no_detected_agent,apolloconfig/apollo,set aside: existing declaration edited or moved,13
+no_detected_agent,cBioPortal/cbioportal,new method in non-production file: test,16
+no_detected_agent,cBioPortal/cbioportal,scope production,2
+no_detected_agent,cBioPortal/cbioportal,set aside: existing declaration edited or moved,4
+no_detected_agent,cBioPortal/cbioportal,set aside: possible edited move or rename,1
+no_detected_agent,cBioPortal/cbioportal,set aside: possible signature change,3
+no_detected_agent,cBioPortal/cbioportal,trivial: getter,1
+no_detected_agent,cyberkaida/reverse-engineering-assistant,new method in non-production file: test,8
+no_detected_agent,cyberkaida/reverse-engineering-assistant,scope production,5
+no_detected_agent,cyberkaida/reverse-engineering-assistant,set aside: existing declaration edited or moved,5
+no_detected_agent,devoxx/DevoxxGenieIDEAPlugin,new method in non-production file: test,3
+no_detected_agent,devoxx/DevoxxGenieIDEAPlugin,scope production,7
+no_detected_agent,devoxx/DevoxxGenieIDEAPlugin,set aside: existing declaration edited or moved,13
+no_detected_agent,devoxx/DevoxxGenieIDEAPlugin,set aside: identical body of a removed or edited declaration,4
+no_detected_agent,devoxx/DevoxxGenieIDEAPlugin,set aside: possible partial extraction from edited method,3
+no_detected_agent,devoxx/DevoxxGenieIDEAPlugin,set aside: possible rewritten declaration in related type,7
+no_detected_agent,devoxx/DevoxxGenieIDEAPlugin,trivial: literal,1
+no_detected_agent,domaframework/doma,new method in non-production file: test,19
+no_detected_agent,domaframework/doma,scope production,16
+no_detected_agent,domaframework/doma,set aside: existing declaration edited or moved,13
+no_detected_agent,domaframework/doma,set aside: identical body of a removed or edited declaration,1
+no_detected_agent,domaframework/doma,set aside: possible edited move or rename,13
+no_detected_agent,domaframework/doma,set aside: possible partial extraction from edited method,3
+no_detected_agent,domaframework/doma,set aside: possible rewritten declaration in related type,15
+no_detected_agent,domaframework/doma,set aside: possible signature change,12
+no_detected_agent,jline/jline3,new method in non-production file: example,19
+no_detected_agent,jline/jline3,new method in non-production file: test,147
+no_detected_agent,jline/jline3,scope production,148
+no_detected_agent,jline/jline3,set aside: existing declaration edited or moved,55
+no_detected_agent,jline/jline3,set aside: identical body of a removed or edited declaration,19
+no_detected_agent,jline/jline3,set aside: possible rewritten declaration in related type,6
+no_detected_agent,jline/jline3,set aside: possible signature change,2
+no_detected_agent,jline/jline3,trivial: getter,18
+no_detected_agent,jline/jline3,trivial: literal,13
+no_detected_agent,jline/jline3,trivial: setter,4
+no_detected_agent,jline/jline3,triviality unresolved (retained),7
+no_detected_agent,mixpanel/mixpanel-android,new method in non-production file: test,12
+no_detected_agent,mixpanel/mixpanel-android,scope production,10
+no_detected_agent,mixpanel/mixpanel-android,set aside: existing declaration edited or moved,3
+no_detected_agent,mixpanel/mixpanel-android,trivial: getter,3
+no_detected_agent,mzmine/mzmine,scope production,104
+no_detected_agent,mzmine/mzmine,set aside: existing declaration edited or moved,29
+no_detected_agent,mzmine/mzmine,set aside: possible edited move or rename,2
+no_detected_agent,mzmine/mzmine,set aside: possible rewritten declaration in related type,5
+no_detected_agent,mzmine/mzmine,trivial: empty body,2
+no_detected_agent,mzmine/mzmine,trivial: getter,7
+no_detected_agent,mzmine/mzmine,trivial: literal,14
+no_detected_agent,mzmine/mzmine,trivial: setter,2
+no_detected_agent,questdb/questdb,new method in non-production file: test,656
+no_detected_agent,questdb/questdb,scope production,259
+no_detected_agent,questdb/questdb,set aside: existing declaration edited or moved,450
+no_detected_agent,questdb/questdb,set aside: identical body of a removed or edited declaration,63
+no_detected_agent,questdb/questdb,set aside: possible edited move or rename,8
+no_detected_agent,questdb/questdb,set aside: possible partial extraction from edited method,21
+no_detected_agent,questdb/questdb,set aside: possible rewritten declaration in related type,7
+no_detected_agent,questdb/questdb,set aside: possible signature change,19
+no_detected_agent,questdb/questdb,trivial: empty body,6
+no_detected_agent,questdb/questdb,trivial: getter,35
+no_detected_agent,questdb/questdb,trivial: literal,10
+no_detected_agent,questdb/questdb,trivial: setter,7
+no_detected_agent,questdb/questdb,triviality unresolved (retained),11
+no_detected_agent,shannah/jdeploy,new method in non-production file: test,19
+no_detected_agent,shannah/jdeploy,scope production,5
+no_detected_agent,shannah/jdeploy,set aside: existing declaration edited or moved,9
+no_detected_agent,shannah/jdeploy,set aside: possible partial extraction from edited method,2

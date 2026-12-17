@@ -1,0 +1,3 @@
+path,signature,reason,prior,trivial,pr_id,number,origin
+html-generators/generate.java,"generate#generateHtml(Templates,Snippet,Map,Map,String)",existing declaration edited or moved,"generate#generateHtml(Templates,Snippet,Map,Map,String)",nontrivial,4003685738,118,agent_attributed
+html-generators/generate.java,"generate#buildLocale(String,Templates,SequencedMap)",existing declaration edited or moved,"generate#buildLocale(String,Templates,SequencedMap)",nontrivial,3992933305,91,agent_attributed

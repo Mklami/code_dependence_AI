@@ -1,0 +1,31 @@
+stage,origin,n,reason
+frame agent PRs in processed repositories,agent_attributed,312,
+verification,agent_attributed,297,verified
+verification,agent_attributed,13,not merged into the frozen target branch
+verification,agent_attributed,1,integration unverified: unverifiable range
+verification,agent_attributed,1,landed commit absent from frozen first-parent chain
+introduction,agent_attributed,108,no production Java diff
+introduction,agent_attributed,86,no qualifying new implementation
+introduction,agent_attributed,67,no Java diff
+introduction,agent_attributed,34,included
+introduction,agent_attributed,2,incomplete parse of changed production files
+PRs yielding >=1 production method,agent_attributed,34,
+PRs yielding >=1 nontrivial production method,agent_attributed,33,
+PRs yielding only trivial production methods,agent_attributed,1,
+introduction,no_detected_agent,12,no Java diff
+introduction,no_detected_agent,7,no qualifying new implementation
+introduction,no_detected_agent,2,no production Java diff
+introduction,no_detected_agent,1,included
+PRs yielding >=1 production method,no_detected_agent,1,
+PRs yielding >=1 nontrivial production method,no_detected_agent,1,
+PRs yielding only trivial production methods,no_detected_agent,0,
+comparison candidates screened,no_detected_agent,241,ineligible: AIDev index (agent PR)
+comparison candidates screened,no_detected_agent,17,ineligible: automation/AI metadata
+comparison candidates screened,no_detected_agent,12,ineligible: no Java diff
+comparison candidates screened,no_detected_agent,7,ineligible: no qualifying new implementation
+comparison candidates screened,no_detected_agent,2,ineligible: no production Java diff
+comparison candidates screened,no_detected_agent,1,eligible: included
+anchor comparison outcome,agent_attributed,34,pool exhausted
+anchors with >=1 eligible comparison,agent_attributed,2,
+anchors with 2 eligible comparisons,agent_attributed,0,
+comparison links reused across anchors,no_detected_agent,1,

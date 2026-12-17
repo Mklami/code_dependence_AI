@@ -1,0 +1,14 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr
+4078968834,4454,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False
+4060512919,4437,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False
+4078788278,4452,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False
+4054321392,4433,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False
+4078582178,4448,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False
+4078788130,4450,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False
+4078582108,4447,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False
+4059982439,4436,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False
+4078788175,4451,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False
+4059884217,4435,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False
+4078603598,4449,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False
+4103201168,4464,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False
+4053852901,4431,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False

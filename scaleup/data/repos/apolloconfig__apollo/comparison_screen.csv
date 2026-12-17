@@ -1,0 +1,24 @@
+pr_id,number,merged_at,aidev_index_hit,first_anchor,reason,status,github_pull_id,url,branch,post,author,author_type,head,additions,deletions,files,commits,title,signals,bot,commit_authors,trailers,mixed_evidence,pre,strategy,integration_evidence
+3972024838,5568,2026-02-21T13:40:14Z,True,5555,AIDev index (agent PR),ineligible,,,,,,,,,,,,,,,,,,,,
+3971459114,5565,2026-02-21T06:49:14Z,True,5555,AIDev index (agent PR),ineligible,,,,,,,,,,,,,,,,,,,,
+3966212971,5564,2026-02-20T02:40:23Z,True,5555,AIDev index (agent PR),ineligible,,,,,,,,,,,,,,,,,,,,
+3963210605,5563,2026-02-19T14:20:23Z,True,5555,AIDev index (agent PR),ineligible,,,,,,,,,,,,,,,,,,,,
+3962713888,5561,2026-02-19T12:32:15Z,True,5555,AIDev index (agent PR),ineligible,,,,,,,,,,,,,,,,,,,,
+3962611841,5560,2026-02-19T12:20:02Z,True,5555,AIDev index (agent PR),ineligible,,,,,,,,,,,,,,,,,,,,
+3962382424,5559,2026-02-19T11:50:56Z,True,5555,AIDev index (agent PR),ineligible,,,,,,,,,,,,,,,,,,,,
+3958084167,5558,2026-02-18T15:16:33Z,True,5555,AIDev index (agent PR),ineligible,,,,,,,,,,,,,,,,,,,,
+3957692072,5557,2026-02-18T13:11:51Z,True,5555,AIDev index (agent PR),ineligible,,,,,,,,,,,,,,,,,,,,
+3941580021,5550,2026-02-18T00:27:15Z,False,5555,automation/AI metadata,ineligible,3284751651,https://github.com/apolloconfig/apollo/pull/5550,master,c714ebf64a4657ceb2afc532406d85578a90fb30,Zjianru,User,feature/js-test-workflow,66,0,1,5,feat: 新增 JavaScript 测试 Workflow,[],True,"[""codez"", ""mergify[bot]""]",[],True,,,
+3922512454,5544,2026-02-18T00:22:22Z,False,5555,automation/AI metadata,ineligible,3268143513,https://github.com/apolloconfig/apollo/pull/5544,master,eca1bd5ec2dd75fdfec958175558a35d8c9eb3fb,Zjianru,User,fix/json-duplicate-key-display,289,2,7,9,fix: display JSON with duplicate keys as plain text to avoid silent data loss,[],True,"[""codez"", ""mergify[bot]""]",[],True,,,
+3955183612,5556,2026-02-18T00:16:58Z,True,5555,AIDev index (agent PR),ineligible,,,,,,,,,,,,,,,,,,,,
+3944127237,5552,2026-02-15T14:00:51Z,True,5555,AIDev index (agent PR),ineligible,,,,,,,,,,,,,,,,,,,,
+3943460787,5551,2026-02-15T12:49:14Z,True,5555,AIDev index (agent PR),ineligible,,,,,,,,,,,,,,,,,,,,
+3922398476,5542,2026-02-15T08:00:58Z,False,5555,included,eligible,3268046699,https://github.com/apolloconfig/apollo/pull/5542,master,5c930f9b4945e44cc7214af8564edc91c0219306,Zjianru,User,fix/env-name-normalization-in-permission,924,48,8,10,fix: normalize env name in PermissionController to prevent permission bypass,[],False,"[""codez""]",[],True,8d0ee32195976e598394357fcd44c8d71099c3f9,squash_equivalent,aggregate PR patch equals landed single commit
+3935899427,5547,2026-02-13T08:31:15Z,True,5555,AIDev index (agent PR),ineligible,,,,,,,,,,,,,,,,,,,,
+3934830460,5545,2026-02-13T02:53:12Z,True,5555,AIDev index (agent PR),ineligible,,,,,,,,,,,,,,,,,,,,
+3922449366,5543,2026-02-12T10:24:52Z,False,5555,no Java diff,ineligible,3268089819,https://github.com/apolloconfig/apollo/pull/5543,master,fe2efe81e0c4349822c062800b9707af53f3625a,Zjianru,User,fix/upgrade-vulnerable-dependencies,22,0,1,4,"fix: upgrade vulnerable transitive dependencies (nimbus-jose-jwt, woodstox, jettison)",[],False,"[""codez""]",[],True,1e16e54b95cb525ef66fa33577db2bac35f7542c,squash_equivalent,aggregate PR patch equals landed single commit
+3921632848,5541,2026-02-10T14:07:20Z,True,5555,AIDev index (agent PR),ineligible,,,,,,,,,,,,,,,,,,,,
+4049768635,5574,2026-03-13T14:04:50Z,False,5555,no production Java diff,ineligible,3377006318,https://github.com/apolloconfig/apollo/pull/5574,master,4c527a469866a7a640f5cc4415dac5b14999073c,lmj798,User,master,203,0,1,3,Add edge case tests for NamespaceService.loadNamespaceBO,[],False,"[""lmj798""]",[],True,0bb7adeb5e96e14da14e00f3db251fb0e2aa870d,squash_equivalent,aggregate PR patch equals landed single commit
+3888987954,5538,2026-02-03T05:43:49Z,False,5555,no Java diff,ineligible,3239239261,https://github.com/apolloconfig/apollo/pull/5538,master,e5f63789fcf7092dd79dd0c0c15ad37de506463c,nobodyiam,User,docs/agents-guidelines,44,0,1,4,docs: add repository guidelines,[],False,"[""Jason Song""]",[],True,7f8329f93879b7b312ed5044231d5358639ea77e,squash_equivalent,aggregate PR patch equals landed single commit
+3849875976,5536,2026-02-03T03:17:36Z,True,5555,AIDev index (agent PR),ineligible,,,,,,,,,,,,,,,,,,,,
+3824572736,5532,2026-02-01T13:14:28Z,False,5555,included,eligible,3183494536,https://github.com/apolloconfig/apollo/pull/5532,master,e8384a520582e832f681316fcb3b93dc6be4ea36,nobodyiam,User,fix-5450,278,8,5,1,Replace synchronized multimap with concurrent hash map in NotificationControllerV2 for better performance,[],False,"[""Jason Song""]",[],True,55e09fed96370ac42f12bda3d77a598e2e3e47e8,rebase_or_single_equivalent,ordered PR commit identities or stable patch IDs

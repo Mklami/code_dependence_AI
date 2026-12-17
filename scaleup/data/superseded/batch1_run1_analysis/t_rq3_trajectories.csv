@@ -1,0 +1,7 @@
+method_id,origin,repo,pr,signature,main_analysis,first_gain_day,prior_day,cc_day0,cc_prior,cc_first_gain,cc_day180,trajectory_at_first_gain,trajectory_day180,interval_change,earlier_uncertain
+f9314c6c2cf382bbf732ee44f4acbbb7a14aa14a0af8c26adadddeab86066eeb,agent_attributed,jdereg/java-util,344,com.cedarsoftware.util.Converter#getInstance(),False,30,0,1,1,1,1,equal,equal,equal,False
+e956a89dcbf9ab91c635f959da9a9be140bee48d945a6c83083d7fb6bd02609b,agent_attributed,jdereg/java-util,341,com.cedarsoftware.util.ExceptionUtilities#uncheckedThrow(Throwable),True,30,0,1,1,1,1,equal,equal,equal,False
+ca1f9932b47b4855bfaffdf62aa265647c2a5ede58bd0bf3ff9cd65617533fc6,agent_attributed,jdereg/java-util,201,com.cedarsoftware.util.LoggingConfig#init(),True,30,0,4,4,4,4,equal,equal,equal,False
+3a56fbf8b81c7cdd218aaab89452a201299cada6e567616731a06a7cd1319c0a,agent_attributed,jdereg/java-util,175,"com.cedarsoftware.util.ByteUtilities#isGzipped(byte[],int)",True,30,0,4,4,6,6,increased,increased,increased,False
+516dfb4ca01d958cdf7ff53be80739ae2ef8c4a7891261406309112d7dd222ab,agent_attributed,jdereg/java-util,207,"com.cedarsoftware.util.StringUtilities#repeat(String,int)",True,30,0,5,5,11,11,increased,increased,increased,False
+d91e90f3e458ff9877516252e34b4dababf112a21fc444e3b2a4d6c2c5b48f96,agent_attributed,jdereg/java-util,335,com.cedarsoftware.util.Converter#isSimpleTypeConversionSupported(Class),True,30,0,1,1,1,1,equal,equal,equal,False

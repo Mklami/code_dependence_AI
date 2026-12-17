@@ -1,0 +1,4 @@
+path,signature,reason,prior,trivial,pr_id,number,origin
+spectator-reg-sidecar/src/main/java/com/netflix/spectator/sidecar/UdpWriter.java,com.netflix.spectator.sidecar.UdpWriter#connect(),existing declaration edited or moved,com.netflix.spectator.sidecar.UdpWriter#connect(),nontrivial,3722536567,1219,agent_attributed
+spectator-reg-sidecar/src/main/java/com/netflix/spectator/sidecar/UdpWriter.java,com.netflix.spectator.sidecar.UdpWriter#writeImpl(String),existing declaration edited or moved,com.netflix.spectator.sidecar.UdpWriter#writeImpl(String),nontrivial,3722536567,1219,agent_attributed
+spectator-reg-sidecar/src/main/java/com/netflix/spectator/sidecar/UdpWriter.java,com.netflix.spectator.sidecar.UdpWriter#close(),existing declaration edited or moved,com.netflix.spectator.sidecar.UdpWriter#close(),nontrivial,3722536567,1219,agent_attributed

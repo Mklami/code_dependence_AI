@@ -1,0 +1,6 @@
+set,group,methods,pilot3_exact,pilot3_gain,v1_located,v1_exact,v1_gain,v1_day0_exact,v1_scope_production,v1_nontrivial
+cohort,all 83,83,83,0,83,83,0,83,83,82
+cohort,19 caller-positive at merge,19,19,0,19,19,0,19,19,19
+pilot3,agent_attributed,154,132,0,154,128,0,140,148,144
+pilot3,no_detected_agent,200,188,8,200,145,8,199,156,157
+pilot3,pilot-3 confirmed gains,8,,8,8,6,8,,,

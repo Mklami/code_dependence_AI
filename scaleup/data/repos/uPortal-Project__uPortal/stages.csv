@@ -1,0 +1,4 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr,followup_commits
+4102916906,2924,agent_attributed,no qualifying new implementation,3,1,0,0,0,0,0,3,"{""test"": 2}",False,92
+3942570895,2917,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,87
+3942467092,2916,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,

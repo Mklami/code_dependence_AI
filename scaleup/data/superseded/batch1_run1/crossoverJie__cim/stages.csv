@@ -1,0 +1,5 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr
+3899224713,184,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+3899288654,185,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+3899217594,183,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+3899199120,182,agent_attributed,no qualifying new implementation,99,29,0,0,0,0,0,7,{},False

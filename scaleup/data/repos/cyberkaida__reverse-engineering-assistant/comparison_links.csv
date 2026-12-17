@@ -1,0 +1,22 @@
+anchor_pr_id,anchor,candidate,candidate_pr_id,rank,seconds,candidate_status,candidate_reason,selected_main,selected_inclusive,reused,status,pool,processed,eligible,inclusive
+4074637672,273,268,4010175529,1,335,ineligible,automation/AI metadata,False,False,False,,,,,
+4074637672,273,267,4010174839,2,369,ineligible,automation/AI metadata,False,False,False,,,,,
+4074637672,273,262,3915406727,3,394,ineligible,automation/AI metadata,False,False,False,,,,,
+4074637672,273,,,,,,,,,,pool exhausted,3,3,0,0
+3602623230,209,210,3602784219,1,2221,ineligible,automation/AI metadata,False,False,False,,,,,
+3602623230,209,199,3509380897,2,5523,ineligible,automation/AI metadata,False,False,False,,,,,
+3602623230,209,204,3556033225,3,5538,ineligible,automation/AI metadata,False,False,False,,,,,
+3602623230,209,205,3556066611,4,5574,ineligible,automation/AI metadata,False,False,False,,,,,
+3602623230,209,206,3556078595,5,5592,ineligible,automation/AI metadata,False,False,False,,,,,
+3602623230,209,208,3578757218,6,8473,ineligible,automation/AI metadata,False,False,False,,,,,
+3602623230,209,211,3602821708,7,15726,ineligible,automation/AI metadata,False,False,False,,,,,
+3602623230,209,212,3603327411,8,22825,ineligible,automation/AI metadata,False,False,False,,,,,
+3602623230,209,226,3627656837,9,682191,eligible,included,True,True,False,,,,,
+3602623230,209,203,3551345894,10,1222817,ineligible,AIDev index (agent PR),False,False,False,,,,,
+3602623230,209,196,3486406035,11,2428940,ineligible,automation/AI metadata,False,False,False,,,,,
+3602623230,209,195,3486405175,12,2428962,ineligible,automation/AI metadata,False,False,False,,,,,
+3602623230,209,,,,,,,,,,pool exhausted,12,12,1,1
+3108674793,99,95,3108252809,1,19,eligible,included,True,True,False,,,,,
+3108674793,99,97,3108425975,2,8079,ineligible,automation/AI metadata,False,False,False,,,,,
+3108674793,99,94,3106214269,3,93934,eligible,included,True,True,False,,,,,
+3108674793,99,,,,,,,,,,two eligible,34,3,2,2

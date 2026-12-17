@@ -1,0 +1,1 @@
+{"eligible_rows": 54, "events": {"agent_attributed|False": 9, "no_detected_agent|False": 45}, "repositories": {"agent_attributed": 2, "no_detected_agent": 2}, "rule": "fit if each origin has >=10 confirmed gains, >=10 confirmed zeros and >=5 repositories", "fitted": false, "reason": "insufficient events or independent repositories; descriptive estimates only"}

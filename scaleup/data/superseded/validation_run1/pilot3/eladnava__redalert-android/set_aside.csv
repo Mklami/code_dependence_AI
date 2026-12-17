@@ -1,0 +1,2 @@
+path,signature,reason,prior,trivial,pr_id,number,origin
+app/src/main/java/com/red/alert/utils/ui/NavbarUtil.java,com.red.alert.utils.ui.NavbarUtil#fixPreferenceActivityNavbarColor(Activity),existing declaration edited or moved,com.red.alert.utils.ui.NavbarUtil#fixPreferenceActivityNavbarColor(Activity),nontrivial,4045819224,80,agent_attributed

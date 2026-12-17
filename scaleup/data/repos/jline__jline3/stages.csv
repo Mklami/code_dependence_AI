@@ -1,0 +1,58 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr,followup_commits
+3944883196,1603,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3944837575,1602,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3951035050,1609,agent_attributed,included,28,15,197,176,21,3,0,2,"{""test"": 113, ""example"": 1}",True,284
+3984535975,1663,agent_attributed,included,2,0,2,2,0,0,0,0,{},False,251
+3984577428,1664,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3982959660,1660,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3983796140,1662,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,253
+3982623061,1657,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3980163167,1652,agent_attributed,no production Java diff,0,2,0,0,0,0,0,0,{},False,258
+3982879559,1659,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3958420794,1622,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3947868124,1606,agent_attributed,included,41,6,73,54,19,2,0,41,"{""example"": 6}",True,286
+3937642217,1600,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,295
+3982840077,1658,agent_attributed,no production Java diff,0,2,0,0,0,0,0,0,{},False,257
+3983100251,1661,agent_attributed,no qualifying new implementation,1,1,0,0,0,0,0,1,"{""test"": 1}",False,254
+3958323056,1619,agent_attributed,no qualifying new implementation,1,2,0,0,0,0,0,1,"{""test"": 1}",False,277
+3957857033,1611,no_detected_agent,included,19,9,60,40,20,4,0,7,"{""test"": 96, ""example"": 7}",True,283
+3957885471,1612,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,282
+3958036400,1613,no_detected_agent,no qualifying new implementation,1,0,0,0,0,0,0,1,{},False,281
+3958096390,1615,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,280
+3958260216,1617,no_detected_agent,no qualifying new implementation,1,0,0,0,0,0,0,5,{},False,279
+3958324865,1620,no_detected_agent,no qualifying new implementation,1,0,0,0,0,0,0,12,{},False,278
+3951285199,1610,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3959714750,1626,no_detected_agent,no qualifying new implementation,1,1,0,0,0,0,0,2,"{""test"": 2}",False,276
+3960243302,1629,no_detected_agent,no qualifying new implementation,1,0,0,0,0,0,0,2,{},False,275
+3949471577,1607,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3960298143,1631,no_detected_agent,no qualifying new implementation,1,0,0,0,0,0,0,1,{},False,274
+3959641051,1625,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3961549096,1633,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3242685425,1358,no_detected_agent,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3961620462,1635,no_detected_agent,no qualifying new implementation,66,32,0,0,0,0,0,0,{},False,270
+3962236957,1640,no_detected_agent,no qualifying new implementation,399,312,0,0,0,0,0,0,{},False,269
+3962239091,1641,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3946483871,1604,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3028676688,1213,no_detected_agent,no qualifying new implementation,1,0,0,0,0,0,0,2,{},False,290
+3029649566,1215,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3944637920,1601,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3215063376,1348,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3218387736,1349,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3936629624,1596,no_detected_agent,no qualifying new implementation,2,0,0,0,0,0,0,1,{},False,296
+3937206564,1598,no_detected_agent,no qualifying new implementation,1,2,0,0,0,0,0,0,{},False,297
+3933858785,1594,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3976881100,1649,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3976969798,1650,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3962173070,1638,no_detected_agent,no qualifying new implementation,1,0,0,0,0,0,0,1,{},False,261
+3962642211,1644,no_detected_agent,no qualifying new implementation,1,1,0,0,0,0,0,1,"{""test"": 2}",False,260
+3295285779,1378,no_detected_agent,included,7,5,88,73,15,3,0,0,"{""example"": 12, ""test"": 47}",True,298
+3962320052,1642,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3980360220,1654,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3980361318,1656,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3962077443,1637,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4002731047,1666,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4015153853,1676,no_detected_agent,no qualifying new implementation,5,0,0,0,0,0,0,47,{},False,288
+4009724826,1670,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4009721435,1669,no_detected_agent,no qualifying new implementation,1,0,0,0,0,0,0,0,{},False,286
+3990637171,1665,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4016441728,1678,no_detected_agent,no production Java diff,0,1,0,0,0,0,0,0,{},False,284

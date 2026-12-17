@@ -1,0 +1,10 @@
+anchor_pr_id,anchor,candidate,candidate_pr_id,rank,seconds,candidate_status,candidate_reason,selected_main,selected_inclusive,reused,status,pool,processed,eligible,inclusive
+4124194515,2431,2439,4156215679,1,133427,ineligible,automation/AI metadata,False,False,False,,,,,
+4124194515,2431,2435,4150751000,2,133633,ineligible,AIDev index (agent PR),False,False,False,,,,,
+4124194515,2431,2405,3972191215,3,640889,ineligible,no Java diff,False,False,False,,,,,
+4124194515,2431,2394,3948633414,4,649332,ineligible,no Java diff,False,False,False,,,,,
+4124194515,2431,2393,3948436568,5,649445,ineligible,no Java diff,False,False,False,,,,,
+4124194515,2431,2390,3944654088,6,669944,ineligible,automation/AI metadata,False,False,False,,,,,
+4124194515,2431,2411,3982998895,7,669955,ineligible,no Java diff,False,False,False,,,,,
+4124194515,2431,2412,3985375106,8,670022,ineligible,no Java diff,False,False,False,,,,,
+4124194515,2431,,,,,,,,,,pool exhausted,8,8,0,0

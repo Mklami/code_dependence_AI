@@ -1,0 +1,4 @@
+path,signature,reason,prior,trivial,pr_id,number,origin
+psi-probe-core/src/main/java/psiprobe/beans/LogResolverBean.java,"psiprobe.beans.LogResolverBean#getLogDestination(String,String,boolean,boolean,String,String)",existing declaration edited or moved,"psiprobe.beans.LogResolverBean#getLogDestination(String,String,boolean,boolean,String,String)",nontrivial,4098399703,5637,agent_attributed
+psi-probe-core/src/main/java/psiprobe/beans/LogResolverBean.java,"psiprobe.beans.LogResolverBean#interrogateContext(Context,List)",existing declaration edited or moved,"psiprobe.beans.LogResolverBean#interrogateContext(Context,List)",nontrivial,4098399703,5637,agent_attributed
+psi-probe-core/src/main/java/psiprobe/tools/logging/log4j2/Log4J2AppenderAccessor.java,psiprobe.tools.logging.log4j2.Log4J2AppenderAccessor#getFile(),existing declaration edited or moved,psiprobe.tools.logging.log4j2.Log4J2AppenderAccessor#getFile(),nontrivial,4098399703,5637,agent_attributed

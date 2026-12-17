@@ -1,0 +1,19 @@
+table,group,methods,day0_present,day0_exact,day0_any_external,day0_any_unknown,day180_present,gain_exact_known,confirmed_gain,confirmed_zero,gain_unknown,gain_fraction_known,gain_fraction_unknown_as_zero,gain_fraction_unknown_as_positive,mean_exact_gain,any_followup_gain,any_followup_unknown,lost_confirmed,net_exact_known,promoted_to_override
+main,agent_attributed,103,103,95,10,8,85,80,5,76,22,0.0617,0.0485,0.2621,0.1625,5,22,0,79,0
+main,no_detected_agent,1,1,1,0,0,1,1,0,1,0,0.0,0.0,0.0,0.0,0,0,0,1,0
+including trivial methods (inclusive selection),agent_attributed,120,120,112,16,8,102,97,6,92,22,0.0612,0.05,0.2333,0.1443,6,22,0,96,0
+including trivial methods (inclusive selection),no_detected_agent,2,2,2,0,0,2,2,0,2,0,0.0,0.0,0.0,0.0,0,0,0,2,0
+cross-class opportunity only,agent_attributed,52,52,50,6,2,52,49,4,46,2,0.08,0.0769,0.1154,0.0612,4,2,0,50,0
+cross-class opportunity only,no_detected_agent,1,1,1,0,0,1,1,0,1,0,0.0,0.0,0.0,0.0,0,0,0,1,0
+excluding pilot repositories,agent_attributed,103,103,95,10,8,85,80,5,76,22,0.0617,0.0485,0.2621,0.1625,5,22,0,79,0
+excluding pilot repositories,no_detected_agent,1,1,1,0,0,1,1,0,1,0,0.0,0.0,0.0,0.0,0,0,0,1,0
+excluding PRs with >20 methods,agent_attributed,103,103,95,10,8,85,80,5,76,22,0.0617,0.0485,0.2621,0.1625,5,22,0,79,0
+excluding PRs with >20 methods,no_detected_agent,1,1,1,0,0,1,1,0,1,0,0.0,0.0,0.0,0.0,0,0,0,1,0
+excluding mzmine/mzmine #3250,agent_attributed,103,103,95,10,8,85,80,5,76,22,0.0617,0.0485,0.2621,0.1625,5,22,0,79,0
+excluding mzmine/mzmine #3250,no_detected_agent,1,1,1,0,0,1,1,0,1,0,0.0,0.0,0.0,0.0,0,0,0,1,0
+excluding largest repository (jdereg/java-util),agent_attributed,17,17,15,2,2,17,15,0,15,2,0.0,0.0,0.1176,0.0,0,2,0,15,0
+excluding largest repository (jdereg/java-util),no_detected_agent,1,1,1,0,0,1,1,0,1,0,0.0,0.0,0.0,0.0,0,0,0,1,0
+excluding largest PR (3147036682),agent_attributed,89,89,83,7,6,85,80,5,76,8,0.0617,0.0562,0.1461,0.1625,5,8,0,79,0
+excluding largest PR (3147036682),no_detected_agent,1,1,1,0,0,1,1,0,1,0,0.0,0.0,0.0,0.0,0,0,0,1,0
+scope-uncertain focal methods added,agent_attributed,103,103,95,10,8,85,80,5,76,22,0.0617,0.0485,0.2621,0.1625,5,22,0,79,0
+scope-uncertain focal methods added,no_detected_agent,1,1,1,0,0,1,1,0,1,0,0.0,0.0,0.0,0.0,0,0,0,1,0

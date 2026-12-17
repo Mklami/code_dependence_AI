@@ -1,0 +1,22 @@
+origin,repo,reason,n
+agent_attributed,BentoBoxWorld/BentoBox,new method in non-production file: test,17
+agent_attributed,BentoBoxWorld/BentoBox,scope production,8
+agent_attributed,BentoBoxWorld/BentoBox,set aside: existing declaration edited or moved,6
+agent_attributed,BentoBoxWorld/BentoBox,set aside: possible partial extraction from edited method,2
+agent_attributed,BentoBoxWorld/BentoBox,trivial: getter,1
+agent_attributed,DataDog/java-dogstatsd-client,new method in non-production file: benchmark,26
+agent_attributed,apache/pulsar,new method in non-production file: test,8
+agent_attributed,apache/pulsar,set aside: existing declaration edited or moved,8
+agent_attributed,mzmine/mzmine,new method in non-production file: test,7
+agent_attributed,mzmine/mzmine,scope production,5
+agent_attributed,mzmine/mzmine,set aside: existing declaration edited or moved,27
+no_detected_agent,apache/pulsar,scope production,1
+no_detected_agent,apache/pulsar,set aside: existing declaration edited or moved,1
+no_detected_agent,mzmine/mzmine,scope production,104
+no_detected_agent,mzmine/mzmine,set aside: existing declaration edited or moved,29
+no_detected_agent,mzmine/mzmine,set aside: possible edited move or rename,2
+no_detected_agent,mzmine/mzmine,set aside: possible rewritten declaration in related type,5
+no_detected_agent,mzmine/mzmine,trivial: empty body,2
+no_detected_agent,mzmine/mzmine,trivial: getter,7
+no_detected_agent,mzmine/mzmine,trivial: literal,14
+no_detected_agent,mzmine/mzmine,trivial: setter,2

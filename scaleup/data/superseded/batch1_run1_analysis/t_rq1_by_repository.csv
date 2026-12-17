@@ -1,0 +1,5 @@
+table,group,methods,day0_present,day0_exact,day0_any_external,day0_any_unknown,day180_present,gain_exact_known,confirmed_gain,confirmed_zero,gain_unknown,gain_fraction_known,gain_fraction_unknown_as_zero,gain_fraction_unknown_as_positive,mean_exact_gain,any_followup_gain,any_followup_unknown,lost_confirmed,net_exact_known,promoted_to_override
+main,agent_attributed | cBioPortal/cbioportal,8,8,6,1,2,8,6,0,6,2,0.0,0.0,0.25,0.0,0,2,0,6,0
+main,no_detected_agent | cBioPortal/cbioportal,1,1,1,0,0,1,1,0,1,0,0.0,0.0,0.0,0.0,0,0,0,1,0
+main,agent_attributed | jdereg/java-util,86,86,80,8,6,68,65,5,61,20,0.0758,0.0581,0.2907,0.2,5,20,0,64,0
+main,agent_attributed | zeroKilo/XEXLoaderWV,9,9,9,1,0,9,9,0,9,0,0.0,0.0,0.0,0.0,0,0,0,9,0

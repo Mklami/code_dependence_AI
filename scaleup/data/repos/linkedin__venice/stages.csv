@@ -1,0 +1,35 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr,followup_commits
+4066461280,2606,agent_attributed,included,3,3,1,1,0,0,0,4,"{""test"": 5}",False,293
+4058274612,2597,agent_attributed,included,1,1,1,1,0,0,0,1,"{""test"": 1}",False,296
+3862870231,2416,agent_attributed,no qualifying new implementation,1,1,0,0,0,0,0,1,"{""test"": 6}",False,374
+4110712933,2644,agent_attributed,no qualifying new implementation,5,4,0,0,0,0,0,8,{},False,267
+3938552437,2486,agent_attributed,included,3,2,2,1,1,0,0,1,"{""test"": 4}",False,345
+4015393916,2557,agent_attributed,no qualifying new implementation,5,0,0,0,0,0,0,9,{},False,320
+4050256365,2593,agent_attributed,included,13,2,2,0,2,0,0,3,"{""test"": 3}",False,278
+4068205844,2610,no_detected_agent,no qualifying new implementation,2,1,0,0,0,0,0,2,"{""test"": 1}",False,292
+4067569051,2609,no_detected_agent,included,10,3,2,1,1,0,0,9,"{""test"": 7}",False,291
+4060823350,2599,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4055602741,2595,no_detected_agent,no qualifying new implementation,2,5,0,0,0,0,0,2,"{""test"": 7}",False,295
+4067423698,2608,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4067001742,2607,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4069309175,2613,no_detected_agent,no qualifying new implementation,1,1,0,0,0,0,0,0,{},False,290
+4059786531,2598,no_detected_agent,no qualifying new implementation,2,1,0,0,0,0,0,3,"{""test"": 1}",False,289
+3998313335,2537,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4073481955,2615,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4074436267,2616,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4062785138,2604,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4062678043,2603,no_detected_agent,included,5,5,8,5,3,0,0,3,"{""test"": 23}",False,286
+4055570665,2594,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4047772668,2586,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4050119666,2592,no_detected_agent,included,8,8,3,1,2,1,0,7,"{""test"": 20}",False,299
+4049690676,2591,no_detected_agent,included,5,7,11,9,2,0,0,6,"{""test"": 32}",False,300
+3954895618,2495,no_detected_agent,no production Java diff,0,2,0,0,0,0,0,0,"{""test"": 7}",False,346
+3912019120,2465,no_detected_agent,included,10,14,1,0,1,0,0,17,"{""test"": 29}",False,347
+3938454263,2485,no_detected_agent,no qualifying new implementation,1,15,0,0,0,0,0,1,"{""test"": 10}",False,348
+3873280889,2433,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3849636226,2399,no_detected_agent,included,14,7,26,19,7,0,0,27,"{""test"": 30}",True,350
+3955347778,2496,no_detected_agent,no production Java diff,0,2,0,0,0,0,0,0,{},False,345
+3940656487,2490,no_detected_agent,included,10,10,3,2,1,0,0,9,"{""test"": 25}",False,344
+4097589718,2633,no_detected_agent,no qualifying new implementation,1,0,0,0,0,0,0,1,{},False,278
+4068448830,2611,no_detected_agent,included,1,1,2,2,0,0,0,1,"{""test"": 14}",False,279
+4090502312,2630,no_detected_agent,included,1,1,1,1,0,0,0,0,"{""test"": 2}",False,280

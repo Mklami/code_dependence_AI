@@ -1,0 +1,43 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr,followup_commits
+3758258226,4582,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,71
+3822502670,4626,agent_attributed,no qualifying new implementation,4,6,0,0,0,0,0,5,"{""test"": 1}",False,65
+3755972604,4574,agent_attributed,no qualifying new implementation,1,1,0,0,0,0,0,1,"{""test"": 1}",False,75
+3757325603,4576,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,74
+3759155187,4585,agent_attributed,no qualifying new implementation,1,1,0,0,0,0,0,1,"{""test"": 1}",False,68
+3775555025,4604,agent_attributed,no qualifying new implementation,1,1,0,0,0,0,0,2,"{""test"": 2}",False,63
+3752257579,4573,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,69
+3750500499,4568,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,79
+3774104554,4603,agent_attributed,included,2,0,1,1,0,0,0,4,{},False,66
+3757728420,4578,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,73
+3777747477,4606,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3758348372,4583,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3797366216,4620,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3797365860,4619,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3777747583,4607,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3799189269,4621,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3799189335,4622,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3795279111,4617,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3791069152,4614,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3764452789,4593,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3764452697,4592,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3758227222,4580,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3758348481,4584,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3758227009,4579,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3817685088,4624,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3751167703,4569,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3751167717,4570,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3751211903,4571,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3727369276,4554,no_detected_agent,included,1,1,1,1,0,0,0,3,"{""test"": 31}",False,80
+3746021491,4562,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3878549378,4642,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3868544234,4640,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3880879413,4643,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3735707033,4560,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3735701123,4559,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3735235195,4557,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3735243913,4558,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3455775472,4462,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3428437120,4456,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3735235191,4556,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3735161748,4555,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,89
+3676960311,4542,no_detected_agent,included,1,1,1,1,0,0,0,1,"{""test"": 18}",False,90

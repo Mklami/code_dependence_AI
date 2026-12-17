@@ -1,0 +1,65 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr,followup_commits
+4109707622,751,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+4103519582,738,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,340
+4111354956,759,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,322
+4103200234,737,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,341
+3999096719,660,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,357
+4102562677,732,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+4099250626,727,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,352
+4108828395,749,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,330
+4103671789,740,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,334
+4099251091,730,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,349
+3996555067,654,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,367
+4103794686,742,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3998296182,658,agent_attributed,included,1,0,1,1,0,0,0,3,{},False,363
+4099250827,728,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,350
+3999092534,659,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,358
+4103131431,735,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,342
+4109775584,753,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3996632451,656,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,368
+4099250946,729,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,351
+4005268924,668,agent_attributed,included,7,0,1,1,0,0,0,8,{},False,355
+4103051953,734,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,343
+4109730551,752,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+4103925653,743,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,333
+4006068805,671,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,353
+3998260737,657,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3996617933,655,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3995501769,653,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4001483894,664,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3991793951,650,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3991608090,649,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3991000920,648,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,372
+3990527190,647,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,373
+4005352290,669,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4005874178,670,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4008701692,673,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3935703621,614,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3979750185,640,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3979533201,639,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3979314049,638,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3975829205,636,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3978846001,637,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,383
+3975814164,635,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3975812298,634,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3971384349,629,no_detected_agent,included,1,0,3,3,0,0,0,2,{},False,386
+3975632790,630,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4017684839,675,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4018101158,676,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4009006021,674,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4018311280,678,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4018220976,677,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4018982213,682,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4018663829,681,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4019644193,683,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4020146788,684,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4023683067,688,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3971316597,628,no_detected_agent,included,2,0,5,5,0,0,0,8,{},False,388
+4023862122,689,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4029533603,691,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4029875721,692,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4030297052,693,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4022538114,686,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4035528253,694,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,353
+4035589106,695,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4035775328,696,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,

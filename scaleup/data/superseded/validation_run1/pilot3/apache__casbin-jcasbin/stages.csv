@@ -1,0 +1,3 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr
+3506189625,463,agent_attributed,included,2,2,8,8,0,0,0,0,"{""test"": 2}",False
+3052044842,453,no_detected_agent,included,9,0,2,2,0,0,0,19,{},False

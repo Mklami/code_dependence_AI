@@ -1,0 +1,33 @@
+table,group,methods,day0_present,day0_exact,day0_any_external,day0_any_unknown,day180_present,gain_exact_known,confirmed_gain,confirmed_zero,gain_unknown,gain_fraction_known,gain_fraction_unknown_as_zero,gain_fraction_unknown_as_positive,mean_exact_gain,any_followup_gain,any_followup_unknown,lost_confirmed,net_exact_known,promoted_to_override
+main,agent_attributed | all,12,12,12,4,0,12,12,0,12,0,0.0,0.0,0.0,0.0,0,0,1,12,1
+main,agent_attributed | cross-class opportunity,9,9,9,4,0,9,9,0,9,0,0.0,0.0,0.0,0.0,0,0,1,9,1
+main,agent_attributed | direct-call opportunity (non-override),9,9,9,4,0,9,9,0,9,0,0.0,0.0,0.0,0.0,0,0,1,9,1
+main,agent_attributed | override at merge,0,0,0,0,0,0,0,0,0,0,,,,,0,0,0,0,0
+main,agent_attributed | visibility=package,1,1,1,0,0,1,1,0,1,0,0.0,0.0,0.0,0.0,0,0,0,1,0
+main,agent_attributed | visibility=private,3,3,3,0,0,3,3,0,3,0,0.0,0.0,0.0,0.0,0,0,0,3,0
+main,agent_attributed | visibility=public,8,8,8,4,0,8,8,0,8,0,0.0,0.0,0.0,0.0,0,0,1,8,1
+main,agent_attributed | type access=public,12,12,12,4,0,12,12,0,12,0,0.0,0.0,0.0,0.0,0,0,1,12,1
+main,agent_attributed | baseline CC 1,7,7,7,3,0,7,7,0,7,0,0.0,0.0,0.0,0.0,0,0,1,7,1
+main,agent_attributed | baseline CC 2-3,3,3,3,1,0,3,3,0,3,0,0.0,0.0,0.0,0.0,0,0,0,3,0
+main,agent_attributed | baseline CC 4-9,2,2,2,0,0,2,2,0,2,0,0.0,0.0,0.0,0.0,0,0,0,2,0
+main,agent_attributed | baseline CC >=10,0,0,0,0,0,0,0,0,0,0,,,,,0,0,0,0,0
+main,agent_attributed | baseline external caller=True,4,4,4,4,0,4,4,0,4,0,0.0,0.0,0.0,0.0,0,0,1,4,0
+main,agent_attributed | baseline external caller=False,8,8,8,0,0,8,8,0,8,0,0.0,0.0,0.0,0.0,0,0,0,8,1
+main,agent_attributed | baseline external caller=None,0,0,0,0,0,0,0,0,0,0,,,,,0,0,0,0,0
+main,no_detected_agent | all,80,80,80,20,0,80,80,0,80,0,0.0,0.0,0.0,0.0,0,0,0,80,0
+main,no_detected_agent | cross-class opportunity,45,45,45,19,0,45,45,0,45,0,0.0,0.0,0.0,0.0,0,0,0,45,0
+main,no_detected_agent | direct-call opportunity (non-override),33,33,33,19,0,33,33,0,33,0,0.0,0.0,0.0,0.0,0,0,0,33,0
+main,no_detected_agent | override at merge,14,14,14,0,0,14,14,0,14,0,0.0,0.0,0.0,0.0,0,0,0,14,0
+main,no_detected_agent | visibility=package,2,2,2,2,0,2,2,0,2,0,0.0,0.0,0.0,0.0,0,0,0,2,0
+main,no_detected_agent | visibility=private,33,33,33,1,0,33,33,0,33,0,0.0,0.0,0.0,0.0,0,0,0,33,0
+main,no_detected_agent | visibility=protected,1,1,1,0,0,1,1,0,1,0,0.0,0.0,0.0,0.0,0,0,0,1,0
+main,no_detected_agent | visibility=public,44,44,44,17,0,44,44,0,44,0,0.0,0.0,0.0,0.0,0,0,0,44,0
+main,no_detected_agent | type access=package,2,2,2,0,0,2,2,0,2,0,0.0,0.0,0.0,0.0,0,0,0,2,0
+main,no_detected_agent | type access=public,78,78,78,20,0,78,78,0,78,0,0.0,0.0,0.0,0.0,0,0,0,78,0
+main,no_detected_agent | baseline CC 1,41,41,41,11,0,41,41,0,41,0,0.0,0.0,0.0,0.0,0,0,0,41,0
+main,no_detected_agent | baseline CC 2-3,18,18,18,4,0,18,18,0,18,0,0.0,0.0,0.0,0.0,0,0,0,18,0
+main,no_detected_agent | baseline CC 4-9,20,20,20,5,0,20,20,0,20,0,0.0,0.0,0.0,0.0,0,0,0,20,0
+main,no_detected_agent | baseline CC >=10,1,1,1,0,0,1,1,0,1,0,0.0,0.0,0.0,0.0,0,0,0,1,0
+main,no_detected_agent | baseline external caller=True,20,20,20,20,0,20,20,0,20,0,0.0,0.0,0.0,0.0,0,0,0,20,0
+main,no_detected_agent | baseline external caller=False,60,60,60,0,0,60,60,0,60,0,0.0,0.0,0.0,0.0,0,0,0,60,0
+main,no_detected_agent | baseline external caller=None,0,0,0,0,0,0,0,0,0,0,,,,,0,0,0,0,0

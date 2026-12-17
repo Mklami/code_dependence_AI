@@ -1,0 +1,16 @@
+anchor_pr_id,anchor,candidate,candidate_pr_id,rank,seconds,candidate_status,candidate_reason,selected_main,selected_inclusive,reused,status,pool,processed,eligible,inclusive
+4148049073,8838,8828,4126995618,1,29,ineligible,no qualifying new implementation,False,False,False,,,,,
+4148049073,8838,8811,4077640965,2,1274,trivial-only,included,False,True,False,,,,,
+4148049073,8838,8850,4172031959,3,1277,ineligible,no qualifying new implementation,False,False,False,,,,,
+4148049073,8838,8846,4162307303,4,95397,eligible,included,True,True,False,,,,,
+4148049073,8838,8839,4148445852,5,246869,eligible,included,True,False,False,,,,,
+4148049073,8838,,,,,,,,,,two eligible,31,5,2,2
+3777665390,8635,8647,3783054570,1,7,ineligible,no qualifying new implementation,False,False,False,,,,,
+3777665390,8635,8632,3777515381,2,16,ineligible,no Java diff,False,False,False,,,,,
+3777665390,8635,8476,3724762242,3,27,ineligible,automation/AI metadata,False,False,False,,,,,
+3777665390,8635,8442,3707711127,4,40,ineligible,automation/AI metadata,False,False,False,,,,,
+3777665390,8635,8469,3721330665,5,70,ineligible,no qualifying new implementation,False,False,False,,,,,
+3777665390,8635,8544,3736812946,6,6200,eligible,included,True,True,False,,,,,
+3777665390,8635,8651,3785945225,7,9541,ineligible,no qualifying new implementation,False,False,False,,,,,
+3777665390,8635,8649,3783401175,8,18564,eligible,included,True,True,False,,,,,
+3777665390,8635,,,,,,,,,,two eligible,127,8,2,2

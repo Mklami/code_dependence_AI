@@ -1,0 +1,4 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr,followup_commits
+4072579219,3190,agent_attributed,no qualifying new implementation,1,0,0,0,0,0,0,2,{},False,531
+4071769364,3186,agent_attributed,no qualifying new implementation,2,1,0,0,0,0,0,2,"{""test"": 2}",False,532
+4064621147,3181,agent_attributed,no qualifying new implementation,3,0,0,0,0,0,0,2,{},False,540

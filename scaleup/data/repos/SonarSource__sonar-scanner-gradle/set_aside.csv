@@ -1,0 +1,3 @@
+path,signature,reason,prior,trivial,pr_id,number,origin
+src/main/java/org/sonarqube/gradle/SonarPropertyComputer.java,"org.sonarqube.gradle.SonarPropertyComputer#addKotlinBuildScriptsToSources(Project,Map)",existing declaration edited or moved,"org.sonarqube.gradle.SonarPropertyComputer#addKotlinBuildScriptsToSources(Project,Map)",nontrivial,3671942161,415,agent_attributed
+src/main/java/org/sonarqube/gradle/SonarPropertyComputer.java,"org.sonarqube.gradle.SonarPropertyComputer#addGithubFolder(Project,Map)",existing declaration edited or moved,"org.sonarqube.gradle.SonarPropertyComputer#addGithubFolder(Project,Map)",nontrivial,3671942161,415,agent_attributed

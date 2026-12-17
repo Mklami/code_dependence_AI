@@ -1,0 +1,19 @@
+table,group,methods,day0_present,day0_exact,day0_any_external,day0_any_unknown,day180_present,gain_exact_known,confirmed_gain,confirmed_zero,gain_unknown,gain_fraction_known,gain_fraction_unknown_as_zero,gain_fraction_unknown_as_positive,mean_exact_gain,any_followup_gain,any_followup_unknown,lost_confirmed,net_exact_known,promoted_to_override
+main,agent_attributed,168,168,147,36,20,162,144,0,144,24,0.0,0.0,0.1429,0.0,0,28,1,141,1
+main,no_detected_agent,173,173,172,52,0,170,160,8,154,11,0.0494,0.0462,0.1098,0.0437,8,11,1,169,1
+including trivial methods (inclusive selection),agent_attributed,229,229,199,40,28,223,195,0,195,34,0.0,0.0,0.1485,0.0,0,38,1,192,1
+including trivial methods (inclusive selection),no_detected_agent,219,219,218,67,0,216,201,10,195,14,0.0488,0.0457,0.1096,0.0348,10,14,1,215,1
+cross-class opportunity only,agent_attributed,132,132,111,36,20,128,110,0,110,22,0.0,0.0,0.1667,0.0,0,26,1,107,1
+cross-class opportunity only,no_detected_agent,100,100,99,51,0,97,87,8,81,11,0.0899,0.08,0.19,0.0805,8,11,1,96,1
+excluding pilot repositories,agent_attributed,0,0,0,0,0,0,0,0,0,0,,,,,0,0,0,0,0
+excluding pilot repositories,no_detected_agent,0,0,0,0,0,0,0,0,0,0,,,,,0,0,0,0,0
+excluding PRs with >20 methods,agent_attributed,48,48,42,7,6,48,41,0,41,7,0.0,0.0,0.1458,0.0,0,7,1,42,1
+excluding PRs with >20 methods,no_detected_agent,38,38,38,16,0,38,38,2,36,0,0.0526,0.0526,0.0526,0.0789,2,0,1,38,1
+excluding mzmine/mzmine #3250,agent_attributed,168,168,147,36,20,162,144,0,144,24,0.0,0.0,0.1429,0.0,0,28,1,141,1
+excluding mzmine/mzmine #3250,no_detected_agent,110,110,109,37,0,107,97,8,91,11,0.0808,0.0727,0.1727,0.0722,8,11,1,106,1
+excluding largest repository (questdb/questdb),agent_attributed,101,101,88,35,12,95,81,0,81,20,0.0,0.0,0.198,0.0,0,20,1,82,1
+excluding largest repository (questdb/questdb),no_detected_agent,86,86,86,21,0,86,86,0,86,0,0.0,0.0,0.0,0.0,0,0,0,86,0
+excluding largest PR (3973170217),agent_attributed,92,92,78,7,14,92,81,0,81,11,0.0,0.0,0.1196,0.0,0,15,1,78,1
+excluding largest PR (3973170217),no_detected_agent,173,173,172,52,0,170,160,8,154,11,0.0494,0.0462,0.1098,0.0437,8,11,1,169,1
+scope-uncertain focal methods added,agent_attributed,168,168,147,36,20,162,144,0,144,24,0.0,0.0,0.1429,0.0,0,28,1,141,1
+scope-uncertain focal methods added,no_detected_agent,173,173,172,52,0,170,160,8,154,11,0.0494,0.0462,0.1098,0.0437,8,11,1,169,1

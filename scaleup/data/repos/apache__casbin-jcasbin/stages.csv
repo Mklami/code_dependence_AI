@@ -1,0 +1,17 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr,followup_commits
+3767258230,488,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3844300311,503,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3765559242,482,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3506189625,463,agent_attributed,included,2,2,8,8,0,0,0,0,"{""test"": 2}",False,19
+3774711141,493,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3846187557,507,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3748180650,470,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3932215540,513,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3844168825,501,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3932589212,514,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3776320996,496,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3765467590,478,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3787828390,499,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3747946171,467,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3765489915,480,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3765561493,483,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,

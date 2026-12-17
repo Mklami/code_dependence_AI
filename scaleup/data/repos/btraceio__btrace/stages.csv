@@ -1,0 +1,22 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr
+3776174073,788,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+3762219374,770,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+3764761523,781,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+3762176631,769,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+3809659829,793,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+3762388096,774,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+3762240253,772,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+3764761339,780,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+3764048771,775,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+3726027397,744,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+3949914632,800,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+3948968927,799,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+3762325662,773,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+3764838528,785,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+3809660567,794,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+3809659651,792,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+3764789432,783,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+3764754643,777,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+3764058518,776,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+4079160821,806,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+3775019271,786,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False

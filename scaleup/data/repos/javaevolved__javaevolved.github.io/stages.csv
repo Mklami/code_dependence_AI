@@ -1,0 +1,58 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr,followup_commits
+3993678797,100,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,108
+4003622415,116,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,115
+3967181347,65,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,137
+3992903990,87,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,133
+3958392131,36,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,171
+3964444227,46,agent_attributed,included,1,0,1,1,0,0,0,0,{},False,144
+3992908068,88,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,132
+4003685738,118,agent_attributed,included,1,0,2,2,0,0,0,1,{},False,114
+4135779999,145,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,116
+3993617487,98,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3992918055,89,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,131
+4135772507,143,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,114
+3950006261,10,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,239
+3949865306,8,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,240
+3954138914,25,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,181
+3992922735,90,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,127
+3992933305,91,agent_attributed,no qualifying new implementation,1,0,0,0,0,0,0,1,{},False,128
+4137122877,146,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,111
+3954984048,27,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,180
+3997727012,101,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,107
+3967132642,59,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,140
+3993093589,94,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,124
+3963696491,44,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,149
+3964717240,49,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,145
+3965692037,56,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,141
+3993118432,97,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,125
+3967141261,63,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,138
+3979939637,80,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,133
+3949762464,6,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,241
+4008589145,122,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,133
+3958382044,34,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,172
+3964977875,54,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,142
+3967215918,67,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,135
+4009202189,125,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,119
+4135777268,144,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,115
+4013881236,130,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,108
+3952992208,19,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,176
+3950103228,14,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,237
+3949739906,4,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,242
+3970270935,75,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,141
+3964896748,52,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,143
+3952466196,17,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,184
+4009259195,128,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,117
+3953675058,21,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,182
+4001307055,111,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,103
+4001265150,107,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,101
+4001268963,109,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,104
+3959271333,40,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,161
+3970111927,73,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,134
+3993001622,93,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,130
+3959006249,38,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,170
+4003546895,115,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,116
+3950007467,12,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,238
+3962844976,42,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,148
+3958375886,32,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,174
+3967137497,61,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,139
+3949608595,2,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,243

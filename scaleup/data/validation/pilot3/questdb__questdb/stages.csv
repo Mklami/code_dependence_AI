@@ -1,0 +1,12 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr,followup_commits
+3826281708,6662,agent_attributed,no qualifying new implementation,9,1,0,0,0,0,0,9,"{""test"": 1}",False,479
+4156387980,6910,agent_attributed,included,8,4,84,44,40,0,0,0,"{""test"": 60}",True,427
+3897247922,6745,agent_attributed,included,2,4,4,4,0,0,0,6,"{""test"": 21}",False,444
+3815247751,6650,agent_attributed,included,5,2,31,26,5,8,0,3,"{""test"": 45}",True,481
+3931959739,6775,agent_attributed,included,1,1,1,1,0,0,0,1,"{""test"": 3}",False,442
+4123165471,6897,no_detected_agent,included,12,36,2,2,0,0,0,12,"{""test"": 12}",False,436
+4102828456,6887,no_detected_agent,included,4,2,2,2,0,0,0,3,"{""test"": 4}",False,438
+3934151073,6780,no_detected_agent,included,7,1,45,42,3,1,0,19,"{""test"": 109}",True,441
+3855297793,6705,no_detected_agent,included,14,5,11,8,3,1,0,5,"{""test"": 39}",False,457
+3816972259,6654,no_detected_agent,included,7,2,3,3,0,1,0,5,"{""test"": 3}",False,480
+3542925242,6300,no_detected_agent,included,35,19,44,31,13,0,0,55,"{""test"": 21}",True,486

@@ -1,0 +1,16 @@
+control_id,repo,window_pr,signature,expected_min_files,expected_exact_files,decl_scope,class_gained_min,class_gained_max,class_lost_min,class_lost_max,file_gained_min,file_gained_max,detected,residual_day0,residual_day180,day0_L,day0_U
+ctl-c758c773747b,questdb/questdb,6662,io.questdb.std.Unsafe#getReallocCount(),1,1,production,1,1,0,0,1,1,True,{},{},1,1
+ctl-b42bb5895b39,questdb/questdb,6662,"io.questdb.std.str.Utf8s#utf8ToUtf16Z(long,Utf16Sink)",2,2,production,2,2,0,0,2,2,True,{},{},2,2
+ctl-ce9363d0728f,apolloconfig/apollo,5556,com.ctrip.framework.apollo.common.exception.BadRequestException#userAlreadyAuthorized(String),1,1,production,1,1,0,0,1,1,True,{},{},1,1
+ctl-bad8f51e9908,BG-Software-LLC/SuperiorSkyblock2,2878,com.bgsoftware.superiorskyblock.core.threads.BukkitExecutor#createTask(),2,2,production,2,2,0,0,2,2,True,{},{},16,16
+ctl-047dce17742b,BG-Software-LLC/SuperiorSkyblock2,2878,com.bgsoftware.superiorskyblock.island.IslandUtils#getDefaultWorldBiome(Dimension),3,3,production,3,3,0,0,3,3,True,{},{},19,19
+ctl-02779b9249d8,mzmine/mzmine,3253,io.github.mzmine.util.date.LocalDateTimeParser#parseAnyEndingDate(String),1,1,production,1,1,0,0,1,1,True,{},{},0,0
+ctl-5c8c4b22cfd7,apolloconfig/apollo,5556,"com.ctrip.framework.apollo.portal.util.RoleUtils#buildModifyNamespacesInClusterRoleName(String,String,String)",1,1,production,1,1,0,0,1,1,True,{},{},2,2
+ctl-a0839ff2479c,mzmine/mzmine,3253,"io.github.mzmine.util.maths.Precision#equalRelativeSignificance(double,double,double)",1,1,production,1,2,0,1,1,2,True,{},{},1,1
+ctl-a48578267081,apache/pulsar,25388,org.apache.pulsar.common.util.FutureUtil#unwrapCompletionException(Throwable),16,16,production,12,16,0,1,12,16,True,"{""diagnostic or error-typed argument in call"": 7}","{""diagnostic or error-typed argument in call"": 19}",58,58
+ctl-653a7e56514f,apache/pulsar,25388,org.apache.pulsar.common.util.DirectMemoryUtils#jvmMaxDirectMemory(),2,2,production,2,2,0,0,2,2,True,{},{},9,9
+ctl-74a49457a118,modelcontextprotocol/java-sdk,146,"io.modelcontextprotocol.util.Utils#resolveUri(URI,String)",1,1,production,1,1,0,0,1,1,True,{},{},1,1
+ctl-f182c8a1d96f,opensearch-project/ml-commons,4742,"org.opensearch.ml.engine.algorithms.remote.ConnectorUtils#buildSdkRequest(String,Connector,Map,String,SdkHttpMethod)",1,1,production,0,3,0,2,0,3,False,"{""diagnostic or error-typed argument in call"": 8}","{""diagnostic or error-typed argument in call"": 9}",0,2
+ctl-d3fe8cb32f0c,BentoBoxWorld/BentoBox,2802,world.bentobox.bentobox.util.Util#getOnlinePlayerList(User),2,2,production,2,2,0,0,2,2,True,{},{},21,21
+ctl-db979a65fcff,spotbugs/spotbugs,3968,edu.umd.cs.findbugs.MethodAnnotation#fromMethodDescriptor(MethodDescriptor),1,1,production,1,1,0,0,1,1,True,{},{},2,2
+ctl-f35ae9a4828a,BentoBoxWorld/BentoBox,2802,"world.bentobox.bentobox.util.Util#tabLimit(List,String)",4,4,production,4,4,0,0,4,4,True,{},{},35,35

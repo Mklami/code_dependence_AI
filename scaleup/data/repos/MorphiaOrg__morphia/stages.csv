@@ -1,0 +1,36 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr,followup_commits
+4165960476,4222,agent_attributed,included,26,4,9,6,3,0,0,33,"{""test"": 1}",False,93
+4162802410,4220,agent_attributed,no qualifying new implementation,62,8,0,0,0,0,0,1,{},False,98
+4003523565,4191,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,132
+4008858525,4199,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,121
+4003704364,4192,agent_attributed,included,3,0,2,2,0,0,0,1,{},False,134
+4006290327,4197,agent_attributed,included,17,5,120,120,0,1,0,0,{},True,125
+4006185619,4196,agent_attributed,no production Java diff,0,9,0,0,0,0,0,0,"{""test"": 44}",False,126
+4035135267,4206,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+4175067818,4223,agent_attributed,included,23,47,1,1,0,0,0,54,"{""generated"": 61, ""test"": 127}",False,90
+4005299166,4194,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,128
+3831073129,4128,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+4004035217,4193,agent_attributed,included,4,1,2,2,0,0,0,29,{},False,133
+4134085776,4217,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4142333137,4218,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4119774437,4214,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4010548790,4200,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+4002782717,4181,no_detected_agent,no qualifying new implementation,1,0,0,0,0,0,0,1,{},False,119
+3994484593,4178,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3993330305,4177,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3944789282,4161,no_detected_agent,no qualifying new implementation,4,0,0,0,0,0,0,7,{},False,146
+3947100835,4163,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3941645946,4160,no_detected_agent,integration unverified: unverified merge parents,,,0,0,0,0,0,0,,False,
+3977490782,4170,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3977489824,4169,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3956950413,4168,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3947100476,4162,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3930875504,4158,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3920503836,4155,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3915784309,4152,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3895654725,4148,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3885301385,4143,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3885298158,4142,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3869783941,4140,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3869785450,4141,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3869782998,4139,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,

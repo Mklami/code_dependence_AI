@@ -1,0 +1,18 @@
+anchor_pr_id,anchor,candidate,candidate_pr_id,rank,seconds,candidate_status,candidate_reason,selected_main,selected_inclusive,reused,status,pool,processed,eligible,inclusive
+4015757671,3147,3143,4011693966,1,1561,trivial-only,included,False,True,False,,,,,
+4015757671,3147,3145,4014465132,2,32518,ineligible,no qualifying new implementation,False,False,False,,,,,
+4015757671,3147,3151,4049978521,3,830033,ineligible,automation/AI metadata,False,False,False,,,,,
+4015757671,3147,3150,4044027507,4,842037,ineligible,AIDev index (agent PR),False,False,False,,,,,
+4015757671,3147,3155,4119409824,5,1716712,ineligible,no Java diff,False,False,False,,,,,
+4015757671,3147,3159,4124404786,6,2168608,ineligible,no Java diff,False,False,False,,,,,
+4015757671,3147,3158,4124402570,7,2168777,ineligible,no Java diff,False,False,False,,,,,
+4015757671,3147,3156,4124395954,8,2170383,ineligible,no Java diff,False,False,False,,,,,
+4015757671,3147,3157,4124400896,9,2172144,ineligible,integration unverified: unverifiable range,False,False,False,,,,,
+4015757671,3147,3164,4175087970,10,2415379,eligible,included,True,True,False,,,,,
+4015757671,3147,3133,3814051887,11,2434123,ineligible,no qualifying new implementation,False,False,False,,,,,
+4015757671,3147,,,,,,,,,,pool exhausted,11,11,1,2
+3796860212,3128,3127,3792134206,1,98065,ineligible,AIDev index (agent PR),False,False,False,,,,,
+3796860212,3128,3125,3792083160,2,99821,ineligible,no Java diff,False,False,False,,,,,
+3796860212,3128,3131,3802952376,3,235552,eligible,included,True,True,False,,,,,
+3796860212,3128,3123,3780081355,4,342787,eligible,included,True,True,False,,,,,
+3796860212,3128,,,,,,,,,,two eligible,16,4,2,2

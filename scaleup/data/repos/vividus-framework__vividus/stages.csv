@@ -1,0 +1,8 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr,followup_commits
+3953062216,6450,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,249
+4133409974,6533,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,223
+3975995554,6470,agent_attributed,no qualifying new implementation,1,1,0,0,0,0,0,1,{},False,248
+4073470164,6516,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,212
+3995287802,6472,agent_attributed,no qualifying new implementation,2,1,0,0,0,0,0,1,"{""test"": 2}",False,211
+4119941775,6532,agent_attributed,no qualifying new implementation,1,1,0,0,0,0,0,1,"{""test"": 2}",False,224
+4043272526,6498,agent_attributed,no qualifying new implementation,1,0,0,0,0,0,0,1,{},False,236

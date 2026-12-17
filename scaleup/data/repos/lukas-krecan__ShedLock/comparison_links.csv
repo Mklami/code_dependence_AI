@@ -1,0 +1,8 @@
+anchor_pr_id,anchor,candidate,candidate_pr_id,rank,seconds,candidate_status,candidate_reason,selected_main,selected_inclusive,reused,status,pool,processed,eligible,inclusive
+3542287470,2965,2966,3545131830,1,12,ineligible,automation/AI metadata,False,False,False,,,,,
+3542287470,2965,2968,3545134636,2,69,ineligible,automation/AI metadata,False,False,False,,,,,
+3542287470,2965,2967,3545133045,3,634,ineligible,automation/AI metadata,False,False,False,,,,,
+3542287470,2965,2969,3545137606,4,1743,ineligible,automation/AI metadata,False,False,False,,,,,
+3542287470,2965,2970,3545853498,5,15497,eligible,included,True,True,False,,,,,
+3542287470,2965,2971,3548240482,6,65287,eligible,included,True,True,False,,,,,
+3542287470,2965,,,,,,,,,,two eligible,154,6,2,2

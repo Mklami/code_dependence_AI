@@ -1,0 +1,16 @@
+stage,origin,n,reason
+frame agent PRs in processed repositories,agent_attributed,0,
+introduction,agent_attributed,18,no Java diff
+introduction,agent_attributed,12,no qualifying new implementation
+introduction,agent_attributed,10,included
+introduction,agent_attributed,3,no production Java diff
+PRs yielding >=1 production method,agent_attributed,10,
+PRs yielding >=1 nontrivial production method,agent_attributed,10,
+PRs yielding only trivial production methods,agent_attributed,0,
+introduction,no_detected_agent,10,included
+PRs yielding >=1 production method,no_detected_agent,10,
+PRs yielding >=1 nontrivial production method,no_detected_agent,10,
+PRs yielding only trivial production methods,no_detected_agent,0,
+anchors with >=1 eligible comparison,agent_attributed,0,
+anchors with 2 eligible comparisons,agent_attributed,0,
+comparison links reused across anchors,no_detected_agent,0,

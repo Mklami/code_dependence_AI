@@ -1,0 +1,5 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr,followup_commits
+3312548589,514,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3310834054,511,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3312229061,512,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3307096248,509,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,200

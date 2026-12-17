@@ -1,0 +1,3 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr,followup_commits
+4045819224,80,agent_attributed,no qualifying new implementation,1,0,0,0,0,0,0,1,{},False,87
+4116658378,93,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,48

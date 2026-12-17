@@ -1,0 +1,2 @@
+path,signature,reason,prior,trivial,pr_id,number,origin
+src/main/java/de/photon/anticheataddition/modules/additions/BrandHider.java,de.photon.anticheataddition.modules.additions.BrandHider#updateBrand(Player),existing declaration edited or moved,de.photon.anticheataddition.modules.additions.BrandHider#updateBrand(Player),nontrivial,3335831127,689,agent_attributed

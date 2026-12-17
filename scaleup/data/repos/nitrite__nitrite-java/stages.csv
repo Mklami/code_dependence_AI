@@ -1,0 +1,19 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr,followup_commits
+3552092790,1179,agent_attributed,landed commit absent from frozen first-parent chain,,,0,0,0,0,0,0,,False,
+3553841290,1183,agent_attributed,included,6,1,20,20,0,0,0,10,"{""test"": 28}",False,22
+3550962400,1174,agent_attributed,included,1,1,5,4,1,0,0,2,"{""test"": 4}",False,32
+3551988007,1177,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,31
+3555413744,1185,agent_attributed,included,8,2,20,17,3,1,0,4,"{""test"": 18}",False,21
+3592419219,1189,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,19
+3551963084,1175,agent_attributed,included,13,13,1,1,0,0,0,22,"{""test"": 13}",False,30
+3553841611,1184,agent_attributed,no qualifying new implementation,1,4,0,0,0,0,0,1,"{""test"": 1}",False,23
+3553841243,1182,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3553834167,1181,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3553806132,1180,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3510663639,1171,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3487991662,1170,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3466395186,1166,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3582852779,1188,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3594364530,1191,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3633984307,1193,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3466337960,1165,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,

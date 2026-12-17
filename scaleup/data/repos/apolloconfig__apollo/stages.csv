@@ -1,0 +1,32 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr,followup_commits
+3955183612,5556,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,43
+3598487396,5491,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3963210605,5563,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,35
+3935899427,5547,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,46
+3966212971,5564,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,34
+4085801993,5580,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,39
+3943460787,5551,agent_attributed,no production Java diff,0,13,0,0,0,0,0,0,"{""test"": 42}",False,44
+3849875976,5536,agent_attributed,no production Java diff,0,2,0,0,0,0,0,0,"{""test"": 2}",False,50
+3957692072,5557,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,40
+3921632848,5541,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,49
+3934830460,5545,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,47
+3962713888,5561,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,36
+3952413781,5555,agent_attributed,included,148,31,10,10,0,0,0,20,"{""test"": 9}",False,34
+3962611841,5560,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,37
+3258721117,5438,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,26
+3944127237,5552,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,43
+3971730739,5566,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+4074912040,5579,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3971459114,5565,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,35
+4115718887,5585,agent_attributed,no qualifying new implementation,45,35,0,0,0,0,0,7,"{""test"": 12}",False,43
+4074767855,5577,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3958084167,5558,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,39
+3972024838,5568,agent_attributed,no qualifying new implementation,1,2,0,0,0,0,0,1,"{""test"": 2}",False,35
+3962382424,5559,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,38
+3941580021,5550,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3922512454,5544,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3922398476,5542,no_detected_agent,included,4,4,2,2,0,0,0,13,"{""test"": 43}",False,45
+3922449366,5543,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,48
+4049768635,5574,no_detected_agent,no production Java diff,0,1,0,0,0,0,0,0,"{""test"": 9}",False,40
+3888987954,5538,no_detected_agent,no Java diff,0,0,0,0,0,0,0,0,{},False,49
+3824572736,5532,no_detected_agent,included,2,2,6,6,0,0,0,0,"{""test"": 8}",False,49

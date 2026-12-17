@@ -1,0 +1,24 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr,followup_commits
+3190002218,112,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3197330637,118,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3190052555,113,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3207062741,140,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3207062310,138,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3199151594,127,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3427944930,342,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,91
+3360928109,266,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3199507566,129,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3198764472,126,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3198358243,123,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3209551629,143,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+4131832571,560,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,392
+3207042909,136,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3360925760,265,agent_attributed,no production Java diff,0,4,0,0,0,0,0,0,"{""example"": 83}",False,92
+4104634124,534,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,396
+3207044337,137,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3211844599,159,agent_attributed,no Java diff,0,0,0,0,0,0,0,0,{},False,129
+3207069168,141,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3211593954,157,agent_attributed,included,1,0,8,8,0,0,0,0,{},False,131
+3207062392,139,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3199386033,128,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False,
+3418911781,321,agent_attributed,no production Java diff,0,1,0,0,0,0,0,0,{},False,101

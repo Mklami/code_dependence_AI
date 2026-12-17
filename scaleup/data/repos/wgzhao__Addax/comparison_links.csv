@@ -1,0 +1,6 @@
+anchor_pr_id,anchor,candidate,candidate_pr_id,rank,seconds,candidate_status,candidate_reason,selected_main,selected_inclusive,reused,status,pool,processed,eligible,inclusive
+4132074032,1426,1417,4043427577,1,1374891,ineligible,AIDev index (agent PR),False,False,False,,,,,
+4132074032,1426,1415,4041129945,2,1384281,ineligible,no qualifying new implementation,False,False,False,,,,,
+4132074032,1426,1414,4031473672,3,1648658,eligible,included,True,True,False,,,,,
+4132074032,1426,1408,4026242929,4,1715287,eligible,included,True,True,False,,,,,
+4132074032,1426,,,,,,,,,,two eligible,4,4,2,2

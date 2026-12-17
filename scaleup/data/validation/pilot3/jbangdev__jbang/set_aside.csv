@@ -1,0 +1,11 @@
+path,signature,reason,prior,trivial,pr_id,number,origin
+src/main/java/dev/jbang/cli/Edit.java,dev.jbang.cli.Edit#doCall(),existing declaration edited or moved,dev.jbang.cli.Edit#doCall(),nontrivial,4124194515,2431,agent_attributed
+src/main/java/dev/jbang/cli/Export.java,dev.jbang.cli.BaseExportProject#apply(BuildContext),existing declaration edited or moved,dev.jbang.cli.BaseExportProject#apply(BuildContext),nontrivial,4124194515,2431,agent_attributed
+src/main/java/dev/jbang/resources/resolvers/RenamingScriptResourceResolver.java,dev.jbang.resources.resolvers.RenamingScriptResourceResolver#resolve(String),existing declaration edited or moved,dev.jbang.resources.resolvers.RenamingScriptResourceResolver#resolve(String),nontrivial,4124194515,2431,agent_attributed
+src/main/java/dev/jbang/source/AppBuilder.java,dev.jbang.source.AppBuilder#build(),existing declaration edited or moved,dev.jbang.source.AppBuilder#build(),nontrivial,4124194515,2431,agent_attributed
+src/main/java/dev/jbang/source/BuildContext.java,dev.jbang.source.BuildContext#getJarFile(),existing declaration edited or moved,dev.jbang.source.BuildContext#getJarFile(),nontrivial,4124194515,2431,agent_attributed
+src/main/java/dev/jbang/source/CodeBuilderProvider.java,dev.jbang.source.CodeBuilderProvider#getBuilder(BuildContext),existing declaration edited or moved,dev.jbang.source.CodeBuilderProvider#getBuilder(BuildContext),nontrivial,4124194515,2431,agent_attributed
+src/main/java/dev/jbang/source/Project.java,dev.jbang.source.Project#isJar(),existing declaration edited or moved,dev.jbang.source.Project#isJar(),nontrivial,4124194515,2431,agent_attributed
+src/main/java/dev/jbang/source/ProjectBuilder.java,dev.jbang.source.ProjectBuilder#build(ResourceRef),existing declaration edited or moved,dev.jbang.source.ProjectBuilder#build(ResourceRef),nontrivial,4124194515,2431,agent_attributed
+src/main/java/dev/jbang/util/Util.java,dev.jbang.util.Util#unkebabify(String),existing declaration edited or moved,dev.jbang.util.Util#unkebabify(String),nontrivial,4124194515,2431,agent_attributed
+src/main/java/dev/jbang/util/Util.java,"dev.jbang.util.Util#swizzleContent(String,Path)",existing declaration edited or moved,"dev.jbang.util.Util#swizzleContent(String,Path)",nontrivial,4124194515,2431,agent_attributed

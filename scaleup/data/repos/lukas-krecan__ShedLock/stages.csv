@@ -1,0 +1,8 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr,followup_commits
+3542287470,2965,agent_attributed,included,3,4,7,6,1,0,0,10,"{""test"": 6}",False,431
+3545131830,2966,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3545134636,2968,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3545133045,2967,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3545137606,2969,no_detected_agent,automation/AI metadata,,,0,0,0,0,0,0,,False,
+3545853498,2970,no_detected_agent,included,6,1,1,1,0,0,0,7,{},False,428
+3548240482,2971,no_detected_agent,included,4,0,1,1,0,0,0,2,{},False,427

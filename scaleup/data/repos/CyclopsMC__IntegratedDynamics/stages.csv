@@ -1,0 +1,18 @@
+pr_id,number,origin,reason,production_files_changed,nonproduction_files_changed,methods_production,methods_nontrivial,methods_trivial,methods_unresolved_triviality,methods_scope_uncertain,set_aside,nonfocal_new_methods,large_pr
+4103758025,1631,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+3944277282,1602,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+4005062363,1621,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+4035540949,1625,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+4004764058,1619,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+4004550562,1617,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+3963455846,1607,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+4121585199,1633,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+4062206875,1627,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+4041199383,1626,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+4004881275,1620,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+4004589067,1618,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+3932599146,1601,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+4128687498,1637,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+4023340593,1623,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+3959323538,1604,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
+4125665575,1635,agent_attributed,not merged into the frozen target branch,,,0,0,0,0,0,0,,False
