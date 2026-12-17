@@ -37,13 +37,13 @@ def evict_m2(cap):
 
 def busy(name):
     """A run_repo process for this repository is alive (e.g. left running by a replaced runner)."""
-    out=subprocess.run(['ps','-axo','command='],capture_output=True,text=True).stdout.splitlines()
+    out=subprocess.run(['ps','ax','-o','command='],capture_output=True,text=True).stdout.splitlines()
     return any(len(l.split())>=3 and l.split()[1].endswith('/run_repo.py') and l.split()[2]==name for l in out)
 
 
 def live_workers():
     """All run_repo processes on the host (including ones left by a replaced runner)."""
-    out=subprocess.run(['ps','-axo','command='],capture_output=True,text=True).stdout.splitlines()
+    out=subprocess.run(['ps','ax','-o','command='],capture_output=True,text=True).stdout.splitlines()
     return sum(1 for l in out if len(l.split())>=3 and l.split()[1].endswith('/run_repo.py') and 'Python' in l.split()[0])
 
 
